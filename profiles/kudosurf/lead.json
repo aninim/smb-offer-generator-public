@@ -1,0 +1,66 @@
+{
+  "id": "kudosurf",
+  "name": "Kudo Surf / KS Boardriders",
+  "reference": true,
+  "segment": "activity-shop",
+  "cluster": "General Luna, Siargao",
+  "links": {
+    "website": "https://www.ksboardriders.com",
+    "facebook": "https://www.facebook.com/ksboardriders"
+  },
+  "stage": "built",
+  "source": "warm: contact at the shop",
+  "checked": "2026-11-11",
+  "signals": {
+    "need": [
+      {
+        "signal": "Site chat asks for sign-in; helped on 3 of 8 tourist questions, one named the wrong board",
+        "seen": "live test 11 Nov"
+      },
+      {
+        "signal": "No WhatsApp on the site",
+        "seen": "site"
+      },
+      {
+        "signal": "Five phone numbers and three emails across pages; no opening hours",
+        "seen": "contact, policy pages, Google listing"
+      },
+      {
+        "signal": "Tourist buyers asking prices, sizes, stock and shipping",
+        "seen": "audit"
+      },
+      {
+        "signal": "Deep catalog (1,500+ products) a bot can answer from",
+        "seen": "shop"
+      }
+    ],
+    "pay": [
+      {
+        "signal": "Paid Shopify store with Shopify Inbox",
+        "seen": "site"
+      },
+      {
+        "signal": "High-ticket boards: one sale likely covers the monthly fee",
+        "seen": "catalog (to confirm)"
+      },
+      {
+        "signal": "Staffed shop answering customers",
+        "seen": "audit"
+      }
+    ],
+    "disqualifiers": []
+  },
+  "touches": [],
+  "next": {
+    "date": null,
+    "action": null
+  },
+  "pilot": {
+    "start": null,
+    "end": null,
+    "owner": null,
+    "bar": null,
+    "feeUSD": null
+  },
+  "notes": "Reference example: the real solution for this business is already built outside this repo. This folder is a fixture for the kit, the tools and the tests; do not pitch from it. Board, film and deck built from profiles/kudosurf on 28 Nov 2026 (first shop build: product links, Tagalog, no night cover). Products and prices from the live store feed. Audit and proposal (v1.9.2) were drafted outside the kit: see sources/canvas-kudosurf.md. Offer: board + Q&A chat, 60-day pilot. Touches so far: to confirm."
+}

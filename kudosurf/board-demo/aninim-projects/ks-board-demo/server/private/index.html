@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#4c4e40">
+    <title>Kudo Surf · demo board</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;500;600&family=Gotu&display=swap">
+    <link rel="stylesheet" href="./hub.css">
+    <link rel="stylesheet" href="./board/board.css">
+  </head>
+  <body>
+    <header class="head">
+      <div class="head-in">
+        <div class="wordmark">
+          <strong>Kudo Surf</strong>
+        </div>
+        <span class="tagline">demo board</span>
+        <span class="badge">DEMO</span>
+        <span class="head-spacer" aria-hidden="true"></span>
+        <form method="post" action="/logout">
+          <button class="btn" type="submit">Sign out</button>
+        </form>
+      </div>
+    </header>
+
+    <div class="wrap" id="hub-main">
+      <section class="hub-panel" id="panel-board" aria-label="Board">
+        <div id="board-root"></div>
+        <noscript><p class="board-note">The board loads from <code>/api/board</code> and needs JavaScript.</p></noscript>
+      </section>
+    </div>
+
+    <script src="./board/board.js" defer></script>
+  </body>
+</html>

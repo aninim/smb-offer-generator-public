@@ -1,0 +1,29 @@
+{
+  "event": "message_created",
+  "account": { "id": 197369 },
+  "inbox": { "id": 156878, "name": "Messenger" },
+  "conversation": {
+    "id": -51003,
+    "inbox_id": 156878,
+    "status": "open",
+    "labels": ["lead-messenger", "surfboard"],
+    "created_at": 1730000200,
+    "meta": {
+      "sender": {
+        "name": "Demo Guest C"
+      },
+      "assignee": null
+    },
+    "messages": []
+  },
+  "contact": {
+    "name": "Demo Guest C"
+  },
+  "message": {
+    "id": 71003,
+    "content": "Messenger demo: interested in a used surfboard",
+    "message_type": 0,
+    "created_at": 1730000201,
+    "private": false
+  }
+}

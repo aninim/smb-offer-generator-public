@@ -1,0 +1,634 @@
+{
+  "id": "kudosurf",
+  "brand": {
+    "name": "Kudo Surf / KS Boardriders",
+    "short": "KS Boardriders",
+    "boardTitle": "KS Boardriders Smart Board",
+    "address": "Tourism Road, General Luna · Siargao Island",
+    "colors": {
+      "bg": "#f6f6f6",
+      "band": "#000000",
+      "accent": "#6d7175"
+    },
+    "fonts": {
+      "head": "Montserrat",
+      "body": "Montserrat",
+      "google": "family=Montserrat:wght@400;500;600;700"
+    },
+    "logos": {
+      "icon": "assets/logo-icon.png",
+      "word": "assets/logo-word.png",
+      "foot": "assets/logo-foot.png",
+      "favicon": "assets/favicon.png",
+      "iconLight": "assets/logo-icon.png",
+      "wordLight": "assets/logo-word.png"
+    },
+    "source": "Shopify theme on ksboardriders.com, 28 Nov 2026: black, white and #f6f6f6, Montserrat, text grey #6d7175 (used as the accent; the brand has no colour accent, to confirm). Badge logo from the site (ksb_logo_white / ksb_logo_black). The site has no wordmark file, so the wordmark is the shop name set in Montserrat."
+  },
+  "locale": {
+    "tz": "Asia/Manila",
+    "tzLabel": "Manila",
+    "currency": "₱",
+    "numberLocale": "en-PH",
+    "lang2": "Tagalog",
+    "lang2Months": [
+      "Enero",
+      "Pebrero",
+      "Marso",
+      "Abril",
+      "Mayo",
+      "Hunyo",
+      "Hulyo",
+      "Agosto",
+      "Setyembre",
+      "Oktubre",
+      "Nobyembre",
+      "Disyembre"
+    ]
+  },
+  "business": {
+    "type": "surf shop",
+    "segment": "activity-shop",
+    "units": 2,
+    "unitName": "boards",
+    "location": "General Luna, Siargao, Philippines",
+    "website": "https://www.ksboardriders.com",
+    "bookingEngine": "Shopify store (ksboardriders.com)",
+    "outlets": [
+      "Two shops on Tourism Road, General Luna",
+      "Online store, ships across the Philippines",
+      "Custom pre-order boards",
+      "Secondhand and consignment boards",
+      "Kudo Surf apparel and WSL 2026 merch"
+    ],
+    "rates": [],
+    "typicalSale": {
+      "item": "a Firewire or Slater Designs shortboard",
+      "price": 61500,
+      "source": "ksboardriders.com, 28 Nov 2026"
+    },
+    "marginPct": null,
+    "saleNoun": "board",
+    "otas": [],
+    "contacts": {
+      "decisionMaker": "Owner",
+      "route": "Warm contact at the shop (to confirm)"
+    }
+  },
+  "board": {
+    "pilotLive": {
+      "website": 1,
+      "instagram": 1,
+      "messenger": 1,
+      "whatsapp": 1,
+      "email": 1
+    },
+    "views": [
+      [
+        "all",
+        "All",
+        null
+      ],
+      [
+        "desk",
+        "Shop desk",
+        [
+          "Shop desk"
+        ]
+      ],
+      [
+        "deskmgr",
+        "Shop manager",
+        [
+          "Shop desk",
+          "Shop mgr"
+        ]
+      ],
+      [
+        "custom",
+        "Custom boards",
+        [
+          "Custom boards"
+        ]
+      ],
+      [
+        "orders",
+        "Online orders",
+        [
+          "Online orders"
+        ]
+      ]
+    ],
+    "bookDirect": {
+      "base": "https://www.ksboardriders.com/products/",
+      "products": {
+        "Firewire Seaside Fish 5'4": "firewire-54-seaside-helium",
+        "Firewire Seaside Fish 5'6": "firewire-seaside-fish-56-surfboard-helium",
+        "9'0 Longboard": "ks-90-longboard-white",
+        "9'4 Longboard": "ks-94-longboard-coral",
+        "Bay Linden Round 6'3": "bay-linden-63-shortboard-second-hand",
+        "Lost by Mayhem Driver 3.0 Round": "lost-by-mayhem-driver-3-0-round-surfboard",
+        "Firewire Seaside Gallery Fish": "firewire-seaside-gallery-fish-surfboard-carbon",
+        "Slater Designs Mindcraft Grom": "slater-designs-mindcraft-grom-surfboard-g-flex",
+        "Slater Designs Spaceship 5'11": "slater-designs-spaceship-511-shortboard-ibolic",
+        "WSL x Kudo Surf Cloud 9 Poster Tee": "kudo-surf-wsl-2026-ph-pro-cloud-9-poster-tee-white",
+        "Liam O'Brien Fan Jersey (kids)": "liam-obrien-official-fan-jersey-2026-championship-tour-kids"
+      },
+      "refParam": "ref",
+      "refPrefix": "board",
+      "perk": "",
+      "shortBase": "ksboardriders.com/go/",
+      "engineName": "your Shopify store",
+      "note": "Product handles and prices read from the live store (products.json), 28 Nov 2026. The tracking ref is a SAMPLE. The short link needs a redirect in the real build."
+    },
+    "promo": {
+      "en": "",
+      "l2": ""
+    },
+    "followUp": {
+      "en": "Hi {name}, just checking in: the {item} is still here for you: {link}. Happy to answer any question.",
+      "l2": "Hi {name}, follow up lang po: available pa ang {item} para sa'yo dito: {link}. Sabihan mo lang kami kung may tanong ka."
+    },
+    "channels": {
+      "website": {
+        "name": "Website chat",
+        "color": "var(--ch-website)",
+        "icon": "website"
+      },
+      "instagram": {
+        "name": "Instagram",
+        "color": "var(--ch-instagram)",
+        "icon": "instagram"
+      },
+      "messenger": {
+        "name": "Messenger",
+        "color": "#4a78c8",
+        "icon": "messenger"
+      },
+      "whatsapp": {
+        "name": "WhatsApp",
+        "color": "var(--ch-whatsapp)",
+        "icon": "whatsapp"
+      },
+      "email": {
+        "name": "Email",
+        "color": "var(--ch-email)",
+        "icon": "mail"
+      }
+    },
+    "categories": {
+      "boards": {
+        "name": "Boards",
+        "icon": "tag",
+        "color": "var(--booking)"
+      },
+      "messages": {
+        "name": "Questions",
+        "icon": "mail",
+        "color": "var(--messages)"
+      },
+      "custom": {
+        "name": "Custom",
+        "icon": "pencil",
+        "color": "var(--events)"
+      },
+      "orders": {
+        "name": "Orders",
+        "icon": "bookings",
+        "color": "var(--extras)"
+      },
+      "team": {
+        "name": "Team",
+        "icon": "hourglass",
+        "color": "var(--team)"
+      }
+    },
+    "roles": [
+      "Shop desk",
+      "Shop mgr",
+      "Custom boards",
+      "Online orders",
+      "Owner"
+    ],
+    "asRoles": [
+      "Shop desk",
+      "Shop mgr",
+      "Custom boards",
+      "Owner"
+    ],
+    "roleColors": {
+      "Shop desk": "--desk",
+      "Shop mgr": "--olive",
+      "Custom boards": "--events",
+      "Online orders": "--extras",
+      "Owner": "--info",
+      "Team": "--team"
+    },
+    "canReveal": {
+      "Shop desk": 1,
+      "Shop mgr": 1,
+      "Owner": 1
+    },
+    "lanes": [
+      {
+        "id": "boards",
+        "name": "Board enquiry",
+        "color": "var(--booking)",
+        "meta": "boards"
+      },
+      {
+        "id": "custom",
+        "name": "Custom & consignment",
+        "color": "var(--events)",
+        "meta": "custom"
+      },
+      {
+        "id": "orders",
+        "name": "Orders & gear",
+        "color": "var(--extras)",
+        "meta": "orders"
+      },
+      {
+        "id": "done",
+        "name": "Done"
+      }
+    ],
+    "replyTargets": {
+      "boards": 5,
+      "messages": 10,
+      "orders": 15,
+      "custom": 30
+    },
+    "focusDefault": {
+      "desk": "kind",
+      "deskmgr": "status",
+      "custom": "xk",
+      "orders": "xk"
+    },
+    "focus": {
+      "desk": {
+        "title": "Shop desk",
+        "groups": [
+          [
+            "kind",
+            "Request"
+          ],
+          [
+            "channel",
+            "Channel"
+          ],
+          [
+            "status",
+            "Reply status"
+          ]
+        ]
+      },
+      "deskmgr": {
+        "title": "Shop manager",
+        "groups": [
+          [
+            "status",
+            "Reply status"
+          ],
+          [
+            "kind",
+            "Request"
+          ],
+          [
+            "channel",
+            "Channel"
+          ]
+        ]
+      },
+      "custom": {
+        "title": "Custom boards",
+        "groups": [
+          [
+            "xk",
+            "Board type"
+          ],
+          [
+            "status",
+            "Reply status"
+          ],
+          [
+            "channel",
+            "Channel"
+          ]
+        ]
+      },
+      "orders": {
+        "title": "Online orders",
+        "groups": [
+          [
+            "xk",
+            "Order type"
+          ],
+          [
+            "channel",
+            "Channel"
+          ],
+          [
+            "status",
+            "Reply status"
+          ]
+        ]
+      }
+    },
+    "terms": {
+      "customer": "Customer",
+      "search": "Search customers, boards, messages…",
+      "badge": "All customers, orders and messages on this page are made up",
+      "bookDirect": "Shop link",
+      "bookedDirect": "bought through a link",
+      "openLink": "Open the product page",
+      "fuTitle": "A shop link was sent and the customer has not replied or bought.",
+      "kindBook": "Board enquiries",
+      "kindQuestions": "Customer questions",
+      "kindNew": "New orders",
+      "notLive": "Not in the pilot",
+      "noteTo": "shop manager",
+      "noteToShort": "Shop mgr",
+      "dutyNight": "<b>Shops closed</b> · messages wait on the board for the morning shift",
+      "dutyDay": "<b>Shops open daily:</b> Shop desk on the board · shop manager on the floor",
+      "alerted": "Flagged for the shop manager",
+      "emergencyTitle": "After hours, urgent messages are flagged for the shop manager.",
+      "nightEmergency": "Urgent message after hours. Flagged for the shop manager.",
+      "alertRoles": [
+        "Shop mgr"
+      ],
+      "bill": {
+        "log": "Log to order",
+        "add": "Add to order",
+        "logged": "Logged to order",
+        "on": "On the order",
+        "audit": "added to the order",
+        "toastPilot": "Logged on the board. It goes on the store order once Shopify is connected. (Demo)",
+        "toastFull": "Logged once on the board and added to the store order. No retyping. (Demo: no store connected)"
+      },
+      "stays": "Orders",
+      "lastStay": "Last order",
+      "stayOne": " order, ",
+      "dbNote": "Demo: a real board would read this card from your Shopify customers and match by email, phone or order number.",
+      "noMatch": "No match by contact details or order number. History starts with this ticket.",
+      "links": "shop links"
+    }
+  },
+  "copy": {
+    "digestTitle": "Morning digest · Shop manager",
+    "digestFull": [
+      "21:30–07:00: 5 messages came in. The desk has all 5 with ready replies.",
+      "No board enquiry worth ₱25,000 or more went unanswered overnight.",
+      "Two custom pre-orders are waiting for the customer's dims.",
+      "Channel mix since Friday: Instagram 12 · Messenger 8 · Website chat 7 · WhatsApp 5 · Email 4."
+    ],
+    "digestPilot": [
+      "This week: 9 shop links sent, 2 boards bought through a link (₱123,000). Sample numbers.",
+      "21:30–07:00: 4 messages came in (Instagram 2, website chat 1, Messenger 1). The desk has 4 with ready replies.",
+      "No board enquiry worth ₱25,000 or more went unanswered overnight.",
+      "Website chat questions without a saved answer are on the board, ready to add to answers."
+    ],
+    "footFull": "Sending is disabled in this demo · every change is in the Audit tab · drag ⠿ to move (phone too). In the full version, store orders sync as cards (new, changed, cancelled). Customers and messages are sample data; boards and prices come from ksboardriders.com.",
+    "footPilot": "Pilot: website chat, Instagram, Messenger, WhatsApp and email. Sending is disabled in this demo. Customers and messages are sample data; boards and prices come from your online store. Shop links open the exact product in your store. Sales are counted by the tracking code on each link and by matching names and order dates.",
+    "footTargets": "Reply targets (set by the manager): Boards 5 min · Questions 10 min · Orders 15 min · Custom 30 min. A timer turns amber at 60% of its target and red past it.<span class=\"full-only\"> Delivery ticks follow what each channel reports: WhatsApp sent, delivered, read; Instagram sent, seen; Messenger sent, delivered, seen; Email sent, delivered.</span>"
+  },
+  "research": {
+    "checked": "2026-11-28 catalog, prices and brand; 2026-11-11 chat test, contacts and site leaks",
+    "visitPoints": [
+      "I asked your website chat eight typical tourist questions. It asked me to sign in first and answered three well.",
+      "Your catalog is strong: 44 boards in stock and 59 custom models online, with real prices.",
+      "Customers find several phone numbers and emails across your pages, and no WhatsApp button."
+    ],
+    "channelsFound": [
+      {
+        "channel": "Website chat",
+        "where": "Shopify Inbox on ksboardriders.com (asks for sign-in)"
+      },
+      {
+        "channel": "Instagram",
+        "where": "Active shop account; buyers ask in DMs (volume to confirm)"
+      },
+      {
+        "channel": "Messenger",
+        "where": "Facebook page facebook.com/ksboardriders"
+      },
+      {
+        "channel": "Email",
+        "where": "Public shop email on the Google listing"
+      },
+      {
+        "channel": "Phone / WhatsApp",
+        "where": "Shop numbers on the site and Google; no WhatsApp button"
+      }
+    ],
+    "useCases": [
+      "Board questions: size, volume, stock, price",
+      "Custom pre-order boards",
+      "Secondhand and consignment boards",
+      "Online orders and shipping",
+      "Fins, leashes and board bags",
+      "Kudo Surf apparel and WSL 2026 merch",
+      "Rentals, lessons, ding repair: to confirm"
+    ],
+    "pains": [
+      "Website chat asks for a sign-in before it answers",
+      "It helped on 3 of 8 tourist questions; one named the wrong board",
+      "Several numbers and emails, no owner per message",
+      "No WhatsApp button on the site",
+      "No follow-up when a board enquiry goes quiet",
+      "Add-ons retyped into orders by hand (to confirm)"
+    ],
+    "leaks": [
+      "Help & FAQs link opens the Terms page (11 Nov check)",
+      "No shop hours on the site, only on Google (11 Nov check)",
+      "A discount popup covers the chat on small screens (11 Nov check)",
+      "Rentals, lessons and ding repair are not on the site: to confirm"
+    ],
+    "sources": [
+      "https://www.ksboardriders.com/",
+      "https://www.ksboardriders.com/collections/surfboards-in-stock",
+      "https://www.ksboardriders.com/collections/surfboards-custom-pre-order",
+      "https://www.ksboardriders.com/collections/secondhand-surfboards",
+      "https://www.ksboardriders.com/pages/contact-us",
+      "https://www.facebook.com/ksboardriders"
+    ],
+    "doNotShow": [
+      "James"
+    ]
+  },
+  "film": {
+    "minutes": 1.5,
+    "music": null,
+    "everyTitle": "Customers write from everywhere",
+    "incoming": [
+      [
+        "ig",
+        "IG",
+        "Seaside Fish 5'4 still there?"
+      ],
+      [
+        "wa",
+        "WA",
+        "Two custom boards for March?"
+      ],
+      [
+        "ms",
+        "FB",
+        "Add fins to my order?"
+      ],
+      [
+        "web",
+        "WEB",
+        "Do you rent boards?"
+      ],
+      [
+        "em",
+        "@",
+        "Where is my order?"
+      ]
+    ],
+    "leakTags": [
+      "2 h",
+      "Lead lost",
+      "No reply",
+      "Sign-in wall",
+      "Waiting"
+    ],
+    "leakCaption": [
+      "Today",
+      "A gated chat, five numbers, no follow-up."
+    ],
+    "badReplies": [
+      [
+        "Site chat · 9 PM",
+        "Please sign in with your email to continue."
+      ],
+      [
+        "Shop · next day",
+        "yes still avail, pm us"
+      ]
+    ],
+    "threads": [
+      {
+        "id": "b1",
+        "key": "A",
+        "label": "Board",
+        "color": "#e0832a",
+        "view": null,
+        "role": "Shop desk",
+        "steps": [
+          "foldorig",
+          "translate",
+          "reply",
+          "langl",
+          "send"
+        ],
+        "captions": {
+          "start": "Paolo asks on Instagram, in Tagalog. The clock starts.",
+          "translate": "The desk reads it in English.",
+          "reply": "The reply is ready: price, stock, shop link.",
+          "langl": "One tap: the same reply in Tagalog.",
+          "send": "Staff check it and send. Nothing goes out on its own."
+        },
+        "sale": "Bought through the link · ₱61,500",
+        "followUp": true,
+        "fuAdd": " We can hold it at the shop until you land.",
+        "fuCaption": "Paolo hasn't bought yet. His card is back on top."
+      },
+      {
+        "id": "c1",
+        "key": "B",
+        "label": "Custom",
+        "color": "#3a7fd0",
+        "view": "custom",
+        "role": "Custom boards",
+        "steps": [
+          "reply",
+          "send"
+        ],
+        "captions": {
+          "view": "Custom orders get their own view.",
+          "start": "Jake asks on WhatsApp for two custom boards.",
+          "reply": "The reply is drafted: models, price, next step.",
+          "send": "Sent from the board, the same morning.",
+          "kpi": "Every custom lead, with its value in play."
+        },
+        "sale": "Pre-order placed · ₱101,000",
+        "kpi": "Value in play"
+      },
+      {
+        "id": "o2",
+        "key": "C",
+        "label": "Gear",
+        "color": "#9157d0",
+        "view": "orders",
+        "role": "Online orders",
+        "steps": [
+          "reply",
+          "send",
+          "crm"
+        ],
+        "captions": {
+          "view": "Online orders see their own lane.",
+          "start": "Mia bought a board online. Now she wants fins.",
+          "reply": "The reply names a fin set and a leash.",
+          "send": "Staff check it and send.",
+          "crm": "Added to her order once. No retyping."
+        },
+        "sale": "Added to the order · ₱11,200",
+        "shortSteps": [
+          "reply",
+          "send",
+          "crm"
+        ]
+      }
+    ],
+    "managerView": "deskmgr",
+    "closedTotal": "3 closed · ₱173,700",
+    "gm": {
+      "role": "Shop manager",
+      "date": "Sat 14 Nov",
+      "stats": [
+        [
+          "Replies sent",
+          "14",
+          "was 9 on Wednesday"
+        ],
+        [
+          "Follow-ups sent",
+          "3",
+          "was 1 on Wednesday"
+        ],
+        [
+          "Shop links",
+          "6",
+          "was 2 on Wednesday"
+        ]
+      ],
+      "closed": "3 · ₱173,700"
+    },
+    "endLine": "Every message on one board.",
+    "cta": "Free 60 day pilot",
+    "clock": "2026-11-11T10:00",
+    "channelsLine": "Instagram · WhatsApp · Messenger · email · site chat"
+  },
+  "offer": {
+    "pilotDays": "60",
+    "board": {
+      "what": "Every customer message on one board, with an owner, a timer and a ready reply with a shop link. Staff send everything.",
+      "short": "Every customer message on one board, with an owner, a timer and a ready reply. Staff send."
+    },
+    "extras": [
+      {
+        "id": "fixlist",
+        "price": "Free"
+      },
+      {
+        "id": "qa_chat",
+        "price": null
+      }
+    ],
+    "usdToLocal": 60,
+    "notes": "Board + opt-in Q&A chat (offered on 11 Nov: one bot across five channels). Free 60-day pilot, day-45 fee proposal. Client pays Meta fees. Margin per board unknown: break-even in sales to confirm."
+  }
+}

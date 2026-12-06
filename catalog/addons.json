@@ -1,0 +1,188 @@
+{
+  "_note": "What we sell, as add-ons on top of a business's existing tools. Each add-on names the leak it fixes, the public signals that show the leak from outside, how the pilot proves it pays, and what the monitoring agents watch afterwards. Prices are not here: they live only in deck/pricing.py. status: built = in the demo kit; offer = sold, set up by hand; planned = designed, not built.",
+  "policy": "We reply to customers who contacted the business (a message, a call, a review). We never send marketing pushes: no newsletters, broadcasts or cart reminders. Meta / WhatsApp fees are always paid by the owner, including during the pilot.",
+  "signals": {
+    "slow-or-no-reply": {
+      "label": "Slow or missing replies to enquiries",
+      "seeFrom": "Reviews that mention no reply or slow answers; the business's own chat or bot tested with 6-10 real questions; unanswered public comments asking for prices.",
+      "why": "Firms that tried to reach a web lead within an hour were nearly 7x as likely to qualify it as those that waited longer (HBR, Mar 2011, 1.25M leads); 23% of 2,241 audited firms never replied at all."
+    },
+    "channel-sprawl": {
+      "label": "Enquiries spread over many channels with no owner",
+      "seeFrom": "Count phone numbers, emails, WhatsApp, Instagram, Messenger, marketplace and booking inboxes across the site, listings and directories; conflicting contacts.",
+      "why": "Each extra channel is one more inbox nobody owns; conflicting numbers send customers to dead ends."
+    },
+    "no-after-hours": {
+      "label": "No cover nights and weekends",
+      "seeFrom": "Opening hours on the site and map listing; tourist or international customers in other time zones.",
+      "why": "Questions that arrive after hours wait until morning, while the customer keeps shopping."
+    },
+    "commission-dependence": {
+      "label": "Sales go through commission channels while the direct path is weak",
+      "seeFrom": "Most reviews and inventory on OTAs or marketplaces; booking engine hard to find; listings with stale names, phones or policies.",
+      "why": "Every booking moved from a commission channel to the direct path keeps the commission (often 15-25% for hotels; Greenhouse reports more than 20%)."
+    },
+    "deep-catalog-weak-answers": {
+      "label": "Strong catalog or FAQ that nobody can ask about",
+      "seeFrom": "Large product range or service menu, but no chat, a gated chat, or wrong answers in a test.",
+      "why": "High-intent buyers ask before they buy; a wrong or missing answer sends them to a competitor."
+    },
+    "review-silence": {
+      "label": "Reviews left without a reply",
+      "seeFrom": "Share of Google, TripAdvisor or booking-site reviews with an owner response; negative reviews unanswered.",
+      "why": "Hotels that respond to reviews were 21% more likely to get a booking inquiry (TripAdvisor, 2014); gains level off above roughly 40% response (Cornell CHR, 2017), so reply to the ones that matter, especially negative ones."
+    },
+    "manual-retyping": {
+      "label": "Orders, extras or bookings retyped by hand",
+      "seeFrom": "Ask the owner; forms that email instead of posting into a system; extras arranged by message.",
+      "why": "Retyping costs staff time and loses add-on sales between systems."
+    }
+  },
+  "addons": [
+    {
+      "id": "board",
+      "name": "Smart Board (shared inbox)",
+      "status": "built",
+      "fixes": [
+        "slow-or-no-reply",
+        "channel-sprawl",
+        "no-after-hours",
+        "manual-retyping"
+      ],
+      "sitsOn": [
+        "Chatwoot Cloud (production inbox until 2-3 clients; the client owns the account)",
+        "WhatsApp Business Platform",
+        "Instagram and Messenger",
+        "email",
+        "site chat",
+        "booking engine or shop (read only)"
+      ],
+      "does": "Every message on one board with an owner, a reply timer and a ready reply in the house voice with a tracked link. Staff send.",
+      "proof": {
+        "metric": "Incremental sales through tracked links and codes, against the pre-pilot direct-sales rate",
+        "baseline": "One to two weeks before go-live: enquiries, median first-reply time, unanswered count, direct sales",
+        "attribution": "Tracking ref on every link the board sends; tracking code on bookings or orders"
+      },
+      "monitor": [
+        "first-reply time against target, per channel",
+        "messages over target or unanswered",
+        "links sent against tracked sales",
+        "WhatsApp service messages against the 1,000 free per number per month (owner pays beyond that)"
+      ]
+    },
+    {
+      "id": "follow-up",
+      "name": "Follow-up on quiet quotes",
+      "status": "built",
+      "fixes": [
+        "slow-or-no-reply"
+      ],
+      "sitsOn": [
+        "the board"
+      ],
+      "does": "A quote or link with no reply after three days comes back to the top with a drafted follow-up, inside the customer's own conversation (WhatsApp within the 24-hour window, otherwise email). Staff edit and send. Never a marketing template.",
+      "proof": {
+        "metric": "Sales from tracked links sent in follow-ups",
+        "baseline": "Follow-ups sent before the pilot (usually none)",
+        "attribution": "Same tracking ref as the first link"
+      },
+      "monitor": [
+        "follow-ups due and not sent",
+        "sales after a follow-up"
+      ]
+    },
+    {
+      "id": "direct-link",
+      "name": "Direct link with tracking",
+      "status": "built",
+      "fixes": [
+        "commission-dependence"
+      ],
+      "sitsOn": [
+        "booking engine or shop (a tracking code or URL parameter only)"
+      ],
+      "does": "Replies carry a link that opens the exact room, product or date on the business's own page, with a tracking ref; optional promo for booking direct.",
+      "proof": {
+        "metric": "Direct bookings or orders with the tracking ref, and the commission they kept",
+        "baseline": "Direct share of bookings or orders in the month before",
+        "attribution": "URL ref parameter and promo or tracking code"
+      },
+      "monitor": [
+        "links opened against bookings",
+        "commission kept per month"
+      ]
+    },
+    {
+      "id": "qa-chat",
+      "name": "Smart Q&A chat (opt-in)",
+      "status": "offer",
+      "fixes": [
+        "deep-catalog-weak-answers",
+        "no-after-hours"
+      ],
+      "sitsOn": [
+        "site chat",
+        "WhatsApp",
+        "Instagram"
+      ],
+      "does": "Answers simple questions from the business's own information only, hands everything else to the board. Never for a business promised that staff send every reply.",
+      "proof": {
+        "metric": "Questions answered without staff, and sales from chats it started (tracked link)",
+        "baseline": "Current chat tested with 6-10 real questions",
+        "attribution": "Conversation tag plus tracked link"
+      },
+      "monitor": [
+        "answers flagged wrong by staff or customers",
+        "handoffs waiting too long",
+        "questions with no saved answer"
+      ]
+    },
+    {
+      "id": "missed-call-text",
+      "name": "Missed call to WhatsApp reply",
+      "status": "planned",
+      "fixes": [
+        "slow-or-no-reply",
+        "no-after-hours"
+      ],
+      "sitsOn": [
+        "the business phone line (call forwarding or a virtual number)",
+        "WhatsApp Business Platform"
+      ],
+      "does": "A missed call gets a WhatsApp reply within a minute (a utility template, paid by the owner) with a way to ask or book; the thread lands on the board. It answers the caller; it is not a marketing message.",
+      "proof": {
+        "metric": "Missed calls turned into conversations, and sales from them",
+        "baseline": "Missed calls per week before go-live",
+        "attribution": "Conversation started by the missed-call message"
+      },
+      "monitor": [
+        "missed calls without a message",
+        "conversations started",
+        "template message costs"
+      ]
+    },
+    {
+      "id": "review-reply",
+      "name": "Review replies",
+      "status": "planned",
+      "fixes": [
+        "review-silence"
+      ],
+      "sitsOn": [
+        "Google Business Profile",
+        "TripAdvisor",
+        "booking-site extranets"
+      ],
+      "does": "Drafts replies to new reviews in the house voice, negative ones first; the owner approves each one.",
+      "proof": {
+        "metric": "Response rate on recent reviews and the rating trend; booking or profile actions where the platform reports them",
+        "baseline": "Response rate and average rating over the last 90 days",
+        "attribution": "Indirect: report as a trend, not as sales"
+      },
+      "monitor": [
+        "new reviews without a reply after 48 hours",
+        "negative reviews"
+      ]
+    }
+  ]
+}

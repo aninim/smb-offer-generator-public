@@ -1,0 +1,105 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Designed (non-board) film scenes: every / leak / gm / end.
+     film.py sets window.FILM (from the business profile), then calls render(scene, t, dur) per frame. -->
+<style>
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;font-family:Inter,Arial,sans-serif}
+#bg{position:absolute;inset:0}
+.ph{position:absolute;left:170px;top:250px;width:290px;height:580px;border-radius:46px;background:#141812;border:8px solid #2b3326;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.ph .notch{position:absolute;left:105px;top:22px;width:80px;height:12px;border-radius:6px;background:#2d352a}
+.ph .bar{position:absolute;left:34px;width:206px;height:26px;border-radius:13px}
+.badge{position:absolute;left:420px;top:228px;width:66px;height:66px;border-radius:50%;background:#d8423a;color:#fff;font-size:34px;font-weight:700;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(0,0,0,.35)}
+.msg{position:absolute;display:flex;align-items:center;gap:22px}
+.msg .ic{width:84px;height:84px;border-radius:22px;color:#fff;font-size:30px;font-weight:700;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(0,0,0,.3)}
+.msg .tx{background:#fff;color:#1d231a;font-size:44px;font-weight:500;padding:20px 34px;border-radius:30px;box-shadow:0 10px 26px rgba(0,0,0,.28);white-space:nowrap}
+.msg .tag{font-size:30px;font-weight:700;color:#fff;padding:8px 18px;border-radius:999px;background:#b0352c;white-space:nowrap}
+.rep{position:absolute;width:640px;border-radius:22px;padding:22px 30px;font-size:34px;box-shadow:0 12px 30px rgba(0,0,0,.35)}
+.rep small{display:block;font-size:22px;font-weight:700;letter-spacing:2px;text-transform:uppercase;opacity:.7;margin-bottom:8px}
+#cap{position:absolute;left:48px;bottom:44px;display:flex;border-radius:14px;overflow:hidden;box-shadow:0 8px 30px rgba(0,0,0,.4)}
+#cap .t{padding:18px 26px;color:#fff;font-size:36px;font-weight:700;white-space:nowrap}
+#cap .s{padding:18px 28px;background:rgba(18,22,16,.92);color:#fff;font-size:34px;font-weight:500;white-space:nowrap}
+#chip{position:absolute;left:48px;top:40px;display:flex;align-items:center;gap:14px;padding:12px 24px 12px 18px;border-radius:999px;color:#fff;font-size:30px;font-weight:600;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+#chip i{display:inline-block;width:14px;height:14px;border-radius:50%;background:#fff}
+#chip small{font-size:24px;font-weight:500;padding:4px 14px;border-radius:999px;background:rgba(0,0,0,.22)}
+#leg{position:absolute;right:40px;top:32px;background:rgba(22,26,20,.88);border-radius:16px;padding:14px 18px;display:flex;flex-direction:column;gap:8px}
+#leg .r{display:flex;align-items:center;gap:10px;color:#fff;font-size:20px;font-weight:600}
+#leg .r b{width:120px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#leg .p{width:92px;text-align:center;font-size:16px;font-weight:600;padding:4px 0;border-radius:999px;color:#fff}
+.stat{position:absolute;top:320px;width:470px;height:250px;border-radius:24px;background:#f4f1e6;box-shadow:0 14px 34px rgba(0,0,0,.35);padding:32px 40px;box-sizing:border-box}
+.stat small{display:block;font-size:24px;font-weight:700;letter-spacing:2px;color:#5b6150}
+.stat b{display:block;font-size:120px;font-weight:600;line-height:1;color:#22301b;margin-top:8px}
+.stat span{font-size:24px;color:#6b705f}
+.closed{position:absolute;left:250px;top:630px;width:1470px;height:150px;border-radius:24px;border:4px solid;display:flex;align-items:center;gap:40px;padding:0 50px;box-sizing:border-box;color:#fff}
+.closed small{font-size:26px;font-weight:700;letter-spacing:3px;opacity:.8}
+.closed b{font-size:84px;font-weight:600}
+#fade{position:absolute;inset:0;background:#0d120b}
+.end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:44px}
+.logo{display:flex;align-items:center;gap:26px;padding:30px 54px;border-radius:22px;box-shadow:0 14px 34px rgba(0,0,0,.25);border-bottom:6px solid}
+.end h1{font-weight:600;font-size:84px;margin:0;text-align:center;max-width:1700px}
+.end .cta{font-size:38px;font-weight:700;color:#fff;padding:18px 40px;border-radius:999px}
+.end .who{font-size:32px;color:#4a5040}
+</style></head><body>
+<div id="bg"></div><div id="stage"></div><div id="fade"></div>
+<script>
+/* window.FILM = {
+     main, accent, band, bg, ink, headFont,           colours (hex) and the display font
+     logoIcon, logoWord,                                data URIs (light versions, shown on the band colour)
+     incoming:[[kind,label,text],...] up to 5,          kind: wa|ig|em|bk|web|ms
+     channelsLine, leakTags:[...], badReplies:[[who,text],[who,text]], leakCaption:[title,sub],
+     gm:{role,date,stats:[[label,value,was],...x3],closed}, legDef:[[name,color],...],
+     endLine, cta, contact } */
+const C={wa:'#3fbf5f',ig:'#d63c74',em:'#3d7ae6',bk:'#41a5e6',web:'#3aa58f',ms:'#4a78c8'};
+const POS=[[470,150],[690,310],[470,470],[690,630],[470,790]];
+function cl(x){return Math.max(0,Math.min(1,x));}
+function ez(k){k=cl(k);return k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;}
+function mix(a,b,k){const p=s=>[1,3,5].map(i=>parseInt(s.slice(i,i+2),16));const x=p(a),y=p(b);return 'rgb('+x.map((v,i)=>Math.round(v+(y[i]-v)*k)).join(',')+')';}
+function shade(a,k){return mix(a,k<0?'#000000':'#ffffff',Math.abs(k));}
+function cap(t,s,c){return `<div id="cap"><div class="t" style="background:${c}">${t}</div><div class="s">${s}</div></div>`;}
+function phone(n,grey){const cols=FILM.incoming.map(m=>C[m[0]]||'#888');return `<div class="ph"><div class="notch"></div>${cols.slice(0,n).map((c,i)=>`<div class="bar" style="top:${70+i*48}px;background:${grey?'#59605a':c}"></div>`).join('')}</div>`+(n?`<div class="badge">${n}</div>`:'');}
+function render(scene,t,dur){
+  const F=window.FILM, bg=document.getElementById('bg'), st=document.getElementById('stage');
+  let fade=Math.max(1-t/0.45,0,(t-(dur-0.4))/0.4); document.getElementById('fade').style.opacity=cl(fade);
+  const dark=F.bgB;
+  if(scene==='every'||scene==='leak'){
+    const k= scene==='leak'? ez(t/1.2):0;
+    bg.style.background=`radial-gradient(circle at 30% 35%, ${mix(F.bgA,'#7a3328',k)} 0%, ${mix(F.bgB,'#2a1513',k)} 70%)`;
+    const MSGS=F.incoming.slice(0,5);
+    let n= scene==='every'? MSGS.filter((m,i)=>t>0.35+i*0.6).length : MSGS.length;
+    const sh= scene==='leak'? 1-0.2*ez((t-1.3)/0.7):1;
+    let h=`<div style="position:absolute;inset:0;transform:scale(${sh});transform-origin:0 45%">`+phone(n, scene==='leak'&&k>0.5);
+    MSGS.forEach((m,i)=>{
+      const tin= scene==='every'? 0.35+i*0.6 : -1; const a= scene==='every'? ez((t-tin)/0.45):1;
+      if(a<=0) return;
+      const g= scene==='leak'? ez((t-0.4-i*0.25)/0.6):0, tg=(F.leakTags||[])[i];
+      const tag= scene==='leak'&&tg&&g>0? `<span class="tag" style="opacity:${g}">${tg}</span>`:'';
+      h+=`<div class="msg" style="left:${POS[i][0]-60*(1-a)}px;top:${POS[i][1]}px;opacity:${a*(1-0.45*g)}"><div class="ic" style="background:${g>0.5?'#6b706a':(C[m[0]]||'#888')}">${m[1]}</div><div class="tx">${m[2]}</div>${tag}</div>`;
+    });
+    h+='</div>';
+    if(scene==='leak'){
+      const r1=ez((t-1.8)/0.6), r2=ez((t-2.6)/0.6), BR=F.badReplies||[];
+      if(r1>0&&BR[0]) h+=`<div class="rep" style="left:1180px;top:110px;background:#eef3fb;color:#1d2a3a;opacity:${r1}"><small>${BR[0][0]}</small>${BR[0][1]}</div>`;
+      if(r2>0&&BR[1]) h+=`<div class="rep" style="left:1176px;top:600px;background:#fde6d8;color:#3a2318;opacity:${r2}"><small>${BR[1][0]}</small>${BR[1][1]}</div>`;
+      h+=cap(F.leakCaption[0],F.leakCaption[1],'#b0352c');
+    } else h+=cap(F.everyTitle||'Guests write from everywhere',F.channelsLine,F.main);
+    st.innerHTML=h; return;
+  }
+  if(scene==='gm'){
+    bg.style.background=`radial-gradient(circle at 30% 30%, ${shade(F.accent,-0.2)} 0%, ${dark} 72%)`;
+    const G=F.gm;
+    let h=`<div id="chip" style="background:${F.main}"><i></i><span>${G.role}</span><small>${G.date}</small></div>`;
+    h+=`<div id="leg">${F.legDef.map(([n,c])=>`<div class="r"><span style="width:14px;height:14px;border-radius:4px;background:${c}"></span><b>${n}</b>`+['New','Replied','Follow-up','Sale'].map((s,j)=>`<span class="p" style="background:${j===3?'#4caf50':c}">${s}${j===3?' ✓':''}</span>`).join('')+'</div>').join('')}</div>`;
+    G.stats.slice(0,3).forEach((s,i)=>{const a=ez((t-0.4-i*0.35)/0.5); if(a>0) h+=`<div class="stat" style="left:${250+i*500}px;opacity:${a};transform:translateY(${30*(1-a)}px)"><small>${s[0].toUpperCase()}</small><b style="font-family:${F.headFont}">${s[1]}</b><span>${s[2]}</span></div>`;});
+    const a=ez((t-1.8)/0.6); if(a>0) h+=`<div class="closed" style="opacity:${a};background:${dark};border-color:${F.accent}"><small>CLOSED THIS WEEK</small><b style="font-family:${F.headFont}">${G.closed}</b></div>`;
+    h+=cap(G.role,'The week in one view: replies, follow-ups, links and sales.',F.main);
+    st.innerHTML=h; return;
+  }
+  if(scene==='end'){
+    bg.style.background=`radial-gradient(circle at 50% 45%, ${shade(F.bg,0.6)} 0%, ${F.bg} 75%)`;
+    const a=ez((t-0.2)/0.6), b=ez((t-0.9)/0.6), c=ez((t-1.5)/0.6);
+    st.innerHTML=`<div class="end"><div class="logo" style="opacity:${a};background:${F.band};border-bottom-color:${F.accent}">${F.logoIcon?`<img src="${F.logoIcon}" style="height:70px">`:''}${F.logoWord?`<img src="${F.logoWord}" style="height:40px">`:''}</div>
+    <h1 style="opacity:${b};color:${F.ink};font-family:${F.headFont}">${F.endLine}</h1>
+    <div class="cta" style="opacity:${c};background:${F.main}">${F.cta}</div>
+    <div class="who" style="opacity:${c}">${F.contact}</div></div>`;
+  }
+}
+</script></body></html>

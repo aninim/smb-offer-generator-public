@@ -1,0 +1,180 @@
+/* KS board demo hub chrome — palette/type/layout from greenhouse-board-fixed.html template.
+   No Greenhouse data or wordmark. */
+
+:root {
+  --sage: #e9ebe5;
+  --olive: #4c4e40;
+  --leaf: #8caa50;
+  --bg: #e9ebe5;
+  --col: #dfe3d6;
+  --card: #f8f9f4;
+  --card-hi: #eceee6;
+  --line: #d1d7c5;
+  --line-strong: #b9c1a8;
+  --field: #f1f3ec;
+  --ink: #3b3d31;
+  --text: #3b3d31;
+  --muted: #626655;
+  --faint: #6b6f5c;
+  --ch-email: #6f8296;
+  --ch-whatsapp: #3fa46a;
+  --ch-messenger: #5a7a9a;
+  --ch-instagram: #8d6fa6;
+  --ch-website: #4f9c88;
+  --danger: #b84e3c;
+  --ok: #6a9a3a;
+  --warn: #c48a1f;
+  --info: #3f6c8c;
+  --shadow: 0 1px 2px rgba(60, 62, 45, 0.08), 0 10px 22px -12px rgba(60, 62, 45, 0.28);
+  --head: "Gotu", "Crimson Pro", Georgia, serif;
+  --body: "Crimson Pro", Georgia, "Times New Roman", serif;
+  --meta: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--bg);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--ink);
+  font: 15px/1.45 var(--body);
+  letter-spacing: 0.01em;
+  -webkit-font-smoothing: antialiased;
+  padding-bottom: 32px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: var(--meta);
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--leaf);
+  outline-offset: 2px;
+}
+
+.ic {
+  flex: none;
+}
+
+/* Olive header band */
+.head {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--olive);
+  border-bottom: 3px solid var(--leaf);
+  color: var(--sage);
+}
+
+.head-in {
+  max-width: 1480px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding: 14px max(16px, env(safe-area-inset-right, 0px)) 14px max(16px, env(safe-area-inset-left, 0px));
+}
+
+.wordmark {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.wordmark strong {
+  font: 400 20px/1.15 var(--head);
+  letter-spacing: -0.02em;
+  color: var(--sage);
+}
+
+.tagline {
+  font: 600 10.5px/1 var(--meta);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(233, 235, 229, 0.66);
+  padding-left: 14px;
+  border-left: 1px solid rgba(233, 235, 229, 0.28);
+}
+
+.badge {
+  font: 700 10.5px/1 var(--meta);
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: #f3e6c4;
+  color: #6a4a0a;
+  letter-spacing: 0.08em;
+}
+
+.head-spacer {
+  flex: 1 1 40px;
+}
+
+.head .btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 34px;
+  padding: 0 13px;
+  border-radius: 9px;
+  border: 1px solid rgba(233, 235, 229, 0.26);
+  background: rgba(233, 235, 229, 0.12);
+  color: var(--sage);
+  font: 500 12.5px var(--meta);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.head .btn:hover {
+  background: rgba(233, 235, 229, 0.2);
+}
+
+.wrap {
+  max-width: 1480px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px max(16px, env(safe-area-inset-right, 0px)) 0 max(16px, env(safe-area-inset-left, 0px));
+}
+
+.board-note {
+  color: var(--muted);
+  font: 13px var(--meta);
+}
+
+.board-note code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12.5px;
+}
+
+@media (max-width: 660px) {
+  .head {
+    position: static;
+  }
+
+  .tagline {
+    display: none;
+  }
+}

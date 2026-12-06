@@ -1,0 +1,18 @@
+{
+  "_note": "SAMPLE pilot data for tests and as a template. Not a real business. Copy to profiles/<id>/pilot.json and replace every number with measured ones.",
+  "id": "sample-resort",
+  "currency": "₱",
+  "usdToLocal": 60,
+  "marginPct": 40,
+  "hourlyCost": 150,
+  "bar": {"multiple": 1},
+  "baseline": {"days": 14, "enquiries": 90, "medianFirstReplyMin": 180, "unanswered": 14, "directSalesValue": 72000},
+  "periods": [
+    {"label": "Days 1-14", "days": 14, "enquiries": 96, "medianFirstReplyMin": 14, "unanswered": 3,
+     "trackedSales": [{"ref": "board-b1", "value": 75000}, {"ref": "board-b7", "value": 36000}],
+     "directSalesValue": 180000, "thirdPartyFees": 0, "reviewHours": 5},
+    {"label": "Days 15-28", "days": 14, "enquiries": 88, "medianFirstReplyMin": 11, "unanswered": 2,
+     "trackedSales": [{"ref": "board-b12", "value": 45000}],
+     "directSalesValue": 110000, "thirdPartyFees": 300, "reviewHours": 4}
+  ]
+}

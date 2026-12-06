@@ -1,0 +1,6 @@
+ks-board-demo hosting+rules deploy
+Commit: 81cca3ee2ec89399e6cf14e4e288f6fc82a6e03d
+Project/site: ks-board-demo only
+Targets: hosting:demo + firestore:rules
+Authorized by Oren 16 Nov 2026 (t102s383) after QC round 4.
+No [host redacted]* targets. No billing. No Identity Platform enable.

@@ -1,0 +1,8 @@
+# BRIEF: Chatwoot live deep-test — CONTINUATION (CLI: Cursor agent CLI, model auto)
+A previous worker ran BRIEF-live.md (read /workspace/kudosurf/research/chatwoot/BRIEF-live.md for the full rules and steps) and lost connection after step 4. State:
+- Docker (static binaries, dockerd started manually) and compose project `chatwoot-test` are UP (Chatwoot v4.19.1) on http://localhost:3000. Use `sudo docker ...`.
+- Account "KS Test" (CW_ACCOUNT_ID), admin user, user API token, website inbox (id 1), API inbox (id 2, webhook_url http://host.docker.internal:8098/), email inbox created. All IDs/tokens are in /workspace/kudosurf/research/chatwoot/stack/.env (CW_* vars) — source them; never print token values.
+- bot/bot.py and widget-test/index.html exist (check they're complete/correct; fix if needed).
+- Log so far: /workspace/kudosurf/research/chatwoot/live-log.md (810 lines). APPEND to it; keep the same rules (timestamps, commands, trimmed responses, `<redacted>` for secrets; don't dump huge JSON — trim to relevant fields).
+Do steps 5–10 of BRIEF-live.md now: widget page served on :8099 + public client API visitor simulation; agent bot create + assign + listener running (nohup, record pid) + bot reply + handoff to open + latency; API inbox webhook events check; labels + custom attributes; conversation filters/meta + v2 reports pulls (record returned fields); multilingual (Spanish + Tagalog/Bisaya message) + Captain/enterprise check in CE; then the summary at the TOP of live-log.md (what worked/failed, timings, RAM, version, how to stop stack + listeners + dockerd). Leave everything running.
+Work fast; keep each command short-lived (use timeouts on curl, e.g. `curl -m 15`). If a step fails after 2 tries, log the error and move on.

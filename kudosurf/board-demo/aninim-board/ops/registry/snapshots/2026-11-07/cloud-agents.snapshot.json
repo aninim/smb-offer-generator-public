@@ -1,0 +1,1506 @@
+{
+ "meta": {
+  "schema_version": 1,
+  "immutable_snapshot": true,
+  "timezone": "Asia/Manila",
+  "note": "Historical evidence snapshot. Not live. Unknown != zero; offline != dead; usage shares are non-additive; aggregate rows (kind=aggregate) must not be summed with their children."
+ },
+ "nodes": [
+  {
+   "id": "agent-1",
+   "source_id": "bc-f707ec3c-e23b-5316-b6a4-1c240ded91fe",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Zaphod tab on board",
+   "state_observed": "finished",
+   "repo": "aninim/board",
+   "pr_url": "https://github.com/aninim/board/pull/9",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-f707ec3c-e23b-5316-b6a4-1c240ded91fe",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-2",
+   "source_id": "bc-9ce2fbea-9568-5abd-a0e1-39dab2f79f8c",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "QC read-only board PR 9",
+   "state_observed": "finished",
+   "repo": null,
+   "pr_url": null,
+   "pr_state_last_stored": null,
+   "agent_url": "https://cursor.com/agents/bc-9ce2fbea-9568-5abd-a0e1-39dab2f79f8c",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-3",
+   "source_id": "bc-4b399a02-883a-5930-89e8-12a17733a97d",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "R16: Claude CLI for quality/medium/high/money work",
+   "state_observed": "finished",
+   "repo": "aninim/ops",
+   "pr_url": "https://github.com/aninim/ops/pull/44",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-4b399a02-883a-5930-89e8-12a17733a97d",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-4",
+   "source_id": "bc-b16382fc-574f-52e7-9234-9c9152503efd",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "presend: drop date/time from message header",
+   "state_observed": "finished",
+   "repo": "aninim/ops",
+   "pr_url": "https://github.com/aninim/ops/pull/42",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-b16382fc-574f-52e7-9234-9c9152503efd",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-5",
+   "source_id": "bc-69d6b879-2f07-52b2-b41f-db7cf0ddf4cc",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Landing page: Field Notes signup conversion",
+   "state_observed": "finished",
+   "repo": "aninim/[host redacted]",
+   "pr_url": "https://github.com/aninim/[host redacted]/pull/16",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-69d6b879-2f07-52b2-b41f-db7cf0ddf4cc",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-6",
+   "source_id": "bc-bc201b0b-2b0d-5900-97f8-b59956cdf0b9",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Field Notes unsubscribe",
+   "state_observed": "finished",
+   "repo": "aninim/[host redacted]",
+   "pr_url": "https://github.com/aninim/[host redacted]/pull/15",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-bc201b0b-2b0d-5900-97f8-b59956cdf0b9",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-7",
+   "source_id": "bc-d1483a98-c93e-569b-b73c-60e05bcc3ed7",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Welcome email reply-to [email]",
+   "state_observed": "finished",
+   "repo": "aninim/[host redacted]",
+   "pr_url": "https://github.com/aninim/[host redacted]/pull/14",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-d1483a98-c93e-569b-b73c-60e05bcc3ed7",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-8",
+   "source_id": "bc-4726d41f-3dda-510a-b307-2957f636a0ae",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "[host redacted] functions: Node 20 → 22 runtime bump",
+   "state_observed": "finished",
+   "repo": "aninim/[host redacted]",
+   "pr_url": "https://github.com/aninim/[host redacted]/pull/13",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-4726d41f-3dda-510a-b307-2957f636a0ae",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-9",
+   "source_id": "bc-e9cb14cb-e92c-5e3c-a35b-5d36f8957e15",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Docs: 'Lock all' service-account + billing handover in Bohol (c89)",
+   "state_observed": "finished",
+   "repo": "aninim/ilanel-studio",
+   "pr_url": "https://github.com/aninim/ilanel-studio/pull/66",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-e9cb14cb-e92c-5e3c-a35b-5d36f8957e15",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-10",
+   "source_id": "bc-dffe8209-7b01-54d0-950f-d2442551742d",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Rules: Cursor models first (coding runtime rule)",
+   "state_observed": "finished",
+   "repo": null,
+   "pr_url": null,
+   "pr_state_last_stored": null,
+   "agent_url": "https://cursor.com/agents/bc-dffe8209-7b01-54d0-950f-d2442551742d",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-11",
+   "source_id": "bc-dd462f6b-1544-5476-81e1-8656211f0c94",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Rules: Cursor models first (coding runtime rule)",
+   "state_observed": "finished",
+   "repo": null,
+   "pr_url": null,
+   "pr_state_last_stored": null,
+   "agent_url": "https://cursor.com/agents/bc-dd462f6b-1544-5476-81e1-8656211f0c94",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-12",
+   "source_id": "bc-0632f761-c46e-519e-823c-3a1fe4161094",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Docs: Squarespace subscriber CSV export before switch-off (c43)",
+   "state_observed": "finished",
+   "repo": "aninim/ilanel-studio",
+   "pr_url": "https://github.com/aninim/ilanel-studio/pull/65",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-0632f761-c46e-519e-823c-3a1fe4161094",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-13",
+   "source_id": "bc-6ec0b0e8-0b19-5191-bd76-4679eed0dff0",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Finance tab 26.10: push withdrawals + holds",
+   "state_observed": "finished",
+   "repo": null,
+   "pr_url": null,
+   "pr_state_last_stored": null,
+   "agent_url": "https://cursor.com/agents/bc-6ec0b0e8-0b19-5191-bd76-4679eed0dff0",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-14",
+   "source_id": "bc-941fd6b5-437e-5bc4-80fd-5d6557a2e7e9",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "family-finance 26.10 notes push",
+   "state_observed": "finished",
+   "repo": null,
+   "pr_url": null,
+   "pr_state_last_stored": null,
+   "agent_url": "https://cursor.com/agents/bc-941fd6b5-437e-5bc4-80fd-5d6557a2e7e9",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-15",
+   "source_id": "bc-9559e92f-1509-5146-ad97-289a6e6e3628",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Weekly memory export 2026-10-25",
+   "state_observed": "finished",
+   "repo": null,
+   "pr_url": null,
+   "pr_state_last_stored": null,
+   "agent_url": "https://cursor.com/agents/bc-9559e92f-1509-5146-ad97-289a6e6e3628",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-16",
+   "source_id": "bc-50f17627-ac6d-5cff-9065-59598204a180",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Visayas live map tile fix",
+   "state_observed": "finished",
+   "repo": "aninim/[host redacted]-extras",
+   "pr_url": "https://github.com/aninim/[host redacted]-extras/pull/25",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-50f17627-ac6d-5cff-9065-59598204a180",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-17",
+   "source_id": "bc-9371fd73-6fc0-5c98-b3c1-ff4247552e2b",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Visayas trip page to secret path + live map",
+   "state_observed": "finished",
+   "repo": "aninim/[host redacted]-extras",
+   "pr_url": "https://github.com/aninim/[host redacted]-extras/pull/24",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-9371fd73-6fc0-5c98-b3c1-ff4247552e2b",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-18",
+   "source_id": "bc-320bd61b-1a9b-4e23-a498-3d054bbec071",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "MacBook Air protection",
+   "state_observed": "finished",
+   "repo": null,
+   "pr_url": null,
+   "pr_state_last_stored": null,
+   "agent_url": "https://cursor.com/agents/bc-320bd61b-1a9b-4e23-a498-3d054bbec071",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-19",
+   "source_id": "bc-db3eb379-a83c-5511-8044-42a762db4447",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "visayas: new route (no Moalboal, Siargao to 12 Nov)",
+   "state_observed": "finished",
+   "repo": "aninim/[host redacted]-extras",
+   "pr_url": "https://github.com/aninim/[host redacted]-extras/pull/23",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-db3eb379-a83c-5511-8044-42a762db4447",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-20",
+   "source_id": "bc-76257005-be7e-5377-9949-0511e8d21c79",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "visayas: travel times + Greenhouse booking",
+   "state_observed": "finished",
+   "repo": "aninim/[host redacted]-extras",
+   "pr_url": "https://github.com/aninim/[host redacted]-extras/pull/22",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-76257005-be7e-5377-9949-0511e8d21c79",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-21",
+   "source_id": "bc-25c28d40-c4c8-554c-8ac2-86806de44080",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Board: proof before done + per-bot trust levels",
+   "state_observed": "finished",
+   "repo": "aninim/[host redacted]-extras",
+   "pr_url": "https://github.com/aninim/[host redacted]-extras/pull/21",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-25c28d40-c4c8-554c-8ac2-86806de44080",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-22",
+   "source_id": "bc-3a8d6a39-ede3-55dc-a239-49000702c2d4",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "visayas: live marker + no-cache",
+   "state_observed": "finished",
+   "repo": "aninim/[host redacted]-extras",
+   "pr_url": "https://github.com/aninim/[host redacted]-extras/pull/20",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-3a8d6a39-ede3-55dc-a239-49000702c2d4",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-23",
+   "source_id": "bc-4ba0e04e-ce42-55c3-ad52-2106a0816f96",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "visayas: family layout v2",
+   "state_observed": "finished",
+   "repo": "aninim/[host redacted]-extras",
+   "pr_url": "https://github.com/aninim/[host redacted]-extras/pull/18",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-4ba0e04e-ce42-55c3-ad52-2106a0816f96",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-24",
+   "source_id": "bc-d34f264c-06bc-5f45-9dae-e4d864e489aa",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "visayas: option B route + Abu Dhabi kids",
+   "state_observed": "finished",
+   "repo": "aninim/[host redacted]-extras",
+   "pr_url": "https://github.com/aninim/[host redacted]-extras/pull/17",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-d34f264c-06bc-5f45-9dae-e4d864e489aa",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-25",
+   "source_id": "bc-17b084cd-22b9-50e6-9ff9-c7b364a1867b",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "board: drop Done confirm popup",
+   "state_observed": "finished",
+   "repo": "aninim/[host redacted]-extras",
+   "pr_url": "https://github.com/aninim/[host redacted]-extras/pull/14",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-17b084cd-22b9-50e6-9ff9-c7b364a1867b",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-26",
+   "source_id": "bc-cf89a3cc-d202-5120-9898-eb6fee1c01c6",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "ILANEL pre-launch fixes: enquire on no-price variations, GST once, schema, SEO",
+   "state_observed": "finished",
+   "repo": "aninim/ilanel-poc",
+   "pr_url": "https://github.com/aninim/ilanel-poc/pull/24",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-cf89a3cc-d202-5120-9898-eb6fee1c01c6",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-27",
+   "source_id": "bc-1eece5c2-1015-56b4-b217-eb937116f2dc",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Visayas site: open-week options with Manila return routes",
+   "state_observed": "finished",
+   "repo": "aninim/[host redacted]-extras",
+   "pr_url": "https://github.com/aninim/[host redacted]-extras/pull/12",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-1eece5c2-1015-56b4-b217-eb937116f2dc",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-28",
+   "source_id": "bc-0252f3d1-7e7c-5d59-8cbc-8d08175290dc",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Fix gmail-inbox-agent urgent relay",
+   "state_observed": "finished",
+   "repo": "aninim/ops",
+   "pr_url": "https://github.com/aninim/ops/pull/13",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-0252f3d1-7e7c-5d59-8cbc-8d08175290dc",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-29",
+   "source_id": "bc-50032827-5a54-46ed-a004-d728d928303f",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "חיפוש מזוודות אילת",
+   "state_observed": "finished",
+   "repo": null,
+   "pr_url": null,
+   "pr_state_last_stored": null,
+   "agent_url": "https://cursor.com/agents/bc-50032827-5a54-46ed-a004-d728d928303f",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-30",
+   "source_id": "bc-8d876551-aa2e-5f86-9cc5-67a196d666d5",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "TQQQ research wrap-up memo (park)",
+   "state_observed": "finished",
+   "repo": "aninim/algo-lab",
+   "pr_url": "https://github.com/aninim/algo-lab/pull/25",
+   "pr_state_last_stored": "draft",
+   "agent_url": "https://cursor.com/agents/bc-8d876551-aa2e-5f86-9cc5-67a196d666d5",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-31",
+   "source_id": "bc-c9219e25-7a35-5b82-b602-481f615a75d5",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Family Q: fixed-slice rebalance rules (Era 1+2 only)",
+   "state_observed": "finished",
+   "repo": "aninim/algo-lab",
+   "pr_url": "https://github.com/aninim/algo-lab/pull/24",
+   "pr_state_last_stored": "draft",
+   "agent_url": "https://cursor.com/agents/bc-c9219e25-7a35-5b82-b602-481f615a75d5",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-32",
+   "source_id": "bc-49283835-1f88-5a19-b8b4-c52d0b6f086e",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Era 3 one-look: P1 only (2010-now)",
+   "state_observed": "finished",
+   "repo": "aninim/algo-lab",
+   "pr_url": "https://github.com/aninim/algo-lab/pull/23",
+   "pr_state_last_stored": "draft",
+   "agent_url": "https://cursor.com/agents/bc-49283835-1f88-5a19-b8b4-c52d0b6f086e",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-33",
+   "source_id": "bc-2bd0106d-ef6f-5d75-afcb-f86ba2ea9424",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Era 2 one-look: fixed 37% vs N2 vs P1 (2000-2009)",
+   "state_observed": "finished",
+   "repo": "aninim/algo-lab",
+   "pr_url": "https://github.com/aninim/algo-lab/pull/22",
+   "pr_state_last_stored": "draft",
+   "agent_url": "https://cursor.com/agents/bc-2bd0106d-ef6f-5d75-afcb-f86ba2ea9424",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-34",
+   "source_id": "bc-26f51bc6-b514-5dbd-8b62-fbde99c7a368",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Family P: combined N2 trim + O4 crash cut (Era 1)",
+   "state_observed": "finished",
+   "repo": "aninim/algo-lab",
+   "pr_url": "https://github.com/aninim/algo-lab/pull/21",
+   "pr_state_last_stored": "draft",
+   "agent_url": "https://cursor.com/agents/bc-26f51bc6-b514-5dbd-8b62-fbde99c7a368",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-35",
+   "source_id": "bc-42a0f5ee-4a63-521d-9698-f5fec03a3b3f",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Hide dead footer links",
+   "state_observed": "finished",
+   "repo": "aninim/ilanel-poc",
+   "pr_url": "https://github.com/aninim/ilanel-poc/pull/19",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-42a0f5ee-4a63-521d-9698-f5fec03a3b3f",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-36",
+   "source_id": "bc-966c3176-3bb9-5194-98f8-30fb52fc6c7d",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Family O: drop exits gated by Nasdaq volume + Silver Flow",
+   "state_observed": "finished",
+   "repo": "aninim/algo-lab",
+   "pr_url": "https://github.com/aninim/algo-lab/pull/20",
+   "pr_state_last_stored": "draft",
+   "agent_url": "https://cursor.com/agents/bc-966c3176-3bb9-5194-98f8-30fb52fc6c7d",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-37",
+   "source_id": "bc-91cf0c63-c21e-5f92-92ec-5650df52a594",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Pre-launch B: Squarespace CDN images into WP media",
+   "state_observed": "finished",
+   "repo": "aninim/ilanel-poc",
+   "pr_url": "https://github.com/aninim/ilanel-poc/pull/18",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-91cf0c63-c21e-5f92-92ec-5650df52a594",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-38",
+   "source_id": "bc-46778225-1a32-500d-a851-5bccbeecf709",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Hub: refresh My Finance board (29.09)",
+   "state_observed": "finished",
+   "repo": "aninim/[host redacted]-extras",
+   "pr_url": "https://github.com/aninim/[host redacted]-extras/pull/7",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-46778225-1a32-500d-a851-5bccbeecf709",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-39",
+   "source_id": "bc-d45a4ac7-e68e-580c-bddd-1021a2d5efab",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Family N: faithful Whitelight rebuild",
+   "state_observed": "finished",
+   "repo": "aninim/algo-lab",
+   "pr_url": "https://github.com/aninim/algo-lab/pull/19",
+   "pr_state_last_stored": "draft",
+   "agent_url": "https://cursor.com/agents/bc-d45a4ac7-e68e-580c-bddd-1021a2d5efab",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-40",
+   "source_id": "bc-f8e338ae-5fac-5fbc-a696-cf7eb208ed1c",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Family M: Malik TQQQ/SQQQ manual regime markers",
+   "state_observed": "finished",
+   "repo": "aninim/algo-lab",
+   "pr_url": "https://github.com/aninim/algo-lab/pull/18",
+   "pr_state_last_stored": "draft",
+   "agent_url": "https://cursor.com/agents/bc-f8e338ae-5fac-5fbc-a696-cf7eb208ed1c",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-41",
+   "source_id": "bc-25dba53b-468c-5f52-9bb5-863bfb9a2f23",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Family L: Bobdog indicator trials L1-L5 (Era 1)",
+   "state_observed": "finished",
+   "repo": "aninim/algo-lab",
+   "pr_url": "https://github.com/aninim/algo-lab/pull/17",
+   "pr_state_last_stored": "draft",
+   "agent_url": "https://cursor.com/agents/bc-25dba53b-468c-5f52-9bb5-863bfb9a2f23",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-42",
+   "source_id": "bc-9dc48c17-1378-5355-a1c7-275c6c9e30f4",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Pre-launch A: noindex staging, drop fade-in, shop grid gap",
+   "state_observed": "finished",
+   "repo": "aninim/ilanel-poc",
+   "pr_url": "https://github.com/aninim/ilanel-poc/pull/17",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-9dc48c17-1378-5355-a1c7-275c6c9e30f4",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-43",
+   "source_id": "bc-3f929028-43a4-58e8-992d-6476c818a88f",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Dashboard password gate",
+   "state_observed": "finished",
+   "repo": "aninim/[host redacted]-extras",
+   "pr_url": "https://github.com/aninim/[host redacted]-extras/pull/6",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-3f929028-43a4-58e8-992d-6476c818a88f",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-44",
+   "source_id": "bc-9b3f7f66-0b03-5fe2-aa9c-d6b094ac7c59",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Strategy matrix + free-data overnight queue (retry)",
+   "state_observed": "finished",
+   "repo": "aninim/algo-lab",
+   "pr_url": "https://github.com/aninim/algo-lab/pull/16",
+   "pr_state_last_stored": "draft",
+   "agent_url": "https://cursor.com/agents/bc-9b3f7f66-0b03-5fe2-aa9c-d6b094ac7c59",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-45",
+   "source_id": "bc-638c737a-a518-59bc-9304-91151fc4d5e4",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Strategy matrix + free-data overnight backtest queue",
+   "state_observed": "finished",
+   "repo": null,
+   "pr_url": null,
+   "pr_state_last_stored": null,
+   "agent_url": "https://cursor.com/agents/bc-638c737a-a518-59bc-9304-91151fc4d5e4",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-46",
+   "source_id": "bc-dd48d1df-4fe0-5b6e-9bbe-3d1f29730d4d",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "dashboard hub tabs: Ops + Finance + Meitav",
+   "state_observed": "finished",
+   "repo": "aninim/[host redacted]-extras",
+   "pr_url": "https://github.com/aninim/[host redacted]-extras/pull/5",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-dd48d1df-4fe0-5b6e-9bbe-3d1f29730d4d",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-47",
+   "source_id": "bc-157f5639-3cd5-591f-a873-22cd12c52e3f",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "ops: Gmail inbox agent",
+   "state_observed": "finished",
+   "repo": "aninim/ops",
+   "pr_url": "https://github.com/aninim/ops/pull/12",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-157f5639-3cd5-591f-a873-22cd12c52e3f",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-48",
+   "source_id": "bc-b8223cac-4cd2-5db9-9646-cf3aa2b854a6",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Gmail live screener + clean",
+   "state_observed": "finished",
+   "repo": null,
+   "pr_url": null,
+   "pr_state_last_stored": null,
+   "agent_url": "https://cursor.com/agents/bc-b8223cac-4cd2-5db9-9646-cf3aa2b854a6",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-49",
+   "source_id": "bc-7786996e-d996-5798-8eb5-511ac45c442a",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "visayas: add My Maps CTA",
+   "state_observed": "finished",
+   "repo": "aninim/[host redacted]-extras",
+   "pr_url": "https://github.com/aninim/[host redacted]-extras/pull/3",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-7786996e-d996-5798-8eb5-511ac45c442a",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-50",
+   "source_id": "bc-4a7a01c3-b4da-5355-a1af-9571d46d47d2",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Visayas: photos, EN toggle, Maps list",
+   "state_observed": "finished",
+   "repo": "aninim/[host redacted]-extras",
+   "pr_url": "https://github.com/aninim/[host redacted]-extras/pull/2",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-4a7a01c3-b4da-5355-a1af-9571d46d47d2",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-51",
+   "source_id": "bc-e512c100-bed4-59b8-9e1a-317673369444",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Publish Siargao-first Visayas trip page",
+   "state_observed": "finished",
+   "repo": "aninim/[host redacted]-extras",
+   "pr_url": "https://github.com/aninim/[host redacted]-extras/pull/1",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-e512c100-bed4-59b8-9e1a-317673369444",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-52",
+   "source_id": "bc-98b12a2f-9f68-475b-9710-bd6be080dcf8",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Soft launch: remove Skool CTAs from landing + welcome",
+   "state_observed": "finished",
+   "repo": "aninim/[host redacted]",
+   "pr_url": "https://github.com/aninim/[host redacted]/pull/3",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-98b12a2f-9f68-475b-9710-bd6be080dcf8",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-53",
+   "source_id": "bc-1e8ab72e-0617-4de7-9c24-706ba929b902",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Harden captureEmail Resend error handling",
+   "state_observed": "finished",
+   "repo": "aninim/[host redacted]",
+   "pr_url": "https://github.com/aninim/[host redacted]/pull/2",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-1e8ab72e-0617-4de7-9c24-706ba929b902",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-54",
+   "source_id": "bc-0d0ac226-029f-4edc-afce-bbf6cd383e9a",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "LETF Family K Era 1 binary gates",
+   "state_observed": "finished",
+   "repo": "aninim/algo-lab",
+   "pr_url": "https://github.com/aninim/algo-lab/pull/15",
+   "pr_state_last_stored": "open",
+   "agent_url": "https://cursor.com/agents/bc-0d0ac226-029f-4edc-afce-bbf6cd383e9a",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-55",
+   "source_id": "bc-662e3eec-d3aa-4159-a5eb-97d0692b5ee9",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Add token_hygiene to doctor",
+   "state_observed": "finished",
+   "repo": "aninim/ops",
+   "pr_url": "https://github.com/aninim/ops/pull/8",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-662e3eec-d3aa-4159-a5eb-97d0692b5ee9",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-56",
+   "source_id": "bc-9a481225-2784-4ab7-b076-1eeca8738da7",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "LETF post-I/J lesson memo pause",
+   "state_observed": "finished",
+   "repo": "aninim/algo-lab",
+   "pr_url": "https://github.com/aninim/algo-lab/pull/14",
+   "pr_state_last_stored": "open",
+   "agent_url": "https://cursor.com/agents/bc-9a481225-2784-4ab7-b076-1eeca8738da7",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-57",
+   "source_id": "bc-4895a908-f62b-410e-bdff-a3bd384a728b",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "LETF Family J Era 1 register",
+   "state_observed": "finished",
+   "repo": "aninim/algo-lab",
+   "pr_url": "https://github.com/aninim/algo-lab/pull/13",
+   "pr_state_last_stored": "open",
+   "agent_url": "https://cursor.com/agents/bc-4895a908-f62b-410e-bdff-a3bd384a728b",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-58",
+   "source_id": "bc-b02f35d6-e7d3-4365-a968-5571199030f7",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "LETF Family I Era 1 register",
+   "state_observed": "finished",
+   "repo": "aninim/algo-lab",
+   "pr_url": "https://github.com/aninim/algo-lab/pull/12",
+   "pr_state_last_stored": "open",
+   "agent_url": "https://cursor.com/agents/bc-b02f35d6-e7d3-4365-a968-5571199030f7",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-59",
+   "source_id": "bc-269e26e1-84ac-456e-8186-887535aff230",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "LETF A2-A4 Era1/2 after freeze",
+   "state_observed": "finished",
+   "repo": "aninim/algo-lab",
+   "pr_url": "https://github.com/aninim/algo-lab/pull/11",
+   "pr_state_last_stored": "open",
+   "agent_url": "https://cursor.com/agents/bc-269e26e1-84ac-456e-8186-887535aff230",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-60",
+   "source_id": "bc-6438049f-355e-4db0-a12d-0b64b8249ca4",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "LETF-30 §5.9 no-promote freeze memo",
+   "state_observed": "finished",
+   "repo": "aninim/algo-lab",
+   "pr_url": "https://github.com/aninim/algo-lab/pull/10",
+   "pr_state_last_stored": "open",
+   "agent_url": "https://cursor.com/agents/bc-6438049f-355e-4db0-a12d-0b64b8249ca4",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-61",
+   "source_id": "bc-fe8704bb-c939-46f9-8473-f8d59a0fef78",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "LETF-30 §5.8 Era3 one look",
+   "state_observed": "finished",
+   "repo": "aninim/algo-lab",
+   "pr_url": "https://github.com/aninim/algo-lab/pull/9",
+   "pr_state_last_stored": "open",
+   "agent_url": "https://cursor.com/agents/bc-fe8704bb-c939-46f9-8473-f8d59a0fef78",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-62",
+   "source_id": "bc-61d43ca8-bffd-4ef6-a95b-6bf5305c115a",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "LETF-30 §5.7 Families E F overlays",
+   "state_observed": "finished",
+   "repo": "aninim/algo-lab",
+   "pr_url": "https://github.com/aninim/algo-lab/pull/8",
+   "pr_state_last_stored": "open",
+   "agent_url": "https://cursor.com/agents/bc-61d43ca8-bffd-4ef6-a95b-6bf5305c115a",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-63",
+   "source_id": "bc-3112ab0c-6cec-4ab6-8cab-c784305535d5",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "LETF-30 §5.6 Families C D G",
+   "state_observed": "finished",
+   "repo": "aninim/algo-lab",
+   "pr_url": "https://github.com/aninim/algo-lab/pull/7",
+   "pr_state_last_stored": "open",
+   "agent_url": "https://cursor.com/agents/bc-3112ab0c-6cec-4ab6-8cab-c784305535d5",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-64",
+   "source_id": "bc-70092a10-794a-4ffc-9d4e-d8eea9cd83c3",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "LETF-30 §5.5 Family B thesis",
+   "state_observed": "finished",
+   "repo": "aninim/algo-lab",
+   "pr_url": "https://github.com/aninim/algo-lab/pull/6",
+   "pr_state_last_stored": "open",
+   "agent_url": "https://cursor.com/agents/bc-70092a10-794a-4ffc-9d4e-d8eea9cd83c3",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-65",
+   "source_id": "bc-5221c715-9003-46cd-9f41-88cdc486083a",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "LETF-30 §5.4 A1 baseline",
+   "state_observed": "finished",
+   "repo": "aninim/algo-lab",
+   "pr_url": "https://github.com/aninim/algo-lab/pull/5",
+   "pr_state_last_stored": "open",
+   "agent_url": "https://cursor.com/agents/bc-5221c715-9003-46cd-9f41-88cdc486083a",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-66",
+   "source_id": "bc-b0ceb6e3-f6bb-4aa4-ba8d-85f67e001b34",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "LETF-30 §5.3 attribution A3",
+   "state_observed": "finished",
+   "repo": "aninim/algo-lab",
+   "pr_url": "https://github.com/aninim/algo-lab/pull/4",
+   "pr_state_last_stored": "draft",
+   "agent_url": "https://cursor.com/agents/bc-b0ceb6e3-f6bb-4aa4-ba8d-85f67e001b34",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-67",
+   "source_id": "bc-8e92915e-bbe1-4db6-8128-8d65acc38b8d",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "LETF-30 §5.1 offline data layer",
+   "state_observed": "finished",
+   "repo": "aninim/algo-lab",
+   "pr_url": "https://github.com/aninim/algo-lab/pull/3",
+   "pr_state_last_stored": "draft",
+   "agent_url": "https://cursor.com/agents/bc-8e92915e-bbe1-4db6-8128-8d65acc38b8d",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-68",
+   "source_id": "bc-010b16ba-1507-4fb7-9df1-47a1d523bfbb",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "LETF-30 P2b NAV + implementation term",
+   "state_observed": "finished",
+   "repo": "aninim/algo-lab",
+   "pr_url": "https://github.com/aninim/algo-lab/pull/2",
+   "pr_state_last_stored": "draft",
+   "agent_url": "https://cursor.com/agents/bc-010b16ba-1507-4fb7-9df1-47a1d523bfbb",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-69",
+   "source_id": "bc-e9b8f017-3b9c-418c-b07e-b9b819746517",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "LETF-30 P2 validate_against_real",
+   "state_observed": "finished",
+   "repo": "aninim/algo-lab",
+   "pr_url": "https://github.com/aninim/algo-lab/pull/1",
+   "pr_state_last_stored": "open",
+   "agent_url": "https://cursor.com/agents/bc-e9b8f017-3b9c-418c-b07e-b9b819746517",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-70",
+   "source_id": "bc-5f83b3c5-269c-4a75-885a-1332af9750c1",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Light Art uncrop + overlay only (no Design hero)",
+   "state_observed": "finished",
+   "repo": "aninim/ilanel-poc",
+   "pr_url": "https://github.com/aninim/ilanel-poc/pull/15",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-5f83b3c5-269c-4a75-885a-1332af9750c1",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-71",
+   "source_id": "bc-68ba0c46-7022-437a-adaa-b607160a38e0",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Transparent header on Design + Light Art like home",
+   "state_observed": "finished",
+   "repo": "aninim/ilanel-poc",
+   "pr_url": "https://github.com/aninim/ilanel-poc/pull/14",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-68ba0c46-7022-437a-adaa-b607160a38e0",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-72",
+   "source_id": "bc-2f3204ac-8e3c-4cf9-b85c-7a096505187c",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Design rename + Light Art/Projects gold-oboe align",
+   "state_observed": "finished",
+   "repo": "aninim/ilanel-poc",
+   "pr_url": "https://github.com/aninim/ilanel-poc/pull/13",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-2f3204ac-8e3c-4cf9-b85c-7a096505187c",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-73",
+   "source_id": "bc-3d929615-ba0f-4fb7-9c3d-633e6096c447",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Harden header cart helper call",
+   "state_observed": "finished",
+   "repo": "aninim/ilanel-poc",
+   "pr_url": "https://github.com/aninim/ilanel-poc/pull/11",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-3d929615-ba0f-4fb7-9c3d-633e6096c447",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-74",
+   "source_id": "bc-0e211459-9a85-41c4-b286-08818b0db230",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Revert #9 chrome; keep hero+fonts",
+   "state_observed": "finished",
+   "repo": "aninim/ilanel-poc",
+   "pr_url": "https://github.com/aninim/ilanel-poc/pull/10",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-0e211459-9a85-41c4-b286-08818b0db230",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-75",
+   "source_id": "bc-84fb46e2-a1b5-482a-9821-fa78bc0682f4",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Skin pass: chrome hero type toward gold-oboe",
+   "state_observed": "finished",
+   "repo": "aninim/ilanel-poc",
+   "pr_url": "https://github.com/aninim/ilanel-poc/pull/9",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-84fb46e2-a1b5-482a-9821-fa78bc0682f4",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-76",
+   "source_id": "bc-868870fb-4fe7-4b89-b002-ec1c360884f3",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Reddit egress probe",
+   "state_observed": "finished",
+   "repo": null,
+   "pr_url": null,
+   "pr_state_last_stored": null,
+   "agent_url": "https://cursor.com/agents/bc-868870fb-4fe7-4b89-b002-ec1c360884f3",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-77",
+   "source_id": "bc-2b801a20-e8a7-4807-afab-c266a636adc6",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "products and variation for SKU key",
+   "state_observed": "finished",
+   "repo": "aninim/ilanel-poc",
+   "pr_url": "https://github.com/aninim/ilanel-poc/pull/8",
+   "pr_state_last_stored": "draft",
+   "agent_url": "https://cursor.com/agents/bc-2b801a20-e8a7-4807-afab-c266a636adc6",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-78",
+   "source_id": "bc-f3bffe95-5533-43b2-9174-826ff301feaf",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Rebase and merge conflicting PRs #3 and #1",
+   "state_observed": "finished",
+   "repo": "aninim/ilanel-poc",
+   "pr_url": "https://github.com/aninim/ilanel-poc/pull/3",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-f3bffe95-5533-43b2-9174-826ff301feaf",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-79",
+   "source_id": "bc-f71cdca2-7eb5-41b8-a875-1931135bd6b9",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Add header cart icon",
+   "state_observed": "finished",
+   "repo": "aninim/ilanel-poc",
+   "pr_url": "https://github.com/aninim/ilanel-poc/pull/6",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-f71cdca2-7eb5-41b8-a875-1931135bd6b9",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-80",
+   "source_id": "bc-c5658d72-d6a9-413b-a479-c8ae5f244134",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Delete empty shipping catch-all zone",
+   "state_observed": "finished",
+   "repo": "aninim/ilanel-poc",
+   "pr_url": "https://github.com/aninim/ilanel-poc/pull/7",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-c5658d72-d6a9-413b-a479-c8ae5f244134",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-81",
+   "source_id": "bc-2cce2e58-13f3-47aa-b7a2-d0057efbae23",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "docs: Grok Bot / CoS operating model",
+   "state_observed": "finished",
+   "repo": "aninim/ops",
+   "pr_url": "https://github.com/aninim/ops/pull/1",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-2cce2e58-13f3-47aa-b7a2-d0057efbae23",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-82",
+   "source_id": "bc-e1f077b7-41d4-40db-a25c-29f2951af875",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "docs: GitHub MCP via gh",
+   "state_observed": "finished",
+   "repo": "aninim/ops",
+   "pr_url": "https://github.com/aninim/ops/pull/2",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-e1f077b7-41d4-40db-a25c-29f2951af875",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-83",
+   "source_id": "bc-e9e6f006-a730-41a9-842c-d8c99f246a83",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Fix nested shipping classes for [amount]",
+   "state_observed": "finished",
+   "repo": "aninim/ilanel-poc",
+   "pr_url": "https://github.com/aninim/ilanel-poc/pull/5",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-e9e6f006-a730-41a9-842c-d8c99f246a83",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-84",
+   "source_id": "bc-d5092553-053e-4622-8821-16e8fabb358f",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Add biotech sleeve theses",
+   "state_observed": "finished",
+   "repo": null,
+   "pr_url": null,
+   "pr_state_last_stored": null,
+   "agent_url": "https://cursor.com/agents/bc-d5092553-053e-4622-8821-16e8fabb358f",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-85",
+   "source_id": "bc-c18c995f-695a-4893-abb4-bf1e9317e2d7",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Catalog, shipping, Stripe wiring",
+   "state_observed": "finished",
+   "repo": "aninim/ilanel-poc",
+   "pr_url": "https://github.com/aninim/ilanel-poc/pull/4",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-c18c995f-695a-4893-abb4-bf1e9317e2d7",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-86",
+   "source_id": "bc-679b0ce7-ff84-42ea-b502-cc6fb2072dfe",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Move WP look toward jgdw",
+   "state_observed": "finished",
+   "repo": "aninim/ilanel-poc",
+   "pr_url": "https://github.com/aninim/ilanel-poc/pull/3",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-679b0ce7-ff84-42ea-b502-cc6fb2072dfe",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-87",
+   "source_id": "bc-d9006f3a-7474-4742-8584-a9ed1afb1798",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Swap ILANEL header wordmark",
+   "state_observed": "finished",
+   "repo": "aninim/ilanel-poc",
+   "pr_url": "https://github.com/aninim/ilanel-poc/pull/2",
+   "pr_state_last_stored": "merged",
+   "agent_url": "https://cursor.com/agents/bc-d9006f3a-7474-4742-8584-a9ed1afb1798",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:05:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  },
+  {
+   "id": "agent-88",
+   "source_id": "bc-54f2e0b9-9d18-5aa8-9cd4-4cfb23a3c6e1",
+   "kind": "cloud_agent",
+   "owner": "Cursor cloud",
+   "name": "Validate weekly job search and repair proven breakage",
+   "state_observed": "finished",
+   "repo": "aninim/job-search",
+   "pr_url": null,
+   "pr_state_last_stored": null,
+   "agent_url": "https://cursor.com/agents/bc-54f2e0b9-9d18-5aa8-9cd4-4cfb23a3c6e1",
+   "evidence": {
+    "source": "cloud-agent list",
+    "snapshot_at": "2026-11-07T10:10:00+08:00",
+    "freshness": "snapshot, not live; PR state not re-checked"
+   }
+  }
+ ]
+}

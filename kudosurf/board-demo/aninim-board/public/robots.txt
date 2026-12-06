@@ -1,0 +1,3 @@
+# Personal staging build. Not for indexing.
+User-agent: *
+Disallow: /

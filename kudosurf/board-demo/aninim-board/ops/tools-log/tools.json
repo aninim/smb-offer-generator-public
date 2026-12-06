@@ -1,0 +1,274 @@
+{
+  "version": 1,
+  "updated_at": "2026-11-10",
+  "tools": [
+    {
+      "id": "local-model-layer",
+      "name": "Local model layer",
+      "what": "Ollama qwen3:8b on the Mac; five launchd jobs (tech_heartbeat_ai Thu 14:00, ha_log_digest daily 07:30, inbox_first_pass daily 08:00, bot_review_preread Mon 09:00, change_watcher daily 12:00); Mac syncs the push queue to the Asi receiver on port 8787 over Tailscale every 5 min; Asi \"Local Model Push Relay\" forwards to Home Assistant. Upgrade path is qwen3:14b.",
+      "where": [
+        "Mac",
+        "Asi"
+      ],
+      "trigger": "launchd schedules plus every 5 min Tailscale push sync; Asi relay task",
+      "owner": "DevOps bot",
+      "status": "working",
+      "last_verified": "2026-11-09",
+      "path": "~/ws/system/ops/local-model/ (record: /workspace/local-model-product/record.md)",
+      "unverified": false
+    },
+    {
+      "id": "tech-heartbeat",
+      "name": "Tech Heartbeat",
+      "what": "Weekly tech/devops digest (stdlib RSS, no AI, no tokens). Replaces the daily HA News Watch. One HA mobile push plus a markdown digest.",
+      "where": [
+        "Asi"
+      ],
+      "trigger": "Thu 14:00 Asia/Manila",
+      "owner": "DevOps bot",
+      "status": "working",
+      "last_verified": "2026-11-07",
+      "path": "C:\\Users\\anini\\ws\\system\\ops\\tools\\tech_heartbeat.py (box backup: /workspace/local-model-product/backups/tech_heartbeat.py)",
+      "unverified": false
+    },
+    {
+      "id": "ha-news-watch",
+      "name": "HA News Watch",
+      "what": "Daily Home Assistant community/docs RSS digest. Replaced by Tech Heartbeat; task left disabled, source kept.",
+      "where": [
+        "Asi"
+      ],
+      "trigger": "disabled (was daily)",
+      "owner": "DevOps bot",
+      "status": "disabled",
+      "last_verified": "2026-11-07",
+      "path": "ops/tools/ha_news_watch.py (aninim/ops)",
+      "unverified": false
+    },
+    {
+      "id": "ha-event-listener",
+      "name": "HA event listener",
+      "what": "LAN listener for Home Assistant Green events; forwards validated events to OpenClaw's loopback hook.",
+      "where": [
+        "Asi"
+      ],
+      "trigger": "logon (runs as a scheduled task)",
+      "owner": "DevOps bot",
+      "status": "working",
+      "last_verified": "2026-11-07",
+      "path": "ops/tools/ha-event-listener.py (aninim/ops)",
+      "unverified": false
+    },
+    {
+      "id": "ha-sunburn-west-roller",
+      "name": "West roller sunburn rule",
+      "what": "Home Assistant automation that manages the west roller for sunburn protection (with open/close/stop/sunset companions).",
+      "where": [
+        "HA"
+      ],
+      "trigger": "HA automation (sun / cover events)",
+      "owner": "DevOps bot",
+      "status": "working",
+      "last_verified": "2026-11-07",
+      "path": "HA automation.sunburn_west_roller (export: /workspace/ha-audit/automations.json)",
+      "unverified": false
+    },
+    {
+      "id": "ha-opensprinkler-alerts",
+      "name": "OpenSprinkler irrigation alerts",
+      "what": "Home Assistant alerts when OpenSprinkler misses a cycle or becomes unavailable, delivered via script.meclaw_push.",
+      "where": [
+        "HA"
+      ],
+      "trigger": "HA automations grok_opensprinkler_missed_cycle and grok_opensprinkler_unavailable",
+      "owner": "DevOps bot",
+      "status": "working",
+      "last_verified": "2026-11-07",
+      "path": "HA automations in /workspace/ha-audit/new_autos.json",
+      "unverified": false
+    },
+    {
+      "id": "ha-power-internet-alerts",
+      "name": "Power and internet alerts",
+      "what": "Home Assistant notifications when power/HA comes back or the internet goes down, via script.meclaw_push.",
+      "where": [
+        "HA"
+      ],
+      "trigger": "HA automations grok_ha_started_notify and grok_internet_down",
+      "owner": "DevOps bot",
+      "status": "working",
+      "last_verified": "2026-11-07",
+      "path": "HA automations in /workspace/ha-audit/new_autos.json",
+      "unverified": false
+    },
+    {
+      "id": "ha-healthchecks-heartbeat",
+      "name": "Healthchecks heartbeat",
+      "what": "Home Assistant heartbeat ping to Healthchecks.io (rest_command.healthchecks_ping / automation grok_healthchecks_ping).",
+      "where": [
+        "HA"
+      ],
+      "trigger": "HA automation interval (healthchecks ping)",
+      "owner": "DevOps bot",
+      "status": "working",
+      "last_verified": "2026-11-07",
+      "path": "HA automation grok_healthchecks_ping (export: /workspace/ha-audit/auto_grok_healthchecks_ping.json)",
+      "unverified": false
+    },
+    {
+      "id": "matter-hub-google-home",
+      "name": "Matter Hub / Google Home bridge",
+      "what": "Home Assistant Google Home bridge (config name \"HA Google Home\", port 5540) exposing light, cover, switch, and climate domains.",
+      "where": [
+        "HA"
+      ],
+      "trigger": "always-on HA integration",
+      "owner": "DevOps bot",
+      "status": "working",
+      "last_verified": "2026-11-07",
+      "path": "HA bridge config export /workspace/ha-audit/bridge.json",
+      "unverified": false
+    },
+    {
+      "id": "ha-drive-backups",
+      "name": "HA Drive backups",
+      "what": "Asi scripts bkrun.py and bkdiag.py for Home Assistant Drive backups. Named by Oren; source files were not found under /workspace or /home/box, so this is unverified.",
+      "where": [
+        "Asi"
+      ],
+      "trigger": "unverified",
+      "owner": "DevOps bot",
+      "status": "partial",
+      "last_verified": "",
+      "path": "C:\\Users\\anini\\ws\\system\\ (bkrun.py / bkdiag.py not found on the box)",
+      "unverified": true
+    },
+    {
+      "id": "asi-keepalive",
+      "name": "Asi keepalive",
+      "what": "Hourly watchdog: checks OpenClaw gateway health, nudges visible windows, appends a keepalive log line.",
+      "where": [
+        "Asi"
+      ],
+      "trigger": "hourly scheduled task",
+      "owner": "DevOps bot",
+      "status": "working",
+      "last_verified": "2026-11-07",
+      "path": "C:\\Users\\anini\\ws\\system\\keepalive (repo copy: ops/edge/asi/keepalive/keepalive.py)",
+      "unverified": false
+    },
+    {
+      "id": "openclaw-watchdog",
+      "name": "OpenClaw watchdog",
+      "what": "Probes OpenClaw gateway health and restarts it if needed.",
+      "where": [
+        "Asi"
+      ],
+      "trigger": "every 5 minutes",
+      "owner": "DevOps bot",
+      "status": "working",
+      "last_verified": "2026-11-07",
+      "path": "ops/tools/openclaw-gateway-watchdog.ps1 (aninim/ops)",
+      "unverified": false
+    },
+    {
+      "id": "yt-study",
+      "name": "yt-study CLI",
+      "what": "Local CPU-only YouTube study tool: transcript (captions or Whisper), scene screenshots, and a manifest.json for agents.",
+      "where": [
+        "box",
+        "Mac"
+      ],
+      "trigger": "on demand (CLI / skill)",
+      "owner": "DevOps bot",
+      "status": "working",
+      "last_verified": "2026-11-10",
+      "path": "/workspace/yt-study (skill + yt_study.py); also a box workflow skill",
+      "unverified": false
+    },
+    {
+      "id": "hosted-board",
+      "name": "Hosted board",
+      "what": "Password-gated dashboard at [host redacted]-dashboard.web.app (Firebase function dashboardgate) with Board, Workflows, Zaphod, DevOps, Finance, and Meitav tabs.",
+      "where": [
+        "cloud"
+      ],
+      "trigger": "always-on",
+      "owner": "Zaphod",
+      "status": "working",
+      "last_verified": "2026-11-07",
+      "path": "https://[host redacted]-dashboard.web.app/ (repo: aninim/board, this checkout)",
+      "unverified": false
+    },
+    {
+      "id": "grokbot-net-watchdog",
+      "name": "Grok Bot net watchdog",
+      "what": "Periodic check that the Grok Bot network/runtime is up.",
+      "where": [
+        "Asi"
+      ],
+      "trigger": "every 5 minutes",
+      "owner": "DevOps bot",
+      "status": "working",
+      "last_verified": "2026-11-07",
+      "path": "ops/tools/grokbot-net-watchdog.ps1",
+      "unverified": false
+    },
+    {
+      "id": "workspace-daily-git-sync",
+      "name": "Workspace daily git sync",
+      "what": "Daily fetch / fast-forward / push across workspace repos (does not commit).",
+      "where": [
+        "Asi"
+      ],
+      "trigger": "daily 04:00 Asia/Manila",
+      "owner": "DevOps bot",
+      "status": "working",
+      "last_verified": "2026-11-07",
+      "path": "ops/tools/workspace-daily-git-sync.ps1",
+      "unverified": false
+    },
+    {
+      "id": "whatsapp-recap",
+      "name": "WhatsApp Recap",
+      "what": "Daily WhatsApp recap (no LLM in the recap itself); posts to the Zaphod outside-webhook.",
+      "where": [
+        "Asi"
+      ],
+      "trigger": "daily 23:00 Asia/Manila",
+      "owner": "DevOps bot",
+      "status": "working",
+      "last_verified": "2026-11-07",
+      "path": "ops/tools/whatsapp-monitor/recap.mjs",
+      "unverified": false
+    },
+    {
+      "id": "portfolio-backlog-sync",
+      "name": "Portfolio backlog sync",
+      "what": "Scans repo PLANNING.md files into a portfolio backlog.",
+      "where": [
+        "Asi"
+      ],
+      "trigger": "weekly Monday 10:15 Asia/Manila",
+      "owner": "DevOps bot",
+      "status": "working",
+      "last_verified": "2026-11-07",
+      "path": "ops/tools/portfolio-backlog-sync.ps1",
+      "unverified": false
+    },
+    {
+      "id": "box-system-jobs",
+      "name": "Box system jobs watcher",
+      "what": "Box-side supervisor that runs system_jobs.py / ops-supervisor on a loop.",
+      "where": [
+        "box"
+      ],
+      "trigger": "loop ~120s",
+      "owner": "DevOps bot",
+      "status": "working",
+      "last_verified": "2026-11-07",
+      "path": "ops/tools/system_jobs.py",
+      "unverified": false
+    }
+  ]
+}

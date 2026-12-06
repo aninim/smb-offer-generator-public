@@ -1,0 +1,21 @@
+{
+  "name": "ks-board-demo-gate",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local gate preview, Chatwoot poller, and fixture seed for the KS demo",
+  "main": "index.js",
+  "engines": {
+    "node": "22"
+  },
+  "scripts": {
+    "dev": "node dev.js",
+    "poller": "node scripts/poller.js",
+    "seed:fixtures": "node scripts/seed-fixtures.js",
+    "seed:stories": "node scripts/seed-demo-stories.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "firebase-admin": "^13.10.0",
+    "firebase-functions": "^7.4.0"
+  }
+}

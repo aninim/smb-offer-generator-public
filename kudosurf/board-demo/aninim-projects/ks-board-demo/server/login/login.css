@@ -1,0 +1,165 @@
+/* Login gate — same sage/olive tokens as the demo board chrome. */
+
+:root {
+  --sage: #e9ebe5;
+  --olive: #4c4e40;
+  --leaf: #8caa50;
+  --bg: #e9ebe5;
+  --card: #f8f9f4;
+  --card-hi: #eceee6;
+  --line: #d1d7c5;
+  --line-strong: #b9c1a8;
+  --field: #f1f3ec;
+  --ink: #3b3d31;
+  --muted: #626655;
+  --faint: #6b6f5c;
+  --danger: #b84e3c;
+  --head: "Gotu", "Crimson Pro", Georgia, serif;
+  --body: "Crimson Pro", Georgia, "Times New Roman", serif;
+  --meta: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(900px 380px at 50% -160px, color-mix(in srgb, var(--leaf) 22%, transparent), transparent 70%),
+    var(--bg);
+  color: var(--ink);
+  font: 15px/1.5 var(--body);
+  -webkit-text-size-adjust: 100%;
+}
+
+.gate {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 32px 20px;
+}
+
+.gate-card {
+  width: 100%;
+  max-width: 400px;
+  padding: 28px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--card);
+  box-shadow: 0 1px 2px rgba(60, 62, 45, 0.08), 0 10px 22px -12px rgba(60, 62, 45, 0.28);
+}
+
+.gate-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.gate-mark {
+  width: 26px;
+  height: 26px;
+  flex: none;
+  border: 3px solid var(--leaf);
+  border-radius: 50%;
+  background: var(--olive);
+}
+
+.gate-brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.gate-brand-text strong {
+  font: 400 16px/1.2 var(--head);
+  letter-spacing: -0.02em;
+}
+
+.gate-brand-text small {
+  color: var(--faint);
+  font: 11.5px var(--meta);
+}
+
+h1 {
+  margin: 0 0 6px;
+  font: 400 22px/1.2 var(--head);
+  letter-spacing: -0.02em;
+}
+
+.gate-lede {
+  margin: 0 0 20px;
+  color: var(--muted);
+  font: 13.5px var(--meta);
+}
+
+.gate-error {
+  margin: 0 0 18px;
+  padding: 10px 12px;
+  border: 1px solid #eac2b8;
+  border-radius: 10px;
+  background: #f8e7e2;
+  color: #9b3a2b;
+  font: 600 13px var(--meta);
+}
+
+.gate-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.gate-label {
+  color: var(--muted);
+  font: 600 12px var(--meta);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.gate-input {
+  width: 100%;
+  padding: 11px 13px;
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  background: var(--field);
+  color: var(--ink);
+  font: 15px var(--meta);
+}
+
+.gate-input:focus-visible {
+  border-color: var(--leaf);
+  outline: 2px solid rgba(140, 170, 80, 0.35);
+  outline-offset: 1px;
+}
+
+.gate-submit {
+  margin-top: 8px;
+  padding: 11px 14px;
+  border: 1px solid var(--olive);
+  border-radius: 10px;
+  background: var(--olive);
+  color: var(--sage);
+  cursor: pointer;
+  font: 700 14.5px var(--meta);
+}
+
+.gate-submit:hover {
+  background: #3d3f33;
+  border-color: #3d3f33;
+}
+
+.gate-foot {
+  margin: 20px 0 0;
+  color: var(--faint);
+  font: 12px var(--meta);
+}
+
+.gate-foot code {
+  color: var(--muted);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 11.5px;
+}

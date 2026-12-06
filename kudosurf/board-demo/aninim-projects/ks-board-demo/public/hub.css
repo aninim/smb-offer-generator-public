@@ -1,0 +1,196 @@
+/* KS board demo hub chrome — brand type from ksboardriders.com CSS
+   (Montserrat / Archivo) on a calm light-grey palette. No black surfaces:
+   header, active chips and primary buttons are light grey with dark grey text.
+   #f13e3e accent stays for small marks only (unread dot, focus ring, header rule). */
+
+:root {
+  --ink: #2f3337;
+  --text: #2f3337;
+  --muted: #6d7175;
+  --faint: #8a8f93;
+  --bg: #f4f4f5;
+  --col: #ebecee;
+  --card: #ffffff;
+  --card-hi: #f8f8f9;
+  --line: #e2e3e6;
+  --line-strong: #cfd1d5;
+  --field: #ffffff;
+  --header: #e9eaec;
+  --header-fg: #2f3337;
+  --accent: #f13e3e;
+  --leaf: #60a57e;
+  /* "Active" surface (pressed chip, primary button) and the text on it. */
+  --olive: #dfe1e4;
+  --sage: #2f3337;
+  --active-line: #b3b7bd;
+  --ch-email: #5b6b7c;
+  --ch-whatsapp: #25d366;
+  --ch-messenger: #0084ff;
+  --ch-instagram: #e1306c;
+  --ch-website: #108474;
+  --danger: #f13e3e;
+  --ok: #108043;
+  --warn: #dd9a1a;
+  --info: #6d7175;
+  --shadow: 0 1px 2px rgba(47, 51, 55, 0.05);
+  --head: "Archivo", "Montserrat", system-ui, sans-serif;
+  --body: "Montserrat", system-ui, sans-serif;
+  --meta: "Montserrat", system-ui, sans-serif;
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--bg);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--ink);
+  font: 15px/1.45 var(--body);
+  letter-spacing: 0.01em;
+  -webkit-font-smoothing: antialiased;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: var(--meta);
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.ic {
+  flex: none;
+}
+
+/* Light grey brand header */
+.head {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--header);
+  border-bottom: 2px solid var(--accent);
+  color: var(--header-fg);
+}
+
+.head-in {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding: 8px max(16px, env(safe-area-inset-right, 0px)) 12px max(16px, env(safe-area-inset-left, 0px));
+}
+
+.wordmark {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.wordmark img.brand-logo {
+  display: block;
+  height: 30px;
+  width: auto;
+  flex: none;
+}
+
+.wordmark strong {
+  font: 600 18px/1.15 var(--head);
+  letter-spacing: -0.02em;
+  color: var(--header-fg);
+}
+
+.tagline {
+  font: 600 10.5px/1 var(--meta);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+  padding-left: 14px;
+  border-left: 1px solid var(--line-strong);
+}
+
+.badge {
+  font: 700 10.5px/1 var(--meta);
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: var(--card);
+  border: 1px solid var(--line-strong);
+  color: var(--muted);
+  letter-spacing: 0.08em;
+}
+
+.head-spacer {
+  flex: 1 1 40px;
+}
+
+.head .btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 34px;
+  padding: 0 13px;
+  border-radius: 9px;
+  border: 1px solid var(--line-strong);
+  background: var(--card);
+  color: var(--header-fg);
+  font: 500 12.5px var(--meta);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.head .btn:hover {
+  background: var(--card-hi);
+}
+
+/* Full screen width: the board and reading pane use the whole viewport. */
+.wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px max(16px, env(safe-area-inset-right, 0px)) 0 max(16px, env(safe-area-inset-left, 0px));
+  width: 100%;
+}
+
+.board-note {
+  color: var(--muted);
+  font: 13px var(--meta);
+}
+
+.board-note code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12.5px;
+}
+
+@media (max-width: 660px) {
+  .head {
+    position: static;
+  }
+
+  .tagline {
+    display: none;
+  }
+
+  .wordmark img.brand-logo {
+    height: 26px;
+  }
+}

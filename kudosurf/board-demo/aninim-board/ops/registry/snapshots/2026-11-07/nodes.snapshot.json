@@ -1,0 +1,1050 @@
+{
+ "meta": {
+  "schema_version": 1,
+  "immutable_snapshot": true,
+  "timezone": "Asia/Manila",
+  "note": "Historical evidence snapshot. Not live. Unknown != zero; offline != dead; usage shares are non-additive; aggregate rows (kind=aggregate) must not be summed with their children. kind=bot_total rows overlap their child rows (e.g. B2 vs B2a-f)."
+ },
+ "nodes": [
+  {
+   "id": "inv-B1",
+   "source_id": "B1",
+   "kind": "bot_total",
+   "owner": "DevOps bot",
+   "name": "total (routine tech-heartbeat <1% + non-routine 29%)",
+   "configured": "exists",
+   "running_observed": "unknown",
+   "trigger": "on demand",
+   "last_run_observed": null,
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "unknown",
+   "evidence": {
+    "source": "CheckSubscriptionUsage Nov7 09:43",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "29% total",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "Grok AI",
+   "relevance": "largest share; non-routine = chats/handoffs (not proof of unattended work)",
+   "suggested_action": "parent: activity breakdown"
+  },
+  {
+   "id": "inv-B2",
+   "source_id": "B2",
+   "kind": "bot_total",
+   "owner": "Zaphod",
+   "name": "total (routines ~3% + non-routine 26%)",
+   "configured": "exists",
+   "running_observed": "yes (this chat)",
+   "trigger": "on demand",
+   "last_run_observed": "Nov7",
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "ok",
+   "evidence": {
+    "source": "usage + routine snapshot Nov7 09:41",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "29% total",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "Grok AI",
+   "relevance": "core",
+   "suggested_action": "keep"
+  },
+  {
+   "id": "inv-B2a",
+   "source_id": "B2a",
+   "kind": "node",
+   "owner": "Zaphod",
+   "name": "PT citizen-card watch (embassy+Instagram; alerts only new actionable Dec pickup)",
+   "configured": "enabled",
+   "running_observed": "no",
+   "trigger": "monthly 1st 09:31",
+   "last_run_observed": "Nov6 09:48",
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "not read",
+   "evidence": {
+    "source": "saved prompt reread by parent Nov7",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "~1%",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "Grok AI",
+   "relevance": "until card collected",
+   "suggested_action": "keep"
+  },
+  {
+   "id": "inv-B2b",
+   "source_id": "B2b",
+   "kind": "node",
+   "owner": "Zaphod",
+   "name": "outside-webhook intake (receives Asi WhatsApp recap)",
+   "configured": "enabled",
+   "running_observed": "no",
+   "trigger": "webhook",
+   "last_run_observed": "Nov6 23:00",
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "not read",
+   "evidence": {
+    "source": "parent snapshot",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "~1%",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "Grok AI wake",
+   "relevance": "active",
+   "suggested_action": "keep"
+  },
+  {
+   "id": "inv-B2c",
+   "source_id": "B2c",
+   "kind": "node",
+   "owner": "Zaphod",
+   "name": "board-app intake",
+   "configured": "enabled",
+   "running_observed": "no",
+   "trigger": "webhook",
+   "last_run_observed": "Nov5 22:57",
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "not read",
+   "evidence": {
+    "source": "parent snapshot",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "~1%",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "Grok AI wake",
+   "relevance": "active",
+   "suggested_action": "keep"
+  },
+  {
+   "id": "inv-B2d",
+   "source_id": "B2d",
+   "kind": "node",
+   "owner": "Zaphod",
+   "name": "Token hygiene (+board data refresh -> CloudAgent PR/QC/merge/deploy)",
+   "configured": "enabled",
+   "running_observed": "no",
+   "trigger": "@every14d (prompt says weekly)",
+   "last_run_observed": "Nov2 15:05",
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "not read",
+   "evidence": {
+    "source": "saved prompt reread by parent Nov7",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "<1%",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "Grok AI + cloud agent",
+   "relevance": "hidden scope confirmed",
+   "suggested_action": "fix prompt/schedule mismatch (user decides)"
+  },
+  {
+   "id": "inv-B2e",
+   "source_id": "B2e",
+   "kind": "node",
+   "owner": "Zaphod",
+   "name": "feature radar",
+   "configured": "enabled",
+   "running_observed": "no",
+   "trigger": "@every14d",
+   "last_run_observed": "Nov2 15:03",
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "not read",
+   "evidence": {
+    "source": "parent snapshot",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "<1%",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "Grok AI",
+   "relevance": "optional",
+   "suggested_action": "keep"
+  },
+  {
+   "id": "inv-B2f",
+   "source_id": "B2f",
+   "kind": "node",
+   "owner": "Zaphod",
+   "name": "EOD / board reminders / routines-to-code kickoff / Dec1 reminder",
+   "configured": "paused",
+   "running_observed": "no",
+   "trigger": "-",
+   "last_run_observed": "Oct13 / Oct4 13:01:15 / Nov5 / never",
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "-",
+   "evidence": {
+    "source": "parent snapshot",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "<1%",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "Grok AI",
+   "relevance": "paused",
+   "suggested_action": "user decides"
+  },
+  {
+   "id": "inv-B3",
+   "source_id": "B3",
+   "kind": "bot_total",
+   "owner": "[page redacted] CM",
+   "name": "total = non-routine 7% + deleted routines 3% (history)",
+   "configured": "exists",
+   "running_observed": "unknown",
+   "trigger": "on demand",
+   "last_run_observed": null,
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "unknown",
+   "evidence": {
+    "source": "usage report",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "10% total (3 historical)",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "Grok AI",
+   "relevance": "active project per Cloudflare qa-bot",
+   "suggested_action": "keep"
+  },
+  {
+   "id": "inv-B4",
+   "source_id": "B4",
+   "kind": "bot_total",
+   "owner": "QC bot",
+   "name": "total; qa-sweep paused",
+   "configured": "exists",
+   "running_observed": "unknown",
+   "trigger": "on demand",
+   "last_run_observed": "Nov7 (PR9 review)",
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "PASS",
+   "evidence": {
+    "source": "QC msg Nov7",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "9% total",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "Grok AI",
+   "relevance": "active",
+   "suggested_action": "keep"
+  },
+  {
+   "id": "inv-B5",
+   "source_id": "B5",
+   "kind": "bot_total",
+   "owner": "Vestor",
+   "name": "total (no routine row in usage; enablement unknown)",
+   "configured": "exists",
+   "running_observed": "unknown",
+   "trigger": "on demand",
+   "last_run_observed": null,
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "unknown",
+   "evidence": {
+    "source": "usage report",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "5% total",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "Grok AI",
+   "relevance": "unknown trigger",
+   "suggested_action": "parent: ask Vestor"
+  },
+  {
+   "id": "inv-B6",
+   "source_id": "B6",
+   "kind": "bot_total",
+   "owner": "ILANEL Web",
+   "name": "total (deleted 3% + paused recap <1% + non-routine 2%)",
+   "configured": "exists",
+   "running_observed": "unknown",
+   "trigger": "recap paused",
+   "last_run_observed": null,
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "unknown",
+   "evidence": {
+    "source": "usage report",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "5% total (3 historical)",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "Grok AI",
+   "relevance": "ILANEL launch ongoing",
+   "suggested_action": "keep"
+  },
+  {
+   "id": "inv-B7",
+   "source_id": "B7",
+   "kind": "bot_total",
+   "owner": "Philippines Trip",
+   "name": "live map @3d; email watch deleted",
+   "configured": "enabled",
+   "running_observed": "no",
+   "trigger": "@every3d next Nov10 ~08:54",
+   "last_run_observed": null,
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "unknown",
+   "evidence": {
+    "source": "Trip msg Nov7 09:41",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "3% total (1 historical)",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "Grok AI",
+   "relevance": "active trip",
+   "suggested_action": "keep"
+  },
+  {
+   "id": "inv-B8",
+   "source_id": "B8",
+   "kind": "bot_total",
+   "owner": "Inbox",
+   "name": "quiet-inbox + urgent relay enabled; ILANEL watch + studio deck paused",
+   "configured": "mixed",
+   "running_observed": "no",
+   "trigger": "weekdays / trigger / weekly(paused)",
+   "last_run_observed": null,
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "unknown",
+   "evidence": {
+    "source": "Inbox msg Nov7",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "3% total",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "Grok AI",
+   "relevance": "user asked delete of 2 paused",
+   "suggested_action": "user confirm in Inbox chat"
+  },
+  {
+   "id": "inv-B9",
+   "source_id": "B9",
+   "kind": "bot_total",
+   "owner": "Job Scout",
+   "name": "job-leads watch",
+   "configured": "enabled? (unverified)",
+   "running_observed": "no",
+   "trigger": "weekly",
+   "last_run_observed": null,
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "unknown",
+   "evidence": {
+    "source": "usage report",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "3% total",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "Grok AI",
+   "relevance": "see G1 duplicate",
+   "suggested_action": "parent verify"
+  },
+  {
+   "id": "inv-B10",
+   "source_id": "B10",
+   "kind": "bot_total",
+   "owner": "My Finance",
+   "name": "finance mail watch + outside webhook; memory export paused",
+   "configured": "mixed",
+   "running_observed": "no",
+   "trigger": "Sat 13:08 Manila / trigger",
+   "last_run_observed": "unknown (export Nov1 c826d60)",
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "unknown",
+   "evidence": {
+    "source": "Finance msg Nov7",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "2% total",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "Grok AI",
+   "relevance": "export-on-change NOT operational",
+   "suggested_action": "decide"
+  },
+  {
+   "id": "inv-B11",
+   "source_id": "B11",
+   "kind": "bot_total",
+   "owner": "Merchant",
+   "name": "marketplace scan",
+   "configured": "enabled",
+   "running_observed": "no",
+   "trigger": "@every3d next Nov9 15:23",
+   "last_run_observed": null,
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "unknown",
+   "evidence": {
+    "source": "Merchant msg Nov7",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "1% total",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "Grok AI",
+   "relevance": "keep",
+   "suggested_action": "keep"
+  },
+  {
+   "id": "inv-B12",
+   "source_id": "B12",
+   "kind": "bot_total",
+   "owner": "Life Coach",
+   "name": "weekly recap",
+   "configured": "enabled? (unverified)",
+   "running_observed": "no",
+   "trigger": "weekly",
+   "last_run_observed": null,
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "unknown",
+   "evidence": {
+    "source": "usage report",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "1% total",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "Grok AI",
+   "relevance": "unverified",
+   "suggested_action": "verify"
+  },
+  {
+   "id": "inv-B13",
+   "source_id": "B13",
+   "kind": "bot_total",
+   "owner": "egg bot",
+   "name": "unknown",
+   "configured": "unknown",
+   "running_observed": "unknown",
+   "trigger": "unknown",
+   "last_run_observed": null,
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "unknown",
+   "evidence": {
+    "source": "usage report",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "<1%",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "Grok AI",
+   "relevance": "unknown",
+   "suggested_action": "verify"
+  },
+  {
+   "id": "inv-A1",
+   "source_id": "A1",
+   "kind": "node",
+   "owner": "Asi",
+   "name": "OpenClaw Gateway",
+   "configured": "enabled",
+   "running_observed": "yes since Nov1 10:06",
+   "trigger": "logon",
+   "last_run_observed": "Nov1 10:06",
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "running",
+   "evidence": {
+    "source": "Asi schtasks Nov7 09:44",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "unmeasured",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "AI host (OpenClaw models)",
+   "relevance": "core if used",
+   "suggested_action": "verify usage"
+  },
+  {
+   "id": "inv-A2",
+   "source_id": "A2",
+   "kind": "node",
+   "owner": "Asi",
+   "name": "OpenClaw Gateway Watchdog",
+   "configured": "enabled",
+   "running_observed": "no",
+   "trigger": "every 5 min",
+   "last_run_observed": "Nov7 09:39",
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "OK(0)",
+   "evidence": {
+    "source": "Asi schtasks",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "none",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "plain (health probe + restarts)",
+   "relevance": "ok",
+   "suggested_action": "keep"
+  },
+  {
+   "id": "inv-A3",
+   "source_id": "A3",
+   "kind": "node",
+   "owner": "Asi",
+   "name": "MeClaw Operations Runner",
+   "configured": "enabled",
+   "running_observed": "yes since Nov1 10:07",
+   "trigger": "logon loop -> meclaw-operations-dispatcher.ps1",
+   "last_run_observed": "log last entry Jul29",
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "stale log",
+   "evidence": {
+    "source": "Asi task action + log tail",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "unmeasured",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "plain loop; dispatcher may launch agents (unverified)",
+   "relevance": "log stale since Jul29",
+   "suggested_action": "verify relevance"
+  },
+  {
+   "id": "inv-A4",
+   "source_id": "A4",
+   "kind": "node",
+   "owner": "Asi",
+   "name": "Ollama Serve",
+   "configured": "enabled",
+   "running_observed": "yes since Nov1 10:07",
+   "trigger": "logon",
+   "last_run_observed": "Nov1",
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "running",
+   "evidence": {
+    "source": "Asi schtasks",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "local (no cloud tokens)",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "local model server",
+   "relevance": "no caller verified",
+   "suggested_action": "check if used"
+  },
+  {
+   "id": "inv-A5",
+   "source_id": "A5",
+   "kind": "node",
+   "owner": "Asi",
+   "name": "Codex app ([path] + computer-use)",
+   "configured": "n/a",
+   "running_observed": "yes since Nov1 10:07",
+   "trigger": "desktop app",
+   "last_run_observed": null,
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "running",
+   "evidence": {
+    "source": "Asi Get-Process exe path",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "unmeasured (OpenAI plan)",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "AI client",
+   "relevance": "idle vs active unknown",
+   "suggested_action": "user decides"
+  },
+  {
+   "id": "inv-A6",
+   "source_id": "A6",
+   "kind": "node",
+   "owner": "Asi",
+   "name": "OpenClaw-embedded codex.exe ([path])",
+   "configured": "n/a",
+   "running_observed": "yes",
+   "trigger": "spawned by OpenClaw",
+   "last_run_observed": null,
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "running",
+   "evidence": {
+    "source": "Asi exe path",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "unmeasured",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "AI client binary; generation not evidenced",
+   "relevance": "tied to A1",
+   "suggested_action": "verify"
+  },
+  {
+   "id": "inv-A7",
+   "source_id": "A7",
+   "kind": "node",
+   "owner": "Asi",
+   "name": "WhatsApp Recap 1800",
+   "configured": "enabled",
+   "running_observed": "no",
+   "trigger": "daily 23:00 Manila",
+   "last_run_observed": "Nov6 23:00",
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "OK(0)",
+   "evidence": {
+    "source": "Asi schtasks + recap.mjs header",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "none itself",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "zero-LLM; posts webhook -> wakes Zaphod B2b",
+   "relevance": "active",
+   "suggested_action": "keep"
+  },
+  {
+   "id": "inv-A8",
+   "source_id": "A8",
+   "kind": "node",
+   "owner": "Asi",
+   "name": "Tech Heartbeat Weekly",
+   "configured": "enabled",
+   "running_observed": "no",
+   "trigger": "Thu 14:00 Manila",
+   "last_run_observed": "Nov5 14:00 (next Nov12)",
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "OK(0)",
+   "evidence": {
+    "source": "tech_heartbeat.py docstring",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "none",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "plain (stdlib RSS + HA push; no AI)",
+   "relevance": "keep",
+   "suggested_action": "keep"
+  },
+  {
+   "id": "inv-A9",
+   "source_id": "A9",
+   "kind": "node",
+   "owner": "Asi",
+   "name": "Home Assistant Event Listener",
+   "configured": "enabled",
+   "running_observed": "yes since Nov1",
+   "trigger": "logon",
+   "last_run_observed": "Nov1",
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "running",
+   "evidence": {
+    "source": "Asi task action",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "none found",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "plain (no model keywords in source)",
+   "relevance": "keep",
+   "suggested_action": "keep"
+  },
+  {
+   "id": "inv-A10",
+   "source_id": "A10",
+   "kind": "node",
+   "owner": "Asi",
+   "name": "HA News Watch",
+   "configured": "disabled",
+   "running_observed": "no",
+   "trigger": "(Nov19 if re-enabled)",
+   "last_run_observed": "Nov4 14:00",
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "OK(0)",
+   "evidence": {
+    "source": "Asi schtasks; replaced by A8",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "none",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "plain",
+   "relevance": "obsolete",
+   "suggested_action": "delete candidate"
+  },
+  {
+   "id": "inv-A11",
+   "source_id": "A11",
+   "kind": "node",
+   "owner": "Asi",
+   "name": "Portfolio Backlog Sync",
+   "configured": "enabled",
+   "running_observed": "no",
+   "trigger": "weekly Mon 10:15 Manila",
+   "last_run_observed": "Nov2 11:15",
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "OK(0)",
+   "evidence": {
+    "source": "Asi task action + keyword scan",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "none found",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "plain",
+   "relevance": "unknown purpose",
+   "suggested_action": "review"
+  },
+  {
+   "id": "inv-A12",
+   "source_id": "A12",
+   "kind": "node",
+   "owner": "Asi",
+   "name": "EOD commit",
+   "configured": "enabled",
+   "running_observed": "no",
+   "trigger": "22:00 IL (04:00 Manila) Fri/Mon",
+   "last_run_observed": "Nov7 04:00",
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "OK(0)",
+   "evidence": {
+    "source": "eod-commit.ps1 header 'no LLM'",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "none",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "plain git",
+   "relevance": "overlaps A13",
+   "suggested_action": "dedupe candidate"
+  },
+  {
+   "id": "inv-A13",
+   "source_id": "A13",
+   "kind": "node",
+   "owner": "Asi",
+   "name": "Workspace Daily Git Sync",
+   "configured": "enabled",
+   "running_observed": "no",
+   "trigger": "daily 04:00 Manila",
+   "last_run_observed": "Nov7 04:00",
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "OK(0)",
+   "evidence": {
+    "source": "Asi schtasks",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "none",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "plain git",
+   "relevance": "keep",
+   "suggested_action": "keep"
+  },
+  {
+   "id": "inv-A14",
+   "source_id": "A14",
+   "kind": "node",
+   "owner": "Asi",
+   "name": "Grok Bot Net Watchdog",
+   "configured": "enabled",
+   "running_observed": "no",
+   "trigger": "every 5 min",
+   "last_run_observed": "Nov7 09:42",
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "OK(0)",
+   "evidence": {
+    "source": "Asi schtasks",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "none",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "plain",
+   "relevance": "keep",
+   "suggested_action": "keep"
+  },
+  {
+   "id": "inv-A15",
+   "source_id": "A15",
+   "kind": "node",
+   "owner": "Asi",
+   "name": "Asi Keepalive Hourly",
+   "configured": "enabled",
+   "running_observed": "no",
+   "trigger": "hourly",
+   "last_run_observed": "Nov7 09:17",
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "OK(0)",
+   "evidence": {
+    "source": "Asi schtasks",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "none",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "plain",
+   "relevance": "keep",
+   "suggested_action": "keep"
+  },
+  {
+   "id": "inv-X1",
+   "source_id": "X1",
+   "kind": "node",
+   "owner": "Box",
+   "name": "ops-supervisor + system_jobs.py watcher",
+   "configured": "n/a",
+   "running_observed": "yes since Nov7 08:26",
+   "trigger": "loop 120s",
+   "last_run_observed": "Nov7 08:26 start",
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "gh retries Nov4-6; egress fails Nov4",
+   "evidence": {
+    "source": "box ps + logs",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "none",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "plain; dispatches jobs",
+   "relevance": "keep",
+   "suggested_action": "monitor"
+  },
+  {
+   "id": "inv-X2",
+   "source_id": "X2",
+   "kind": "node",
+   "owner": "Cloudflare",
+   "name": "qa-bot Worker ([host redacted])",
+   "configured": "enabled",
+   "running_observed": "n/a",
+   "trigger": "cron 30 18 * * * (02:30 Manila) + 0 */2 * * sun",
+   "last_run_observed": "Nov7 02:30 inferred",
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "0 errors 7d",
+   "evidence": {
+    "source": "Cloudflare API + GraphQL Nov7",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "Cloudflare Workers AI (not Grok)",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "Workers AI embeddings + Sunday recrawl",
+   "relevance": "[page redacted] client bot",
+   "suggested_action": "keep"
+  },
+  {
+   "id": "inv-X3",
+   "source_id": "X3",
+   "kind": "node",
+   "owner": "GitHub",
+   "name": "job-search 'Weekly job search' Action",
+   "configured": "enabled",
+   "running_observed": "no",
+   "trigger": "weekly schedule",
+   "last_run_observed": "Nov1 20:29",
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "success",
+   "evidence": {
+    "source": "cursor-github runs",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "unmeasured (AI use not checked)",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "unknown",
+   "relevance": "possible duplicate of B9",
+   "suggested_action": "review"
+  },
+  {
+   "id": "inv-X4",
+   "source_id": "X4",
+   "kind": "node",
+   "owner": "GitHub",
+   "name": "gitleaks/rules/commit-policy/catalog workflows",
+   "configured": "enabled",
+   "running_observed": "no",
+   "trigger": "push/PR only (no cron)",
+   "last_run_observed": "Nov3 09:24 (catalog)",
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "success",
+   "evidence": {
+    "source": "cursor-github",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "none",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "plain CI",
+   "relevance": "keep",
+   "suggested_action": "keep"
+  },
+  {
+   "id": "inv-X5",
+   "source_id": "X5",
+   "kind": "node",
+   "owner": "Vercel",
+   "name": "projects/crons",
+   "configured": "none",
+   "running_observed": "-",
+   "trigger": "-",
+   "last_run_observed": null,
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "-",
+   "evidence": {
+    "source": "Vercel list_projects: 0 projects",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "none",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "-",
+   "relevance": "-",
+   "suggested_action": "none"
+  },
+  {
+   "id": "inv-X6",
+   "source_id": "X6",
+   "kind": "node",
+   "owner": "Cursor cloud",
+   "name": "87 cloud agents (88 listed by 10:10; see cloud-agents.snapshot.json)",
+   "configured": "finished",
+   "running_observed": "none running",
+   "trigger": "on demand",
+   "last_run_observed": null,
+   "last_run_precision": "as-recorded (Manila, partial date allowed)",
+   "last_result": "-",
+   "evidence": {
+    "source": "parent list Nov7 09:24",
+    "snapshot_at": "2026-11-07T09:43:00+08:00",
+    "freshness": "snapshot, not live"
+   },
+   "usage": {
+    "value": "unmeasured",
+    "scope": "share of all Grok Bot usage, 7d window Oct31–Nov7 UTC",
+    "additive": false
+   },
+   "ai_class": "AI",
+   "relevance": "-",
+   "suggested_action": "none"
+  }
+ ]
+}

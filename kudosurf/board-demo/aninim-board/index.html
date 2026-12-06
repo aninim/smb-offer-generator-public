@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1" />
+    <meta name="theme-color" content="#0f1115" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>brain dump</title>
+    <!--
+      Everything below is the boot shell. It exists so the cursor is blinking
+      before the bundle has parsed. Do not move this into React, and do not add
+      anything to it that has to wait on the network.
+    -->
+    <style>
+      :root {
+        --bg: #0f1115;
+        --fg: #e6e8ec;
+        --dim: #8b93a1;
+        --line: #232733;
+        --accent: #6ea8fe;
+        --cap-h: 52px;
+        color-scheme: dark;
+      }
+      * { box-sizing: border-box; }
+      html, body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font: 16px/1.45 ui-sans-serif, -apple-system, "Segoe UI", Roboto, sans-serif;
+        -webkit-text-size-adjust: 100%;
+        overscroll-behavior-y: none;
+      }
+      #capture-shell {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        background: var(--bg);
+        border-bottom: 1px solid var(--line);
+        padding: max(8px, env(safe-area-inset-top)) 12px 8px;
+      }
+      .capture-input {
+        width: 100%;
+        height: var(--cap-h);
+        padding: 0 12px;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        background: #161a22;
+        color: var(--fg);
+        font: inherit;
+        font-size: 17px; /* >=16px so iOS does not zoom on focus */
+        outline: none;
+      }
+      .capture-input:focus { border-color: var(--accent); }
+      .capture-input::placeholder { color: var(--dim); }
+      #boot-list { padding: 6px 14px 0; }
+      #boot-list div {
+        padding: 7px 0;
+        border-bottom: 1px solid var(--line);
+        color: var(--fg);
+      }
+    </style>
+  </head>
+  <body>
+    <header id="capture-shell">
+      <input
+        id="boot-capture"
+        class="capture-input"
+        type="text"
+        autofocus
+        autocomplete="off"
+        autocorrect="off"
+        autocapitalize="sentences"
+        spellcheck="false"
+        enterkeyhint="done"
+        placeholder="dump it&hellip;"
+      />
+    </header>
+    <div id="boot-list"></div>
+    <div id="root"></div>
+    <script>
+      // Lines committed before the bundle is ready are buffered here and drained
+      // by React on mount. Capture literally cannot be blocked by app load.
+      (function () {
+        var input = document.getElementById('boot-capture');
+        var list = document.getElementById('boot-list');
+        window.__bootCapture = { input: input, pending: [] };
+        input.addEventListener('keydown', function (e) {
+          if (e.key !== 'Enter' || e.shiftKey || e.isComposing) return;
+          e.preventDefault();
+          var text = input.value.trim();
+          input.value = '';
+          if (!text) return;
+          window.__bootCapture.pending.push(text);
+          var row = document.createElement('div');
+          row.textContent = text;
+          list.appendChild(row);
+        });
+        try { input.focus({ preventScroll: true }); } catch (_) { input.focus(); }
+      })();
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "oren_tickets": 4,
+  "aninim_tickets": 4,
+  "unauth_http": 403,
+  "unauth_status": "PERMISSION_DENIED",
+  "signup_http": 400,
+  "signup_message": "ADMIN_ONLY_OPERATION",
+  "page_http": 200,
+  "screenshots": {
+    "signed_out": "/workspace/kudosurf/board-demo/proof/signed-out.png",
+    "signed_in": "/workspace/kudosurf/board-demo/proof/signed-in-board.png"
+  },
+  "seeded_tickets": 4,
+  "deploy_sha": "81cca3ee2ec89399e6cf14e4e288f6fc82a6e03d",
+  "rules_verdict": {
+    "verdict": "allow",
+    "rule_ids": [],
+    "reasons": [],
+    "warnings": [],
+    "urgent": false
+  }
+}

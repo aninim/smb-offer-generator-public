@@ -1,0 +1,22 @@
+{
+  "name": "ks-board-demo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Kudo Surf demo board shell — Spark-safe Hosting + Auth allowlist + Firestore.",
+  "scripts": {
+    "test": "npm --prefix server test && node --test test/*.test.js && npm run test:rules",
+    "test:isolation": "node --test test/isolation.test.js test/demo-deploy.test.js",
+    "test:rules": "npx --yes firebase-tools@13.35.1 emulators:exec --only firestore --project ks-board-demo 'node --test test/rules/*.test.js'",
+    "dev": "npm --prefix server run dev",
+    "poller": "npm --prefix server run poller",
+    "seed:fixtures": "npm --prefix server run seed:fixtures",
+    "seed:stories": "npm --prefix server run seed:stories"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "^4.0.1",
+    "firebase": "^11.6.0"
+  }
+}

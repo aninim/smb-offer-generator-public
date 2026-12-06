@@ -1,0 +1,627 @@
+{
+  "id": "greenhouse",
+  "brand": {
+    "name": "Greenhouse Siargao",
+    "short": "Greenhouse",
+    "boardTitle": "Greenhouse Smart Board",
+    "address": "Tourism Road, Catangnan, General Luna · Siargao Island",
+    "colors": {
+      "bg": "#e9ebe5",
+      "band": "#4c4e40",
+      "accent": "#8caa50"
+    },
+    "fonts": {
+      "head": "Gotu",
+      "body": "Crimson Pro",
+      "google": "family=Crimson+Pro:wght@400;500;600&family=Gotu"
+    },
+    "logos": {
+      "icon": "assets/logo-icon.png",
+      "word": "assets/logo-word.png",
+      "foot": "assets/logo-foot.png",
+      "favicon": "assets/favicon.png",
+      "iconLight": "assets/logo-icon.png",
+      "wordLight": "assets/logo-word.png"
+    },
+    "source": "Squarespace theme on greenhousesiargao.com (palette and fonts read from the site CSS)"
+  },
+  "locale": {
+    "tz": "Asia/Manila",
+    "tzLabel": "Manila",
+    "currency": "₱",
+    "numberLocale": "en-PH",
+    "lang2": "Italian",
+    "lang2Months": [
+      "gennaio",
+      "febbraio",
+      "marzo",
+      "aprile",
+      "maggio",
+      "giugno",
+      "luglio",
+      "agosto",
+      "settembre",
+      "ottobre",
+      "novembre",
+      "dicembre"
+    ]
+  },
+  "business": {
+    "type": "resort",
+    "segment": "small hotel / resort",
+    "units": 32,
+    "unitName": "rooms",
+    "location": "General Luna, Siargao, Philippines",
+    "website": "https://greenhousesiargao.com",
+    "bookingEngine": "letsbook.me (eZee/YCS), hotel code 60418",
+    "outlets": [
+      "Wine bar & restaurant",
+      "Pool bar",
+      "Spa",
+      "Boat tours",
+      "Events (weddings, offsites)"
+    ],
+    "rates": [
+      {
+        "room": "Superior",
+        "perNight": 12000
+      },
+      {
+        "room": "Deluxe",
+        "perNight": 15000
+      },
+      {
+        "room": "Premium",
+        "perNight": 20000
+      },
+      {
+        "room": "Villa",
+        "perNight": 25000
+      }
+    ],
+    "typicalStayNights": 3,
+    "otas": [
+      "Agoda",
+      "Booking.com",
+      "Trip.com"
+    ],
+    "otaCommissionPct": 20,
+    "otaCommissionNote": "Their own checks show more than 20% per stay (told by the front office).",
+    "contacts": {
+      "decisionMaker": "Owner",
+      "champion": "Front office (Thiago)",
+      "route": "Owner via James (Kudo Surf)"
+    }
+  },
+  "board": {
+    "pilotLive": {
+      "email": 1,
+      "website": 1,
+      "whatsapp": 1,
+      "instagram": 1
+    },
+    "views": [
+      [
+        "all",
+        "All",
+        null
+      ],
+      [
+        "desk",
+        "Desk",
+        [
+          "Desk"
+        ]
+      ],
+      [
+        "deskmgr",
+        "Desk Manager",
+        [
+          "Desk",
+          "Duty mgr"
+        ]
+      ],
+      [
+        "events",
+        "Events mgr",
+        [
+          "Events mgr"
+        ]
+      ],
+      [
+        "experiences",
+        "Experiences",
+        [
+          "Spa team",
+          "Boat ops",
+          "Concierge"
+        ]
+      ],
+      [
+        "duty",
+        "Duty mgr",
+        [
+          "Duty mgr"
+        ]
+      ]
+    ],
+    "bookDirect": {
+      "base": "https://bookdirect.greenhousesiargao.com/booking/greenhousesiargao",
+      "params": {
+        "checkin": "checkin",
+        "checkout": "checkout",
+        "adults": "adults",
+        "children": "children",
+        "roomtype": "roomtype",
+        "childAges": "childAges"
+      },
+      "rooms": {
+        "Superior": "6041800000000000004",
+        "Deluxe": "6041800000000000001",
+        "Premium": "6041800000000000003",
+        "Villa": "6041800000000000005"
+      },
+      "refParam": "ref",
+      "refPrefix": "board",
+      "perk": "CHATPICKUP",
+      "shortBase": "greenhousesiargao.com/go/",
+      "engineName": "letsbook.me",
+      "note": "Parameter names and room codes read from the live booking page. The tracking code is a SAMPLE; it must be created in the booking engine (as a promo code). The short link needs a redirect in the real build."
+    },
+    "promo": {
+      "en": "Book through this link for free airport pickup (code {code}).",
+      "l2": "Prenotando tramite questo link avete il trasferimento gratuito dall'aeroporto (codice {code})."
+    },
+    "followUp": {
+      "en": "Hi {name}, just checking in: the {room} for {range} is still bookable here: {link}. Happy to answer any question.",
+      "l2": "Ciao {name}, solo un promemoria: la {room} per il {range} è ancora prenotabile qui: {link}. Siamo a disposizione per qualsiasi domanda."
+    },
+    "channels": {
+      "email": {
+        "name": "Email",
+        "color": "var(--ch-email)",
+        "icon": "mail"
+      },
+      "whatsapp": {
+        "name": "WhatsApp",
+        "color": "var(--ch-whatsapp)",
+        "icon": "whatsapp"
+      },
+      "instagram": {
+        "name": "Instagram",
+        "color": "var(--ch-instagram)",
+        "icon": "instagram"
+      },
+      "bookings": {
+        "name": "Bookings",
+        "color": "var(--ch-bookings)",
+        "icon": "bookings"
+      },
+      "website": {
+        "name": "Website",
+        "color": "var(--ch-website)",
+        "icon": "website"
+      }
+    },
+    "categories": {
+      "booking": {
+        "name": "Booking",
+        "icon": "tag",
+        "color": "var(--booking)"
+      },
+      "messages": {
+        "name": "Messages",
+        "icon": "mail",
+        "color": "var(--messages)"
+      },
+      "events": {
+        "name": "Events",
+        "icon": "user",
+        "color": "var(--events)"
+      },
+      "extras": {
+        "name": "Experiences",
+        "icon": "pencil",
+        "color": "var(--extras)"
+      },
+      "desk": {
+        "name": "Desk",
+        "icon": "bank",
+        "color": "var(--desk)"
+      },
+      "team": {
+        "name": "Team",
+        "icon": "hourglass",
+        "color": "var(--team)"
+      }
+    },
+    "roles": [
+      "Desk",
+      "Duty mgr",
+      "Night guard",
+      "Events mgr",
+      "Spa team",
+      "Boat ops",
+      "Concierge",
+      "Owner"
+    ],
+    "asRoles": [
+      "Desk",
+      "Duty mgr",
+      "Events mgr",
+      "Owner"
+    ],
+    "roleColors": {
+      "Desk": "--desk",
+      "Events mgr": "--booking",
+      "Spa team": "--team",
+      "Boat ops": "--ch-bookings",
+      "Concierge": "--extras",
+      "Team": "--team",
+      "Duty mgr": "--olive",
+      "Night guard": "--olive",
+      "Owner": "--info"
+    },
+    "canReveal": {
+      "Desk": 1,
+      "Duty mgr": 1,
+      "Owner": 1
+    },
+    "lanes": [
+      {
+        "id": "booking",
+        "name": "Booking"
+      },
+      {
+        "id": "events",
+        "name": "Event inquiry",
+        "meta": "events"
+      },
+      {
+        "id": "extras",
+        "name": "Experiences"
+      },
+      {
+        "id": "done",
+        "name": "Done"
+      }
+    ],
+    "replyTargets": {
+      "booking": 5,
+      "messages": 10,
+      "events": 30,
+      "extras": 15
+    },
+    "focusDefault": {
+      "desk": "kind",
+      "deskmgr": "status",
+      "events": "month",
+      "experiences": "team",
+      "duty": "status"
+    },
+    "focus": {
+      "desk": {
+        "title": "Desk",
+        "groups": [
+          [
+            "kind",
+            "Request"
+          ],
+          [
+            "channel",
+            "Channel"
+          ],
+          [
+            "status",
+            "Reply status"
+          ]
+        ]
+      },
+      "deskmgr": {
+        "title": "Desk Manager",
+        "groups": [
+          [
+            "status",
+            "Reply status"
+          ],
+          [
+            "kind",
+            "Request"
+          ],
+          [
+            "channel",
+            "Channel"
+          ]
+        ]
+      },
+      "events": {
+        "title": "Event manager",
+        "groups": [
+          [
+            "month",
+            "Event month"
+          ],
+          [
+            "venue",
+            "Venue"
+          ],
+          [
+            "status",
+            "Reply status"
+          ]
+        ]
+      },
+      "experiences": {
+        "title": "Experiences",
+        "groups": [
+          [
+            "team",
+            "Team"
+          ],
+          [
+            "xk",
+            "Experience"
+          ],
+          [
+            "status",
+            "Reply status"
+          ]
+        ]
+      },
+      "duty": {
+        "title": "Duty manager",
+        "groups": [
+          [
+            "status",
+            "Reply status"
+          ],
+          [
+            "channel",
+            "Channel"
+          ]
+        ]
+      }
+    }
+  },
+  "copy": {
+    "digestTitle": "Overnight digest · Duty manager",
+    "digestFull": [
+      "22:00–07:00: 6 messages came in. Saved answers covered 3, the desk has 3 with ready replies.",
+      "No enquiry worth ₱12,000 or more went unanswered overnight.",
+      "Agoda moved Deluxe #112 one day later this morning.",
+      "Channel mix since Friday: WhatsApp 11 · Email 7 · Website 6 · Instagram 5 · Bookings 4."
+    ],
+    "digestPilot": [
+      "This week: 12 Book Direct links sent, 3 booked direct (₱96,000), about ₱14,400 in Agoda commission avoided. Sample numbers.",
+      "22:00–07:00: 4 messages came in (email 2, website chat 2). Saved answers covered 2, and the desk has 2 with ready replies.",
+      "No enquiry worth ₱12,000 or more went unanswered overnight.",
+      "Website chat questions without a saved answer are on the board, ready to add to answers."
+    ],
+    "footFull": "Sending is disabled in this demo · every change is in the Audit tab · drag ⠿ to move (phone too). Direct bookings from the booking page sync as cards (new, changed, cancelled). At night, only emergencies alert the night guard and the duty manager's phone. Guests, rates and messages are sample data based on the on-site rate card.",
+    "footPilot": "Pilot: email, website chat, WhatsApp and Instagram. Booking sites through your channel manager, if connected. At night, only emergencies alert the night guard and the duty manager's phone. Sending is disabled in this demo. Guests, rates and messages are sample data based on the on-site rate card. Book Direct links open the exact room on your own booking page. Bookings are counted by the tracking code and by matching guest names and dates.",
+    "footTargets": "Reply targets (set by the manager): Booking 5 min · Messages 10 min · Experiences 15 min · Events 30 min. A timer turns amber at 60% of its target and red past it.<span class=\"full-only\"> Delivery ticks follow what each channel reports: WhatsApp sent, delivered, read; Instagram sent, seen; Email sent, delivered.</span>"
+  },
+  "research": {
+    "stayNotes": "Oren stayed about 3 weeks with his family. Front office (Thiago) named booking-site cost as the biggest pain; he fixed two website leaks after Oren showed them.",
+    "channelsFound": [
+      {
+        "channel": "WhatsApp",
+        "where": "Number on the website and Instagram bio"
+      },
+      {
+        "channel": "Instagram",
+        "where": "Active account; guests ask in DMs"
+      },
+      {
+        "channel": "Email",
+        "where": "Reservations address on the website"
+      },
+      {
+        "channel": "Booking sites",
+        "where": "Agoda, Booking.com, Trip.com"
+      },
+      {
+        "channel": "Website",
+        "where": "Direct booking engine (letsbook.me)"
+      }
+    ],
+    "useCases": [
+      "Room enquiries and rates",
+      "Wedding and event leads",
+      "Spa, boat tours and experiences",
+      "Restaurant, wine bar and pool bar",
+      "Airport and port pickups",
+      "Booking changes and cancellations"
+    ],
+    "pains": [
+      "Booking sites take more than 20% of every stay",
+      "One desk, many jobs: rooms, spa, boats, events",
+      "No defined owner per message",
+      "Requests logged by hand",
+      "No structured follow-up",
+      "A different voice on every shift"
+    ],
+    "leaks": [
+      "Dining and events page has no easy way to contact",
+      "Booking.com / Trip.com listings: to confirm"
+    ],
+    "sources": [
+      "https://greenhousesiargao.com",
+      "https://greenhousesiargao.com/diningandevents"
+    ],
+    "doNotShow": [
+      "Thiago",
+      "James"
+    ],
+    "visitPoints": [
+      "I stayed about three weeks with my family and watched how guests reach you.",
+      "The front office named booking-site commission as the biggest pain.",
+      "Two website leaks I pointed out were fixed the same week."
+    ]
+  },
+  "film": {
+    "minutes": 1.5,
+    "music": null,
+    "incoming": [
+      [
+        "wa",
+        "WA",
+        "Villa free Dec 12–15?"
+      ],
+      [
+        "ig",
+        "IG",
+        "Wedding, 40 guests in December"
+      ],
+      [
+        "em",
+        "@",
+        "Airport pickup on Tuesday?"
+      ],
+      [
+        "bk",
+        "BK",
+        "Booking changed: Deluxe #112"
+      ],
+      [
+        "ig",
+        "IG",
+        "Spa slot before we arrive?"
+      ]
+    ],
+    "leakTags": [
+      "3 h",
+      "Lead lost",
+      "No reply",
+      "",
+      "Waiting"
+    ],
+    "badReplies": [
+      [
+        "Front desk · 9 AM",
+        "Dear guest, your request has been received and will be processed."
+      ],
+      [
+        "Front desk · 9 PM",
+        "hey sure np, will check later"
+      ]
+    ],
+    "threads": [
+      {
+        "id": "b1",
+        "key": "A",
+        "label": "Villa",
+        "color": "#e0832a",
+        "view": null,
+        "role": "Desk shift",
+        "steps": [
+          "foldorig",
+          "translate",
+          "reply",
+          "langl",
+          "send"
+        ],
+        "captions": {
+          "start": "Marco asks on WhatsApp, in Italian. The clock starts.",
+          "translate": "The desk reads it in English.",
+          "reply": "The reply is ready: house voice, price, Book Direct link.",
+          "langl": "One tap: the same reply in Italian.",
+          "send": "Staff check it and send. Nothing goes out on its own."
+        },
+        "sale": "Booked direct · ₱75,000",
+        "followUp": true,
+        "fuAdd": " We can also arrange your airport pickup.",
+        "fuCaption": "Marco has not booked. His card is back on top."
+      },
+      {
+        "id": "e1",
+        "key": "B",
+        "label": "Wedding",
+        "color": "#3a7fd0",
+        "view": "events",
+        "role": "Events manager",
+        "steps": [
+          "reply",
+          "send"
+        ],
+        "captions": {
+          "view": "The events manager filters to event leads.",
+          "start": "Katrin & Jonas ask on Instagram: 40 guests in December.",
+          "reply": "The reply is drafted in the house voice.",
+          "send": "Sent from the board, the same morning.",
+          "kpi": "Every event lead, with its value in play."
+        },
+        "sale": "Deposit agreed · ₱980,000",
+        "kpi": "Value in play"
+      },
+      {
+        "id": "x2",
+        "key": "C",
+        "label": "Spa",
+        "color": "#9157d0",
+        "view": "experiences",
+        "role": "Experiences",
+        "steps": [
+          "foldorig",
+          "translate",
+          "reply",
+          "langl",
+          "send",
+          "crm"
+        ],
+        "captions": {
+          "view": "The spa team sees its own lane.",
+          "start": "Chloe asks for a spa slot, in French.",
+          "translate": "Read in English.",
+          "langl": "Answered in French, in the same house voice.",
+          "crm": "Logged once for the guest bill. No retyping."
+        },
+        "sale": "On the guest bill · ₱4,500",
+        "shortSteps": [
+          "reply",
+          "send",
+          "crm"
+        ]
+      }
+    ],
+    "managerView": "deskmgr",
+    "closedTotal": "3 closed · ₱1,059,500",
+    "gm": {
+      "role": "General Manager",
+      "date": "Sat 14 Nov",
+      "stats": [
+        [
+          "Replies sent",
+          "11",
+          "was 7 on Wednesday"
+        ],
+        [
+          "Follow-ups sent",
+          "3",
+          "was 2 on Wednesday"
+        ],
+        [
+          "Book Direct links",
+          "5",
+          "was 3 on Wednesday"
+        ]
+      ],
+      "closed": "3 · ₱1,059,500"
+    },
+    "endLine": "Every guest message on one board.",
+    "cta": "Free 30 to 60 day pilot",
+    "clock": "2026-11-11T10:00",
+    "channelsLine": "WhatsApp · Instagram · email · booking sites"
+  },
+  "offer": {
+    "pilotDays": "30 to 60",
+    "extras": [
+      {
+        "id": "fixlist",
+        "price": "Free"
+      }
+    ],
+    "notes": "Greenhouse: no smart chat (staff send every reply). Website fix list given free; front office already fixed two items. Case-study request.",
+    "usdToLocal": 60
+  }
+}

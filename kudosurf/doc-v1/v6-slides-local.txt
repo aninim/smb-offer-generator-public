@@ -1,0 +1,290 @@
+SLIDES: 13
+
+===== ppt/slides/slide1.xml =====
+60-DAY
+FREE PILOT
+Helping you sell more boards.
+Set up once. No risk to you.
+Kudo Surf x Oren Elimelech  ·  KS Boardriders, Cloud 9, Siargao
+
+===== ppt/slides/slide2.xml =====
+OUR TALK
+What we found, and the plan
+From the public site and shop, checked 11–12 Nov. Small gaps that can cost board sales.
+Site
+FAQ link opens the Terms page
+Five numbers, three emails, no hours
+Mobile score 40 of 100, popup over the chat
+Shop
+Strongest online shop I saw in Siargao
+Pesos, cash on delivery, free PH shipping
+Shipping pages disagree. Overseas: kudosurf.com
+Chat and bot
+No bot running yet, so no bot results
+Chat asks for sign-in. 3 of 8 answered (11 Nov test)
+No WhatsApp link anywhere on the site
+Newsletter
+Signups collected: footer and 10% popup
+The 10% does not include surfboards
+Sends and results can't be seen from outside
+THE MAIN GOAL
+Help you sell more boards.
+Minimal extra work for your staff.
+PLAN  ·  1
+A Q&A bot that keeps improving
+2
+Get more out of the newsletter
+3
+Site quick wins
+4
+What else do you have in mind?
+Kudo Surf x Oren Elimelech  ·  60-day free pilot
+02
+
+===== ppt/slides/slide3.xml =====
+SIARGAO'S VISITORS FACTS
+Most are Filipino.
+A third come back.
+82%
+of 2024 visitors were domestic
+69% in Jan–Aug 2025
+27–35%
+of visitors had been to Siargao before
+They fly domestic, and can order gear and boards shipped within the Philippines.
+Sources: DOT data via BusinessMirror (2025) and The Chronicle (2025); DOT 2022 survey via ILO (2024); Caraga State University survey (2023).
+
+===== ppt/slides/slide4.xml =====
+THE Q&A BOT
+One bot to help you sell more boards
+On the WhatsApp Business account you already have, and on the shop chat.
+THE GOAL
+Aimed at more high-ticket board sales
+By answering in more detail:
+Which board fits the surfer
+Real-time stock
+Reminders of restock and new collections
+Low-ticket walk-ins, exposed to the vast selection
+WHAT YOU GAIN
+Closer to what competitors offer
+Real-time answers for short-stay visitors
+Insight into what clients look for
+Every answer links back to the shop and services.
+ONE BRAIN
+One knowledge base, two places.
+WhatsApp Business
+Yours, connected. Most Israeli and many European visitors already use it.
+Shop chat
+Same engine, your staff as fallback.
+Kudo Surf x Oren Elimelech  ·  60-day free pilot
+04
+
+===== ppt/slides/slide5.xml =====
+YOUR MONTHLY LETTER, OPTIONAL
+Who researches and writes your monthly letter?
+An agent can do the research and the first draft. You stay the editor.
+1  Researched by topic
+New and restock updates
+News and events
+Swells, co-ops and promos
+Anything else you want here?
+2  Drafted in your voice
+Learns from past issues
+Writes the way you write
+Nothing goes out without you
+3  Lands in your email
+Yours or your staff's, for review
+Reply to approve or adjust
+Reply to add a last-minute topic
+You still send it from the tool you already use. You set the timing and can change it any time.
+It saves you the time. It does not replace your newsletter.
+Kudo Surf x Oren Elimelech  ·  60-day free pilot
+05
+
+===== ppt/slides/slide6.xml =====
+A FREE GIFT, PILOT OR NOT
+Site quick wins, yours to keep
+I support your web guy. No paid site work.
+1
+A chat that answers before sign-in, with WhatsApp hand-off
+2
+A real FAQ page and one contact number
+3
+Faster mobile, and a popup that doesn't cover the chat
+4
+Shipping pages that match, overseas included
+5
+Service pages and more reviews
+Open the full list  →
+Hand it to your web person.
+
+===== ppt/slides/slide7.xml =====
+THE BOARD
+One simple board for what I provide
+To monitor the bot, the site and the newsletter. Not for running the shop.
+Stats and health
+What the owner looks at
+Intake
+External. Each message is a ticket
+To-dos by role
+Internal. Short tickets, one routine
+HEALTH
+Site
+Bot
+Newsletter
+STATS
+Conversations and top questions
+Boards people look for
+Newsletter opens and clicks
+Sales from the unique links
+Email
+Ticket
+Site bot
+Ticket
+WhatsApp bot
+Ticket
+Every message gets an owner and a timely reply.
+A live inbox, not just a number.
+Fill knowledge gaps
+Staff
+Approve the newsletter
+Owner
+Approvals, blockers
+Owner
+System requests
+Me
+Staff and owner notes live on each ticket.
+A layout sketch, not a screenshot. Staff can run it day to day. No numbers yet, they come from the pilot.
+Kudo Surf x Oren Elimelech  ·  60-day free pilot
+07
+
+===== ppt/slides/slide8.xml =====
+SUPPORT
+I monitor the system and support your staff
+The bot is only as good as what it knows. I keep that running and growing.
+1
+Monthly and on demand
+I support your staff monthly and when needed, improving and updating the knowledge base together.
+2
+Events and launches
+We prepare ahead. New shop items, event dates and the likely questions are ready before the crowd arrives.
+3
+Every week
+We read what the bot missed or answered badly, and fix it. The same mistake does not come back.
+Once a month you get a short report: what people asked, what changed.
+Kudo Surf x Oren Elimelech  ·  60-day free pilot
+08
+
+===== ppt/slides/slide9.xml =====
+LOOKING AHEAD
+What else do you have in mind?
+We covered the first questions when we met. These are about what comes next.
+1
+What else do you have in mind for the shop?
+Your answer changes this: 
+Tells me what to look at first once the pilot is running.
+2
+What would you want six months from now, if the pilot works?
+Your answer changes this: 
+Tells me whether to keep it small or go wider after day 60.
+3
+Which events or launches are coming up?
+Your answer changes this: 
+Gives me dates, so answers and newsletter are ready before.
+4
+What takes your team's time that you would like gone?
+Your answer changes this: 
+Points to the next set-up-once thing, if there is one.
+Kudo Surf x Oren Elimelech  ·  60-day free pilot
+09
+
+===== ppt/slides/slide10.xml =====
+THE DEAL
+Free for 60 days. No risk.
+Set up once. What you get, what I need, and what stays on your bill.
+What you get
+Free set-up, no monthly fee
+I cover the systems' AI and cloud
+Switch it off any time
+Your customer list stays yours
+What I need from you
+Access to the tools we use
+A little time: 15 minutes of feedback every 2 weeks
+Shop info: stock, prices, rentals, FAQs
+OK to share the results as a case study
+What stays on your bill
+WhatsApp message fees, billed by Meta to your account
+Any Shopify add-on or email cost
+Nothing else. I ask before any new cost.
+Kudo Surf x Oren Elimelech  ·  60-day free pilot
+10
+
+===== ppt/slides/slide11.xml =====
+HOW WE MEASURE
+Real numbers, not promises
+60 days, with a before and an after.
+WEEKS 1–2
+Define, integrate, set the baseline
+Today's messages and board sales, written down first.
+WEEKS 3–8
+Live pilot
+A short scorecard every 2 weeks.
+DAY 60
+Before and after
+Same numbers, compared with the baseline.
+THEN
+You choose
+A monthly fee, a share of sales, or I remove it. No contract.
+HOW A SALE IS TRACKED
+A bot answer or a newsletter issue
+Each one carries its own unique link.
+The customer clicks through
+From WhatsApp, the shop chat or the email, back to your shop.
+The order is counted
+Bot sales and newsletter sales, reported separately.
+Kudo Surf x Oren Elimelech  ·  60-day free pilot
+11
+
+===== ppt/slides/slide12.xml =====
+WSL, FROM PUBLIC SOURCES
+What I found about WSL and the shop
+Public sources only.
+Kudo Surf is the named merch partner
+WSL's event guide lists Kudo Surf official event merchandise for the 2026 Philippines Pro. The official store's PH Pro collection says it was made with Kudo Surf.
+Two stores, two kinds of buyer
+wslstore.com is one Shopify store in US dollars. Delivery to other countries is listed at 29–50 working days. Your shop sells in pesos with cash on delivery.
+Some official-store items sold out
+Some PH Pro items on wslstore.com showed Sold out or More stock coming soon.
+What are your goals here?
+Kudo Surf x Oren Elimelech  ·  60-day free pilot
+12
+
+===== ppt/slides/slide13.xml =====
+NEXT STEP
+Integration plan, top to bottom
+1
+Validate access
+We check together that every tool connects, before anything goes live.
+2
+Knowledge
+You share stock, prices, rentals and FAQs. I load them.
+3
+Connect
+WhatsApp first, then the same bot on the shop chat.
+4
+Site fix
+I support your web guy with the quick-wins list.
+5
+Newsletter
+Optional. If you want it, the agent starts drafting to your email.
+6
+Baseline, then live
+Unique links on. The 60 days start.
+WHAT I NEED TO START
+Access to your tools
+WhatsApp Business, Shopify, and your newsletter tool if you take it.
+A little time
+Your shop info, and short feedback every 2 weeks.
+[phone redacted]
+[email redacted]
+Oren Elimelech
+Kudo Surf x Oren Elimelech  ·  60-day free pilot

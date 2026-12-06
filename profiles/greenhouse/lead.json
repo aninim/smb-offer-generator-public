@@ -1,0 +1,76 @@
+{
+  "id": "greenhouse",
+  "name": "Greenhouse Siargao",
+  "reference": true,
+  "segment": "resort",
+  "cluster": "General Luna, Siargao",
+  "links": {
+    "website": "https://greenhousesiargao.com"
+  },
+  "stage": "built",
+  "source": "warm: in-person stay",
+  "checked": "2026-11-05",
+  "signals": {
+    "need": [
+      {
+        "signal": "Messages in five places with no owner per message",
+        "seen": "on site + canvas 5 Nov"
+      },
+      {
+        "signal": "No reception after hours",
+        "seen": "on site"
+      },
+      {
+        "signal": "High-ticket events and weddings",
+        "seen": "events page"
+      },
+      {
+        "signal": "International guests who ask before booking",
+        "seen": "on site"
+      },
+      {
+        "signal": "Most bookings through OTAs; direct path messy",
+        "seen": "front office + listings"
+      }
+    ],
+    "pay": [
+      {
+        "signal": "Pays more than 20% OTA commission per stay",
+        "seen": "front office"
+      },
+      {
+        "signal": "One 3-night stay (₱36,000) is three times the monthly fee",
+        "seen": "rate card"
+      },
+      {
+        "signal": "Paid booking engine (letsbook.me)",
+        "seen": "booking page"
+      },
+      {
+        "signal": "Staffed desk answering messages",
+        "seen": "on site"
+      }
+    ],
+    "disqualifiers": []
+  },
+  "touches": [
+    {
+      "date": "2026-11",
+      "channel": "in person",
+      "what": "Showed two website leaks to the front office during a 3-week stay",
+      "result": "both fixed; booking-site commission named as the biggest pain"
+    }
+  ],
+  "next": {
+    "date": null,
+    "action": null
+  },
+  "pilot": {
+    "start": null,
+    "end": null,
+    "owner": null,
+    "bar": null,
+    "feeUSD": null
+  },
+  "notes": "Reference example: the real solution for this business is already built outside this repo. This folder is a fixture for the kit, the tools and the tests; do not pitch from it. Board, film and deck built from profiles/greenhouse. Staff send every reply: no Q&A chat."
+}

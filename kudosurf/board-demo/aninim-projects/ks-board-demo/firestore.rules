@@ -1,0 +1,78 @@
+rules_version = '2';
+
+// ks-board-demo Firestore: allowlisted Firebase Auth UIDs only (verified password sign-in).
+// Tickets: client read-only. Replies: allowlisted create of queued outbox docs only.
+// Reply create requires a live ticket doc. Admin SDK (poller / seed) bypasses rules.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isAllowlisted() {
+      return request.auth != null
+        && request.auth.uid in [
+          'AUfBJr1j6ETCdGDndoeRyaZ0LX82', // [email redacted]
+          'G5dU5MCNlRZgO2BE0khLSgz7CE22'  // [email redacted]
+        ]
+        && request.auth.token.email_verified == true
+        && request.auth.token.firebase.sign_in_provider == 'password';
+    }
+
+    function liveTicketExists(ticketId) {
+      return exists(/databases/$(database)/documents/tickets/$(ticketId))
+        && get(/databases/$(database)/documents/tickets/$(ticketId)).data.origin == 'live';
+    }
+
+    // Match JS String.trim(): ASCII \\s plus Unicode spaces (NBSP U+00A0, etc.).
+    // Explicitly include VT U+000B and NEL U+0085 (JS trim; RE2 \\s may omit them).
+    // RE2 \\s alone does not treat U+00A0 as whitespace, so pad/only-NBSP would slip through.
+    function isAlreadyTrimmedText(t) {
+      return t.matches(
+        '^[^\\s\\x{000B}\\x{0085}\\x{00A0}\\x{1680}\\x{2000}-\\x{200A}\\x{2028}\\x{2029}\\x{202F}\\x{205F}\\x{3000}\\x{FEFF}]([\\s\\S]*[^\\s\\x{000B}\\x{0085}\\x{00A0}\\x{1680}\\x{2000}-\\x{200A}\\x{2028}\\x{2029}\\x{202F}\\x{205F}\\x{3000}\\x{FEFF}])?$'
+      );
+    }
+
+    function isValidQueuedReply() {
+      let d = request.resource.data;
+      return d.keys().hasOnly([
+          'ticketId',
+          'conversationId',
+          'inboxId',
+          'text',
+          'createdBy',
+          'createdAt',
+          'status'
+        ])
+        && d.ticketId is string
+        && d.ticketId.size() > 0
+        && d.conversationId is string
+        && d.conversationId.size() > 0
+        && d.inboxId is string
+        && d.inboxId.size() > 0
+        && d.text is string
+        && d.text.size() >= 1
+        && d.text.size() <= 1000
+        // Already trimmed: non-empty, no leading/trailing whitespace (incl. Unicode).
+        // Internal newlines (template sign-off) are allowed via [\\s\\S].
+        && isAlreadyTrimmedText(d.text)
+        && d.createdBy == request.auth.uid
+        && d.status == 'queued'
+        && d.createdAt is timestamp
+        && d.createdAt == request.time
+        && liveTicketExists(d.ticketId);
+    }
+
+    match /tickets/{ticketId} {
+      allow read: if isAllowlisted();
+      allow write: if false;
+    }
+
+    match /replies/{replyId} {
+      allow read: if isAllowlisted();
+      allow create: if isAllowlisted() && isValidQueuedReply();
+      allow update, delete: if false;
+    }
+
+    match /{document=**} {
+      allow read: if isAllowlisted();
+      allow write: if false;
+    }
+  }
+}

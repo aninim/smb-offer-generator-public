@@ -1,0 +1,22 @@
+# Brief (CLI: Cursor agent CLI, model auto) — Meta business messaging rules research for Kudo Surf
+
+Context: Kudo Surf / KS Boardriders, a surf shop/school in Siargao, Philippines (owner James). Pilot: unified inbox (likely Chatwoot Cloud) for FB Messenger (67K-follower Page), Instagram DMs, WhatsApp (Cloud API, maybe coexistence with the WhatsApp Business app on the same number), email and site chat. Our own AI bot replies via Chatwoot's Agent Bot webhook, with hand-off to staff. Owner Oren asks: "pull all of Meta's rules and docs regarding multiple messaging on FB Messenger/IG/WA, what is required from us to do that, and how people react and do it."
+
+Use web search and fetch (curl is fine) to read CURRENT official sources (today is 2026-11-15). Prefer developers.facebook.com, business.whatsapp.com, whatsapp.com/legal, transparency.meta.com, facebook.com/business. Cite a URL for every claim, and give a date (page last-updated or the date you accessed it). NEVER invent numbers. Mark any figure you could not verify on an official page as "(unverified)". Mark practitioner or forum claims as "(anecdotal)".
+
+Cover:
+1. Messenger Platform: the 24h standard messaging window; currently allowed message tags (ACCOUNT_UPDATE, POST_PURCHASE_UPDATE, CONFIRMED_EVENT_UPDATE, HUMAN_AGENT — confirm which still exist in 2026); the HUMAN_AGENT tag (7 days) and its permission/feature review; one-time notification / recurring notifications / "Marketing Messages on Messenger" status in 2026; sponsored messages; Messenger Platform Policy; the pages_messaging permission; app review vs standard access for your own Page.
+2. Instagram Messaging API: requirements (professional account linked to a Page, or Instagram Login API), the 24h window, the human agent tag, rate limits, ice breakers, private replies to comments (comment-to-DM rules, 7-day limit, one message), app review / advanced access.
+3. WhatsApp Business Platform (Cloud API): the 24h customer service window; template categories (marketing/utility/authentication); opt-in requirements; the per-message pricing model (effective 1 July 2025) and current Philippines rates if published (rate card link); free service conversations and free utility templates inside the window; free-entry-point 72h for click-to-WhatsApp ads; messaging limits/tiers (2025-2026 changes, e.g. business-portfolio level limits); quality rating; business verification; display name approval; coexistence with the WhatsApp Business app (same number: what syncs, limits, which countries, which features are lost); WhatsApp Business Messaging Policy and Commerce Policy (prohibited goods); AI provider rules (the policy change effective 15 Jan 2026 banning general-purpose AI chatbots: what it means for a business-specific support bot, and human escalation requirements).
+4. Bulk/broadcast ("multiple messaging") per channel: what is allowed, what gets accounts restricted or banned, opt-in proof, marketing-message per-user frequency caps on WhatsApp.
+5. App review: when it's required (own assets vs other businesses' assets, standard vs advanced access, Tech Provider/BSP), and business verification. Meta publishes no approval rate, so say so. Summarize practitioner reports on review difficulty and common rejection reasons (screencast missing, privacy policy, etc.) citing forums/blogs, labeled anecdotal. Note that using a BSP like Chatwoot Cloud means using THEIR approved app, so no app review for us.
+6. How businesses actually run it: typical small-business setups (Meta Business Suite inbox, BSPs like Chatwoot/respond.io/WATI), click-to-WhatsApp/Messenger ads, response-time expectations (the Page "very responsive" badge criteria), customer reactions to bots vs humans (survey data with source), broadcast opt-out/block rates and quality-rating hits. Mark data vs anecdotal.
+7. A "What we must do" checklist for KS, with concrete steps and an owner (James vs us/Oren's team) for each.
+
+OUTPUT: write /workspace/kudosurf/research/meta-messaging-rules.md in plain, concise English with:
+- a 6-8 line plain summary at top
+- per-channel tables (Messenger, Instagram, WhatsApp): rule | detail | source
+- a broadcast section, an app review section, a "how businesses do it" section
+- the checklist (step | owner | notes)
+- a numbered sources list with URLs and access dates
+Do NOT send anything, sign up anywhere, or log in to anything. Work only in /workspace/kudosurf/research/. When done, print "DONE" and the summary.

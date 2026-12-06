@@ -1,0 +1,17 @@
+# BRIEF: Chatwoot documented-requirements research (CLI: Cursor agent CLI, model auto)
+Research only (web fetch/search). Write findings with source URLs to /workspace/kudosurf/research/chatwoot/docs-findings.md. Today is 15 Nov 2026; use CURRENT pages and note the page date/version where visible. Send nothing, sign up for nothing.
+Context: Kudo Surf (KS Boardriders, Siargao, Philippines) surf shop pilot. Shopify store kudosurf.com, FB page ~67K followers, Instagram, WhatsApp Business app on their number, email. We want one unified inbox with our AI bot replying first, hand-off to staff, and data feeding an owner dashboard.
+Answer each with sources:
+1. Chatwoot Cloud pricing (chatwoot.com/pricing): plans, per-agent price, free tier/trial terms, what's in each (Captain AI credits, channels, limits on conversations/agents, data retention). Captain AI pricing.
+2. Self-host: license (MIT CE vs enterprise features), min requirements (RAM/CPU), recommended hosting (e.g. a 4GB VPS ~ cost; DigitalOcean/Hetzner one-click), maintenance effort (upgrades, backups, SMTP, object storage), which features are enterprise-only on self-host (Captain, SLA, audit logs, custom roles, etc.) and their self-host license price.
+3. WhatsApp: Cloud API setup in Chatwoot (embedded signup on Cloud vs manual on self-host needing own Meta app), number requirements, 24h customer service window, template messages, Meta per-message pricing for the Philippines (current Meta pricing model, per-template), and WhatsApp Business app coexistence: does Meta support coexistence (Business app + Cloud API on same number), which BSPs/platforms support it, and does Chatwoot support it (check Chatwoot docs, GitHub issues/PRs/releases, changelog). Limitations of coexistence (groups, broadcast, view-once, chat history sync limits, etc.).
+4. Facebook Messenger + Instagram in Chatwoot: on Chatwoot Cloud uses Chatwoot's approved Meta app (just log in and pick page); self-host needs own Meta app + app review for pages_messaging, instagram_basic, instagram_manage_messages, business verification. Instagram requires a professional (business/creator) account; the newer Instagram Business Login vs via FB page. 24h window and HUMAN_AGENT tag (7 days). Any known limits (story replies, comments not supported?).
+5. Email channel: forwarding vs IMAP/SMTP, Google/Microsoft OAuth on cloud vs self-host needing own OAuth app.
+6. Website widget on Shopify: how to embed (theme.liquid snippet or app), identity validation (HMAC), pre-chat form, multilingual widget locale, mobile behaviour.
+7. Agent Bot / webhook API: docs for agent bots, pending status flow, handoff, Captain vs external bot; Dialogflow/Rasa integrations; rate limits.
+8. Reports API: v2 reports endpoints, what metrics; known limits.
+9. Staff mobile app: iOS/Android, works with self-hosted, push notifications on self-host (needs?) — check docs for push notification relay for self-host.
+10. Multilingual: dashboard locales (Tagalog?), auto-translate of messages (Google Translate integration / Captain), language detection.
+11. Known gotchas: GitHub issues for Instagram/WhatsApp disconnects, token expiry, Meta channel reauthorization, etc. (cite 3-5 specific issues).
+12. respond.io: current pricing page (plans, monthly active contacts limits, per-user, WhatsApp coexistence support, AI agent pricing) for a brief comparison. Also note WhatsApp coexistence support at respond.io.
+Be concise; bullet facts with URL after each. Mark anything you could not verify as UNVERIFIED.

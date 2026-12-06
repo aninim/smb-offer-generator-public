@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "ks-board-demo"
+  },
+  "targets": {
+    "ks-board-demo": {
+      "hosting": {
+        "demo": [
+          "ks-board-demo"
+        ]
+      }
+    }
+  }
+}

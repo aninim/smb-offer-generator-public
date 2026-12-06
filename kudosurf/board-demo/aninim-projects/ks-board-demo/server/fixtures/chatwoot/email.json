@@ -1,0 +1,32 @@
+{
+  "event": "message_created",
+  "account": { "id": 197369 },
+  "inbox": { "id": 9001, "name": "KS Demo Email" },
+  "conversation": {
+    "id": -51001,
+    "inbox_id": 9001,
+    "status": "open",
+    "labels": ["lead-email", "source-demo"],
+    "created_at": 1730000000,
+    "additional_attributes": { "mail_subject": "Board rental next week?" },
+    "meta": {
+      "sender": {
+        "name": "Demo Guest A",
+        "email": "guest-a@example.test"
+      },
+      "assignee": null
+    },
+    "messages": []
+  },
+  "contact": {
+    "name": "Demo Guest A",
+    "email": "guest-a@example.test"
+  },
+  "message": {
+    "id": 71001,
+    "content": "Hi — do you have a soft-top available Friday?",
+    "message_type": 0,
+    "created_at": 1730000001,
+    "private": false
+  }
+}

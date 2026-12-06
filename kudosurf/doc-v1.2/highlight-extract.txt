@@ -1,0 +1,74 @@
+YELLOW HIGHLIGHTS AND STRIKETHROUGHS (13 paragraphs)
+
+
+===== PARA 51 =====
+FULL: Short internal to-dos (optional).
+  [plain] 'Short internal to-dos '
+  [YELLOW] '(optional).'
+
+===== PARA 55 =====
+FULL: 4. A free quick-wins list for your web person. Yours to keep, pilot or not. I will support whoever does it for you. The list covers:
+  [bold] '4. A free quick-wins list for your web person.'
+  [plain] ' '
+  [YELLOW] 'Yours to keep, pilot or not. I will support whoever does it for you. The list covers:'
+
+===== PARA 63 =====
+FULL: Support. Every week I read what the bot missed or answered badly, and fix it with your staff. I update the knowledge base monthly and on request. Before events and launches we prepare the likely questions. Once a month you get a short report on what people asked and what changed.
+  [bold] 'Support.'
+  [plain] ' Every week I read what the bot missed or answered badly, and fix it '
+  [YELLOW] 'with your staff.'
+  [plain] ' I update the knowledge base monthly and on request. Before events and launches we prepare the likely questions. Once a month you get a short report on what people asked and what changed.'
+
+===== PARA 65 =====
+FULL: The slides gave two versions of the timeline. This is the one I am proposing: s Setup comes first, and the 60 measured days start on the day we go live.
+  [YELLOW+STRIKE] 'The slides gave two versions of the timeline. This is the one I am proposing: s '
+  [plain] 'Setup comes first, and the 60 measured days start on the day we go live.'
+
+===== PARA 71 =====
+FULL: Knowledge. Shop information, plus the 30-minute session with your best board seller, and align with your web guy. *do i hand him every change or get access to edit site?*
+  [bold] 'Knowledge.'
+  [plain] ' Shop information, plus the 30-minute session with your best board seller, '
+  [YELLOW] 'and align with your web guy. *do i hand him every change or get access to edit site?*'
+
+===== PARA 72 =====
+FULL: Connect. I connect WhatsApp and the shop chat, in the order that matches where your board questions arrive. *obviously we’’ star with site chat*
+  [bold] 'Connect.'
+  [plain] ' I connect WhatsApp and the shop chat, in the order that matches where your board questions arrive. '
+  [YELLOW] '*obviously we’’ star with site chat*'
+
+===== PARA 80 =====
+FULL: A customer taps the button *elaborate on the “button”*, scans the QR, or writes on WhatsApp. The bot answers and qualifies.
+  [plain] 'A customer taps the button '
+  [YELLOW] '*elaborate on the “button”*'
+  [plain] ', scans the QR, or writes on WhatsApp. The bot answers and qualifies.'
+
+===== PARA 81 =====
+FULL: Staff get the alert and summary, and take it from there, in the respected channel it came through.
+  [plain] 'Staff get the alert and summary, and take it from there, '
+  [YELLOW] 'in the respected channel it came through.'
+
+===== PARA 82 =====
+FULL: Staff mark the outcome of each board enquiry. At a board sale, they tick whether the buyer talked to the bot first. *cant the Board ticket do that?, we need to distinguish between surfboard and Dashboard- both called board here*
+  [plain] 'Staff mark the outcome of each board enquiry. At a board sale, they tick whether the buyer talked to the bot first. '
+  [YELLOW] '*cant the Board ticket do that?, we need to distinguish between surfboard and Dashboard- both called board here*'
+
+===== PARA 95 =====
+FULL: Bot quality: the questions it missed, how many it answered.
+  [bold] 'Bot quality:'
+  [plain] ' the questions it missed,'
+  [YELLOW] ' how many it answered.'
+
+===== PARA 119 =====
+FULL: There is no fee, but it is not free of cost. It takes some staff time, there are the Meta fees, and the bot can give a wrong answer. Your sample-answer review, the hand-off rule, and the weekly fixes are there to limit that. *web guy cost?*
+  [plain] 'There is no fee, but it is not free of cost. It takes some staff time, there are the Meta fees, and the bot can give a wrong answer. Your sample-answer review, the hand-off rule, and the weekly fixes are there to limit that.'
+  [YELLOW] ' *web guy cost?*'
+
+===== PARA 144 =====
+FULL: Appendix - *not to the point - only give short review of site/mobile and shop review from what u can see publicly*
+  [plain] 'Appendix - '
+  [YELLOW] '*not to the point - only give short review of site/mobile and shop review from what u can see publicly*'
+
+===== PARA 153 =====
+FULL: Services: I found no rental or lesson page. Custom boards and consignment exist as collections, not as booking pages.
+  [STRIKE+bold] 'Services:'
+  [STRIKE] ' I found no rental or lesson page. Custom boards and consignment exist as collections, not as booking pages.'

@@ -1,0 +1,45 @@
+{
+  "id": "kudosurf",
+  "currency": "₱",
+  "usdToLocal": 60,
+  "signals": [
+    "slow-or-no-reply",
+    "deep-catalog-weak-answers",
+    "channel-sprawl"
+  ],
+  "evidence": {
+    "slow-or-no-reply": "site chat asked for sign-in; 3 of 8 test questions helped, 2 got no reply (11 Nov 2026)",
+    "deep-catalog-weak-answers": "1,500+ products; one chat answer named the wrong board",
+    "channel-sprawl": "five phone numbers and three emails across pages; no WhatsApp on the site"
+  },
+  "drivers": {
+    "missed": {
+      "label": "Board enquiries lost to slow, wrong or missing answers",
+      "enquiriesPerMonth": [
+        20,
+        50
+      ],
+      "lateOrUnansweredShare": [
+        0.3,
+        0.5
+      ],
+      "closeRateFast": [
+        0.15,
+        0.25
+      ],
+      "lostWhenLate": [
+        0.3,
+        0.5
+      ],
+      "valuePerSale": [
+        48000,
+        61500
+      ],
+      "basis": "measured: the site chat helped on 3 of 8 test questions (11 Nov 2026), so the late or unanswered share across all channels is set below that; board prices from the online shop; volumes and close rates are assumptions"
+    }
+  },
+  "confirm": [
+    "Board enquiries per month, and on which channels",
+    "Who answers the site chat, WhatsApp and Instagram, and when"
+  ]
+}

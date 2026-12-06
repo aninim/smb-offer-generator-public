@@ -1,0 +1,9 @@
+node_modules/
+*.log
+deploy-info.json
+.env
+.env.*
+.firebase/
+*serviceAccount*.json
+*-firebase-adminsdk-*.json
+.runtimeconfig.json

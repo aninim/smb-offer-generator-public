@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kudo Surf · demo board (local shot preview)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Montserrat:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="../aninim-projects/ks-board-demo/public/hub.css">
+    <link rel="stylesheet" href="../aninim-projects/ks-board-demo/public/board.css">
+    <link rel="stylesheet" href="../aninim-projects/ks-board-demo/public/login.css">
+  </head>
+  <body>
+    <div id="app-shell">
+      <header class="head">
+        <div class="head-in">
+          <div class="wordmark">
+            <img class="brand-logo" src="../aninim-projects/ks-board-demo/public/img/kudo-surf-logo.png" width="800" height="752" alt="Kudo Surf">
+            <strong>Kudo Surf</strong>
+          </div>
+          <span class="tagline">demo board</span>
+          <span class="badge">DEMO</span>
+          <span class="head-spacer" aria-hidden="true"></span>
+          <span class="meta" style="font:12px var(--meta);color:var(--muted)">local preview</span>
+        </div>
+      </header>
+      <div class="wrap" id="hub-main">
+        <section class="hub-panel" aria-label="Board">
+          <div id="board-root"></div>
+        </section>
+      </div>
+    </div>
+    <script type="module">
+      import { paintBoard } from "../aninim-projects/ks-board-demo/public/js/board.js";
+      import { demoStoryCards } from "../aninim-projects/ks-board-demo/public/js/demo-cards.js";
+
+      const cards = demoStoryCards().map((c, i) => ({
+        ...c,
+        created_at: c.created_at || new Date(Date.now() - i * 3600000).toISOString(),
+        updated_at: c.updated_at || new Date(Date.now() - i * 1800000).toISOString(),
+      }));
+
+      paintBoard({ cards });
+      window.__ksShotReady = true;
+      window.__ksDemoCards = cards;
+    </script>
+  </body>
+</html>

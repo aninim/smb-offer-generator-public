@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+.env.local
+.DS_Store
+*.log
+.wrangler/
+.vite/
+
+# Local scanner output: repo paths and private backlog text. Never deployed.
+.local/
+
+# Firebase deploy cache, machine-local
+.firebase/
+
+# Written by scripts/deploy-guard.cjs at deploy time
+hosted/server/deploy-info.json

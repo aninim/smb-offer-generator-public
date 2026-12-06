@@ -1,0 +1,13 @@
+Oren pasted external research (15 Nov 2026, 5:21 PM Manila). Full text in chat transcript message t1284u. Key points:
+- DOT 2024: 557,094 visitors (455,375 domestic 81.7%, 101,719 foreign 18.3%); Q1 2025 112,510 (68.6% dom / 31.4% foreign). ILO survey n=428: 64.7% first-timers, 35.3% repeat.
+- Segments: long-stay foreign surfers P25k-85k; domestic PH surfers P18k-45k online+shipping; locals/beginners P10k-18k used; resorts bulk.
+- Seasons: Sep-Dec peak; Dec-Mar Amihan, Europeans/Israelis, mid-lengths/twins; Apr-Aug off-peak, softtops, repairs, apparel.
+- Buying moments: pre-trip (2-6 wks, check rack via WhatsApp/IG), first days (rent), mid-stay (highest conversion), pre-departure (baggage limits).
+- Rental-to-ownership: rental fees credited toward purchase.
+- Flights from Sayak (IAO): Cebu Pacific ATR max 6'0", 20kg, 2 boards/flight; PAL Dash 8 no 6ft cap.
+- Domestic shipping via AP Cargo, 2GO, LBC (3-10 days); KS Boardriders ships nationwide.
+- Channels: WhatsApp for foreigners (Israel 99%, Spain ~91%); Messenger/Viber for Filipinos.
+- Funnel: transparent listing w/ dims+price+"WhatsApp to reserve"+"Siargao pickup or PH shipping only"; 5 qualifying Qs (dates, level/waves, height/weight, board type, pickup vs ship); 2-3 rack matches w/ live photos + bundle price; small deposit hold; fulfilment.
+- Blockers/fixes: live rack sheet; state no intl shipping; 6'0" bottleneck -> advise PAL or buy-back 50-60%; payment friction -> Wise/Revolut/card/GCash; import price shock -> pre-trip custom orders, PH shapers; one shared inbox.
+- Competitors: OK Surf Shop (WhatsApp reserve CTA, rental->used), KS Boardriders (Shopify live inventory, "Pickup today - Siargao", PH shipping, Shaper Directory), Fat Lips (100+ rental fleet, Aframe), Bravo, Single Fin (WhatsApp/Viber routing).
+- Next step: audit last 30-50 board enquiries by channel + inventory mix.

@@ -1,0 +1,31 @@
+{
+  "event": "message_created",
+  "account": { "id": 197369 },
+  "inbox": { "id": 9003, "name": "KS Demo Instagram" },
+  "conversation": {
+    "id": -51004,
+    "inbox_id": 9003,
+    "status": "open",
+    "labels": ["lead-instagram", "lesson"],
+    "created_at": 1730000300,
+    "meta": {
+      "sender": {
+        "name": "Demo Guest D",
+        "identifier": "@demo_guest_d"
+      },
+      "assignee": null
+    },
+    "messages": []
+  },
+  "contact": {
+    "name": "Demo Guest D",
+    "identifier": "@demo_guest_d"
+  },
+  "message": {
+    "id": 71004,
+    "content": "IG demo: can I book a beginner lesson?",
+    "message_type": 0,
+    "created_at": 1730000301,
+    "private": false
+  }
+}

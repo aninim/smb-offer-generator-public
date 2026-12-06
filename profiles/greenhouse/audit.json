@@ -1,0 +1,119 @@
+{
+  "id": "greenhouse",
+  "checked": "2026-11-05",
+  "channels": [
+    {
+      "channel": "WhatsApp",
+      "where": "number on the website and Instagram bio",
+      "traction": "to confirm",
+      "answers": "desk WhatsApp shared by whoever is on watch; no reception after hours",
+      "notes": "no WhatsApp button on the site"
+    },
+    {
+      "channel": "Instagram",
+      "where": "active account",
+      "traction": "followers and posting to confirm",
+      "answers": "guests ask in DMs; the desk answers (speed to confirm)"
+    },
+    {
+      "channel": "Email",
+      "where": "reservations address on the website",
+      "traction": "n/a",
+      "answers": "the desk answers (speed to confirm)"
+    },
+    {
+      "channel": "Booking-site inboxes",
+      "where": "Agoda, Booking.com, Trip.com",
+      "traction": "most bookings come through OTAs",
+      "answers": "answered; listings are stale"
+    },
+    {
+      "channel": "Website forms",
+      "where": "'Plan My Stay' form; letsbook.me booking engine",
+      "traction": "n/a",
+      "answers": "the form emailed a domain they do not own, so those messages were lost"
+    },
+    {
+      "channel": "Facebook / Google Business Profile",
+      "where": "to confirm",
+      "traction": "to confirm",
+      "answers": "to confirm"
+    }
+  ],
+  "reviews": [
+    {
+      "platform": "Google",
+      "rating": "to confirm",
+      "count": "to confirm",
+      "replyRate": "to confirm",
+      "themes": "to confirm"
+    },
+    {
+      "platform": "TripAdvisor",
+      "rating": "to confirm",
+      "count": "to confirm",
+      "replyRate": "to confirm",
+      "themes": "to confirm"
+    },
+    {
+      "platform": "Booking.com",
+      "rating": "to confirm",
+      "count": "to confirm",
+      "replyRate": "to confirm",
+      "themes": "to confirm"
+    },
+    {
+      "platform": "Agoda",
+      "rating": "to confirm",
+      "count": "to confirm",
+      "replyRate": "to confirm",
+      "themes": "to confirm"
+    }
+  ],
+  "sales": [
+    "Direct booking engine (letsbook.me, eZee/YCS)",
+    "OTAs: Agoda (most volume), Booking.com, Trip.com (commission above 20%)",
+    "Events and weddings through a separate events manager",
+    "Extras (pickup, boats, spa, tastings, restaurant) by message or in person"
+  ],
+  "owned": {
+    "newsletter": "none seen (5 Nov 2026)",
+    "broadcast": "none seen",
+    "loyalty": "none seen"
+  },
+  "ads": "to confirm (Meta Ad Library not checked)",
+  "website": {
+    "chat": "no site chat",
+    "forms": "'Plan My Stay' form emailed a domain they do not own",
+    "whatsappButton": "none",
+    "pages": "villa page pitched the wrong product; experiences page had no prices or request path; events page said only 'reach out directly'",
+    "listings": "Trip.com showed the old 4-apartment place, an old phone, cash-only deposit and 'no airport transfers'; Booking.com used the old name and a construction notice; older directories list other phone numbers",
+    "phone": "to confirm"
+  },
+  "operations": {
+    "whoAnswers": "the desk on watch shares one WhatsApp; events go to a separate manager; no owner per message",
+    "hours": "no reception after hours",
+    "languages": "English; international guests (other languages to confirm)",
+    "tools": {
+      "booking": "letsbook.me (eZee/YCS)",
+      "crm": "a CRM (name to confirm)",
+      "channelManager": "to confirm",
+      "inbox": "none: five separate inboxes",
+      "payments": "how deposits are checked: to confirm"
+    },
+    "recording": "extras arranged by message or in person, then retyped into the CRM",
+    "team": "32-room resort: desk, duty manager, events manager, spa, boat ops, concierge",
+    "decides": "owner"
+  },
+  "ai": "none seen",
+  "fixList": [
+    "Point the 'Plan My Stay' form at an address the resort owns",
+    "Add a WhatsApp button and a booking or quote request on key pages",
+    "Fix the villa page so it pitches the villa",
+    "Add prices and a request path to the experiences page",
+    "Give the events page a real contact path",
+    "Update Trip.com and Booking.com (name, phone, policies, transfers)",
+    "Remove or correct old directory phone numbers"
+  ],
+  "source": "on-site stay and public pages (canvas, 5 Nov 2026); front office fixed two items after they were shown"
+}

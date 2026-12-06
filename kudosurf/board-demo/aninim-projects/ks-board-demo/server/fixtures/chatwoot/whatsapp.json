@@ -1,0 +1,31 @@
+{
+  "event": "message_created",
+  "account": { "id": 197369 },
+  "inbox": { "id": 9002, "name": "KS Demo WhatsApp" },
+  "conversation": {
+    "id": -51002,
+    "inbox_id": 9002,
+    "status": "open",
+    "labels": ["lead-whatsapp", "rental"],
+    "created_at": 1730000100,
+    "meta": {
+      "sender": {
+        "name": "Demo Guest B",
+        "phone_number": "+15550001111"
+      },
+      "assignee": null
+    },
+    "messages": []
+  },
+  "contact": {
+    "name": "Demo Guest B",
+    "phone_number": "+15550001111"
+  },
+  "message": {
+    "id": 71002,
+    "content": "WhatsApp demo: looking for a half-day rental",
+    "message_type": 0,
+    "created_at": 1730000101,
+    "private": false
+  }
+}

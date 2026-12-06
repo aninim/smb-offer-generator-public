@@ -1,0 +1,18 @@
+{
+  "projects": {
+    "default": "[host redacted]"
+  },
+  "targets": {
+    "[host redacted]": {
+      "hosting": {
+        "brain-dump": [
+          "[host redacted]-brain-dump"
+        ],
+        "dashboard": [
+          "[host redacted]-dashboard"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}

@@ -1,0 +1,70 @@
+{
+  "id": "greenhouse",
+  "currency": "₱",
+  "usdToLocal": 60,
+  "signals": [
+    "channel-sprawl",
+    "no-after-hours",
+    "commission-dependence",
+    "manual-retyping"
+  ],
+  "evidence": {
+    "channel-sprawl": "guest messages arrive in five places (email, WhatsApp, Instagram, booking sites, website) with no owner per message",
+    "no-after-hours": "no reception after hours",
+    "commission-dependence": "most volume through Agoda, Booking.com and Trip.com; stale names, phones and policies on listings",
+    "manual-retyping": "extras (pickup, boats, spa) arranged by message, then retyped into a CRM"
+  },
+  "exclude": {
+    "qa-chat": "Greenhouse was promised that staff send every reply"
+  },
+  "drivers": {
+    "missed": {
+      "label": "Room and event enquiries lost to slow or missing replies",
+      "enquiriesPerMonth": [
+        80,
+        120
+      ],
+      "lateOrUnansweredShare": [
+        0.2,
+        0.3
+      ],
+      "closeRateFast": [
+        0.2,
+        0.3
+      ],
+      "lostWhenLate": [
+        0.3,
+        0.5
+      ],
+      "valuePerSale": [
+        36000,
+        45000
+      ],
+      "basis": "assumption for volumes and rates; value from the rate card (3 nights, Superior to Deluxe); late share grounded in five unowned channels and no reception after hours (seen on site)"
+    },
+    "commission": {
+      "label": "OTA commission that direct bookings would keep",
+      "commissionSalesPerMonth": [
+        40,
+        80
+      ],
+      "valuePerSale": [
+        36000,
+        45000
+      ],
+      "commissionPct": 20,
+      "movableShare": [
+        0.05,
+        0.1
+      ],
+      "basis": "owner side: commission above 20% (front office); OTA stays per month and the movable share are assumptions"
+    }
+  },
+  "confirm": [
+    "Enquiries per month, by channel",
+    "Occupancy and the share of stays booked through OTAs",
+    "Commission per OTA",
+    "How many direct enquiries become bookings",
+    "How long after-hours messages wait"
+  ]
+}

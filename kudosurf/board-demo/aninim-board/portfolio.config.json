@@ -1,0 +1,60 @@
+{
+  "codeRoot": "../../../code",
+  "workspaces": [
+    {
+      "name": "personal",
+      "path": ".",
+      "rootProject": "workspace"
+    },
+    {
+      "name": "kids",
+      "path": "../ws/kids",
+      "rootProject": "kids-workspace"
+    },
+    {
+      "name": "system",
+      "path": "../ws/system",
+      "rootProject": "system-workspace"
+    },
+    {
+      "name": "life",
+      "path": "../ws/life",
+      "rootProject": "life-workspace"
+    },
+    {
+      "name": "career",
+      "path": "../ws/career",
+      "rootProject": "career-workspace"
+    },
+    {
+      "name": "[host redacted]-ws",
+      "path": "../ws/[host redacted]",
+      "rootProject": "[host redacted]-workspace"
+    },
+    {
+      "name": "ilanel",
+      "path": "../ws/ilanel",
+      "rootProject": "ilanel-workspace"
+    }
+  ],
+  "projectModes": {
+    "draw-mate": "queued",
+    "ilanel-studio": "reference",
+    "learn-with-me": "queued",
+    "pattern-garden": "queued",
+    "solar-explorer": "queued",
+    "wonder-garden": "queued",
+    "weekly-intel": "retiring"
+  },
+  "dedupeRules": [
+    {
+      "id": "memory-relevance-eval",
+      "all": ["20-query"],
+      "any": ["eval", "evaluation"]
+    },
+    {
+      "id": "weekly-intel-purge",
+      "all": ["weekly-intel", "purge"]
+    }
+  ]
+}

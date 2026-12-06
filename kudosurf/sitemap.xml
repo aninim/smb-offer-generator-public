@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- This is the parent sitemap linking to additional sitemaps for products, collections and pages as shown below. The sitemap can not be edited manually, but is kept up to date in real time. -->
+  <sitemap>
+    <loc>https://www.ksboardriders.com/sitemap_agentic_discovery.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.ksboardriders.com/sitemap_products_1.xml?from=5047949623434&amp;to=8845169361034</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.ksboardriders.com/sitemap_products_2.xml?from=8847171223690&amp;to=9441978974346</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.ksboardriders.com/sitemap_pages_1.xml?from=58038714506&amp;to=126227972234</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.ksboardriders.com/sitemap_collections_1.xml?from=184714690698&amp;to=358500958346</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.ksboardriders.com/sitemap_blogs_1.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.ksboardriders.com/sitemap_articles_1.xml</loc>
+  </sitemap>
+</sitemapindex>

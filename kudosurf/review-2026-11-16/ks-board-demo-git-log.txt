@@ -1,0 +1,43 @@
+07daefa 2026-11-15 23:32 Initial commit
+183b6af 2026-11-15 23:38 Add ks-board-demo Firebase stub, deny-all rules, and deploy guard script.
+0c7ff8e 2026-11-15 23:38 Add minimal password gate and empty board shell for ks-board-demo.
+d1cff77 2026-11-15 23:38 Document ks-board-demo local run, deploy path, and blocked Firebase setup.
+4b12633 2026-11-15 23:52 Restyle ks-board-demo board chrome from Greenhouse template tokens.
+338c3a6 2026-11-15 23:54 Add KS ticket schema and Chatwoot ingest mapper with four-channel fixtures.
+94a405c 2026-11-15 23:55 Add Spark-safe Chatwoot poller/proxy and document style reuse.
+175ce6e 2026-11-15 23:59 Harden demo-deploy isolation checks and commit server lockfile.
+9454a1c 2026-11-16 00:00 Flag login throttle X-Forwarded-For spoofing before real data.
+2da7ca4 2026-11-16 00:14 Host Spark demo as static shell with Auth allowlist and Firestore rules.
+976d248 2026-11-16 00:14 Write Chatwoot poller tickets to Firestore via Admin SDK off-box.
+2f0401f 2026-11-16 00:14 Point demo-deploy at hosting and rules only; add rules tests and lockfile.
+887e639 2026-11-16 00:21 Fill public Firebase web config for ks-board-demo.
+1bf70b9 2026-11-16 00:30 Pin Firestore rules to verified password UIDs (read-only) and hard-pin the poller.
+81cca3e 2026-11-16 04:38 Hard-pin seed-fixtures to ks-board-demo via pin-demo-project.
+493e86c 2026-11-16 04:50 Enable live Chatwoot poller path: Channel::* fallback, env overrides, start script.
+a751922 2026-11-16 04:53 Set live Chatwoot inbox ids for Instagram and Website.
+94ca98e 2026-11-16 04:56 Map live Chatwoot email inbox 156949 in channel config.
+cc31741 2026-11-16 04:59 Keep Chatwoot poller alive across intervals (drop timer.unref).
+b4d59c9 2026-11-16 05:04 Map Chatwoot WhatsApp inbox 156950 for KS board demo poller.
+c3b3478 2026-11-16 05:05 Theme KS board demo with official brand logo, colors, and LIVE/DEMO badges.
+9de9d6c 2026-11-16 05:29 Fix QC5 poller safety: collision-proof ticket ids, in-flight/pid locks, and Chatwoot pin hardening.
+020cb54 2026-11-16 05:43 Fix QC6 Chatwoot paging, 5xx backoff, and seed/live ticket isolation.
+705822c 2026-11-16 06:24 fix(ks-board-demo): prefer Chatwoot payload over empty data.data
+fff4a37 2026-11-16 06:32 fix(ks-board-demo): ignore Chatwoot activity messages in title, snippet, and thread
+9910fba 2026-11-16 06:42 fix(ks-board-demo): use last_non_activity_message for list-payload snippets
+72001af 2026-11-16 06:42 feat(ks-board-demo): ready-reply templates and Chatwoot Send outbox
+f1c17b0 2026-11-16 06:53 Disable Chatwoot reply sending unless KS_REPLY_SEND=1
+d482551 2026-11-16 06:58 Harden Chatwoot reply outbox: ticket-sourced ids, unknown outcomes, rate limits
+ae467cc 2026-11-16 07:18 Fix QC8 reply outbox caps, Send blocking, trim rules, and poller send-off.
+eb47d1f 2026-11-16 07:37 QC9: ticket-authoritative reply ids, newline-safe rules, capture poller send operator from caller.
+6dd86da 2026-11-16 08:05 QC10: Unicode-space trim in reply rules; isolate poller env so send flags cannot enable.
+307327b 2026-11-16 08:24 QC11: parse poller env without source/eval; VT/NEL trim; stale-sending clock.
+a62d981 2026-11-16 08:42 QC12: strip CRLF and trim spaces at '=' in poller env; reject NEL in client reply trim.
+0dd0806 2026-11-16 11:30 Fix board reply draft so it stays per ticket and does not carry into another card.
+5fd9cbd 2026-11-16 11:32 Expire queued replies older than 10 minutes in the outbox claim step.
+2a46466 2026-11-16 11:34 Skip unchanged poller ticket writes and stop full-collection reads per upsert.
+599a407 2026-11-16 11:37 Record Chatwoot delivery status on sent replies and show failures on the card.
+a3d942c 2026-11-16 11:39 Show a contact's previous tickets on the board card for context.
+f88b228 2026-11-16 11:45 Find Chatwoot messages by listing the conversation, not GET-by-id.
+3f5bc49 2026-11-16 12:11 QC14: expire-label, Firestore clock for queued age, drop double ticket read, page getMessage to cap.
+f1db7b0 2026-11-16 12:27 QC15: treat unknown-stale delivery as terminal; cap --queued-max-age-ms at 10 minutes.
+5ebe242 2026-11-16 12:42 QC16: bound library queued-age to 1..600000; reject unknown poller args and space form.

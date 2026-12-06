@@ -1,0 +1,111 @@
+{
+  "id": "kudosurf",
+  "checked": "2026-11-11",
+  "channels": [
+    {
+      "channel": "Site chat (Shopify Inbox)",
+      "where": "ksboardriders.com",
+      "traction": "n/a",
+      "answers": "AI chat behind an email-code sign-in; helped on 3 of 8 test questions, 2 got no reply, one named the wrong board (11 Nov 2026)"
+    },
+    {
+      "channel": "WhatsApp",
+      "where": "no button on the site",
+      "traction": "to confirm",
+      "answers": "to confirm"
+    },
+    {
+      "channel": "Instagram",
+      "where": "to confirm",
+      "traction": "followers and posting to confirm",
+      "answers": "to confirm"
+    },
+    {
+      "channel": "Facebook / Messenger",
+      "where": "facebook.com/ksboardriders",
+      "traction": "to confirm",
+      "answers": "to confirm"
+    },
+    {
+      "channel": "Email",
+      "where": "three different addresses across pages",
+      "traction": "n/a",
+      "answers": "to confirm"
+    },
+    {
+      "channel": "Phone",
+      "where": "five different numbers across the contact page, policy pages and Google listing",
+      "traction": "n/a",
+      "answers": "to confirm"
+    },
+    {
+      "channel": "Google Business Profile",
+      "where": "KS Boardriders Surf Shop, General Luna",
+      "traction": "4.6 from 62 reviews (map data, 18 Nov 2026)",
+      "answers": "to confirm"
+    }
+  ],
+  "reviews": [
+    {
+      "platform": "Google (KS Boardriders)",
+      "rating": 4.6,
+      "count": 62,
+      "replyRate": "to confirm",
+      "themes": "helpful staff; service varies by time of day",
+      "source": "map data, 18 Nov 2026; the site widget shows 4.5 from 55"
+    },
+    {
+      "platform": "Google (Vissla PH Surf Shop)",
+      "rating": 5.0,
+      "count": 6,
+      "replyRate": "to confirm",
+      "themes": "to confirm",
+      "source": "site widget, 28 Nov 2026"
+    }
+  ],
+  "sales": [
+    "Shopify online store: boards, gear, Kudo Surf apparel (free PH shipping on apparel over ₱1,500)",
+    "Two shops on Tourism Rd, General Luna (KS Boardriders, Vissla PH)",
+    "Official WSL Philippines Pro 2026 merchandise store at Cloud 9",
+    "Custom pre-order boards and consignment of secondhand boards",
+    "Same-day pickup in Siargao"
+  ],
+  "owned": {
+    "newsletter": "to confirm (signup not checked)",
+    "broadcast": "to confirm",
+    "loyalty": "none seen"
+  },
+  "ads": "to confirm (Meta Ad Library not checked)",
+  "website": {
+    "chat": "Shopify Inbox AI with an email-code sign-in",
+    "forms": "to confirm",
+    "whatsappButton": "none (11 Nov 2026)",
+    "pages": "'Help & FAQs' linked to Terms & Privacy; rentals, lessons, ding repair and consignment missing or only in old blog posts",
+    "hours": "missing on 11 Nov; listed on the home page on 28 Nov (7:00–21:30 daily)",
+    "phone": "slow on mobile; a discount popup covered the chat"
+  },
+  "operations": {
+    "whoAnswers": "to confirm",
+    "hours": "7:00–21:30 daily (home page, 28 Nov 2026)",
+    "languages": "English; Tagalog likely (to confirm)",
+    "tools": {
+      "shop": "Shopify",
+      "inbox": "Shopify Inbox",
+      "pos": "to confirm",
+      "payments": "to confirm"
+    },
+    "recording": "to confirm",
+    "team": "to confirm",
+    "decides": "owner"
+  },
+  "ai": "Shopify Inbox AI chat (sign-in wall, 3 of 8 helpful, one wrong board)",
+  "fixList": [
+    "One phone number and one email on every page and the Google listing",
+    "Point 'Help & FAQs' at a real FAQ",
+    "Add a WhatsApp button on product pages",
+    "Stop the discount popup covering the chat on phones",
+    "List services (rentals, lessons, ding repair, consignment) with a way to ask, once the owner confirms them",
+    "Speed up the mobile site"
+  ],
+  "source": "public pages and a live chat test (canvas, 11 Nov 2026); store pages, 28 Nov 2026"
+}

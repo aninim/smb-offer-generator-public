@@ -1,0 +1,7 @@
+out/
+.cache/
+node_modules/
+__pycache__/
+*.tmp.mp4
+.venv/
+.DS_Store
